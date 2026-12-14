@@ -98,6 +98,14 @@ def tokenize(tok, texts, max_len):
 
 
 def train(args):
+    if getattr(args, "seed", -1) >= 0:
+        import random
+        import numpy as np
+        random.seed(args.seed)
+        np.random.seed(args.seed)
+        torch.manual_seed(args.seed)
+        torch.cuda.manual_seed_all(args.seed)
+        print(f"seed={args.seed}", flush=True)
     from transformers import AutoTokenizer
     dev = "cuda"
     tok = AutoTokenizer.from_pretrained(args.model)
@@ -274,6 +282,8 @@ def main():
     t.add_argument("--max-len", type=int, default=192)
     t.add_argument("--grad-ckpt", action="store_true")
     t.add_argument("--chunk", type=int, default=0)
+    t.add_argument("--seed", type=int, default=-1,
+                   help="if >=0, fix torch/numpy/random seeds before training")
     t.add_argument("--out", required=True)
 
     e = sub.add_parser("eval")

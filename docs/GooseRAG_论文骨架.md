@@ -1,5 +1,7 @@
 # GooseRAG 论文骨架（SIGIR 2027，A 方向：可插拔关系路径重排层）
 
+> **公开仓库说明**：本文档是修订前的结构速查（2026-11-27）。当前成稿是 Resource 赛道版 `paper/main_resource.pdf`（6 页，单盲），部分数字已由 E52–E62 更新。
+
 > 状态：v3（2026-11-27）。**英文 LaTeX 成稿已生成：`paper/main.tex`（acmart sigconf，可编译 6 页）**；
 > 本文件保留为结构/数字速查。出处 `实验台账.md` E01–E44，复现步骤见 `GooseRAG_复现包.md`。
 

@@ -1,0 +1,208 @@
+{
+ "plain": {
+  "n": 3520,
+  "hits1": 0.26420454545454547,
+  "val_acc": 0.603112840466926,
+  "epochs": 2
+ },
+ "full": {
+  "n": 3520,
+  "hits1": 0.2832386363636364,
+  "val_acc": 0.622568093385214,
+  "epochs": 2
+ },
+ "hop1": {
+  "n": 3520,
+  "hits1": 0.2690340909090909,
+  "val_acc": 0.6108949416342413,
+  "epochs": 2
+ },
+ "type": {
+  "n": 3520,
+  "hits1": 0.28267045454545453,
+  "val_acc": 0.6264591439688716,
+  "epochs": 2
+ },
+ "plain_s43": {
+  "n": 3520,
+  "hits1": 0.2519886363636364,
+  "val_acc": 0.603112840466926,
+  "epochs": 2
+ },
+ "full_s43": {
+  "n": 3520,
+  "hits1": 0.27443181818181817,
+  "val_acc": 0.6731517509727627,
+  "epochs": 2
+ },
+ "hop1_s43": {
+  "n": 3520,
+  "hits1": 0.25369318181818185,
+  "val_acc": 0.6459143968871596,
+  "epochs": 2
+ },
+ "type_s43": {
+  "n": 3520,
+  "hits1": 0.2610795454545455,
+  "val_acc": 0.6536964980544747,
+  "epochs": 2
+ },
+ "plain_s44": {
+  "n": 3520,
+  "hits1": 0.25795454545454544,
+  "val_acc": 0.6070038910505836,
+  "epochs": 2
+ },
+ "full_s44": {
+  "n": 3520,
+  "hits1": 0.2883522727272727,
+  "val_acc": 0.6303501945525292,
+  "epochs": 2
+ },
+ "hop1_s44": {
+  "n": 3520,
+  "hits1": 0.26647727272727273,
+  "val_acc": 0.6381322957198443,
+  "epochs": 2
+ },
+ "type_s44": {
+  "n": 3520,
+  "hits1": 0.25823863636363636,
+  "val_acc": 0.622568093385214,
+  "epochs": 2
+ },
+ "paired": {
+  "full_vs_plain": {
+   "delta_pt": 1.9,
+   "b_onlyA": 181,
+   "c_onlyB": 248,
+   "mcnemar_p": 0.0014118156692501937
+  },
+  "hop1_vs_plain": {
+   "delta_pt": 0.48,
+   "b_onlyA": 199,
+   "c_onlyB": 216,
+   "mcnemar_p": 0.4322494777710609
+  },
+  "type_vs_plain": {
+   "delta_pt": 1.85,
+   "b_onlyA": 138,
+   "c_onlyB": 203,
+   "mcnemar_p": 0.0005103947182575787
+  },
+  "plain_s43_vs_plain": {
+   "delta_pt": -1.22,
+   "b_onlyA": 218,
+   "c_onlyB": 175,
+   "mcnemar_p": 0.0339898237473578
+  },
+  "full_s43_vs_plain": {
+   "delta_pt": 1.02,
+   "b_onlyA": 229,
+   "c_onlyB": 265,
+   "mcnemar_p": 0.11522929331644559
+  },
+  "hop1_s43_vs_plain": {
+   "delta_pt": -1.05,
+   "b_onlyA": 246,
+   "c_onlyB": 209,
+   "mcnemar_p": 0.09135789199928145
+  },
+  "type_s43_vs_plain": {
+   "delta_pt": -0.31,
+   "b_onlyA": 222,
+   "c_onlyB": 211,
+   "mcnemar_p": 0.6308734022791899
+  },
+  "plain_s44_vs_plain": {
+   "delta_pt": -0.62,
+   "b_onlyA": 204,
+   "c_onlyB": 182,
+   "mcnemar_p": 0.28511292766207774
+  },
+  "full_s44_vs_plain": {
+   "delta_pt": 2.41,
+   "b_onlyA": 234,
+   "c_onlyB": 319,
+   "mcnemar_p": 0.0003456691858602697
+  },
+  "hop1_s44_vs_plain": {
+   "delta_pt": 0.23,
+   "b_onlyA": 218,
+   "c_onlyB": 226,
+   "mcnemar_p": 0.7397762791923074
+  },
+  "type_s44_vs_plain": {
+   "delta_pt": -0.6,
+   "b_onlyA": 226,
+   "c_onlyB": 205,
+   "mcnemar_p": 0.3353708418447553
+  },
+  "plain_vs_full": {
+   "delta_pt": -1.9,
+   "b_onlyA": 248,
+   "c_onlyB": 181,
+   "mcnemar_p": 0.0014118156692501937
+  },
+  "hop1_vs_full": {
+   "delta_pt": -1.42,
+   "b_onlyA": 237,
+   "c_onlyB": 187,
+   "mcnemar_p": 0.01722634194408754
+  },
+  "type_vs_full": {
+   "delta_pt": -0.06,
+   "b_onlyA": 186,
+   "c_onlyB": 184,
+   "mcnemar_p": 0.9585479744098813
+  },
+  "plain_s43_vs_full": {
+   "delta_pt": -3.12,
+   "b_onlyA": 276,
+   "c_onlyB": 166,
+   "mcnemar_p": 1.8836046961478883e-07
+  },
+  "full_s43_vs_full": {
+   "delta_pt": -0.88,
+   "b_onlyA": 194,
+   "c_onlyB": 163,
+   "mcnemar_p": 0.11221120134716278
+  },
+  "hop1_s43_vs_full": {
+   "delta_pt": -2.95,
+   "b_onlyA": 256,
+   "c_onlyB": 152,
+   "mcnemar_p": 2.960883250549331e-07
+  },
+  "type_s43_vs_full": {
+   "delta_pt": -2.22,
+   "b_onlyA": 246,
+   "c_onlyB": 168,
+   "mcnemar_p": 0.00014786996835148143
+  },
+  "plain_s44_vs_full": {
+   "delta_pt": -2.53,
+   "b_onlyA": 300,
+   "c_onlyB": 211,
+   "mcnemar_p": 9.541125923335365e-05
+  },
+  "full_s44_vs_full": {
+   "delta_pt": 0.51,
+   "b_onlyA": 202,
+   "c_onlyB": 220,
+   "mcnemar_p": 0.40795655529392216
+  },
+  "hop1_s44_vs_full": {
+   "delta_pt": -1.68,
+   "b_onlyA": 263,
+   "c_onlyB": 204,
+   "mcnemar_p": 0.007211704623445066
+  },
+  "type_s44_vs_full": {
+   "delta_pt": -2.5,
+   "b_onlyA": 282,
+   "c_onlyB": 194,
+   "mcnemar_p": 6.383442564857238e-05
+  }
+ }
+}

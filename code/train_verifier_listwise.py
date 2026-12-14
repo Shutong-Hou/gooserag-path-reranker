@@ -190,9 +190,17 @@ def main():
     print(f"train_groups={len(tr)} val_groups={len(va)}", flush=True)
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
+    if device == "cuda":
+        frac = float(os.environ.get("GOOSERAG_GPU_FRAC", "0"))
+        if frac > 0:
+            torch.cuda.set_per_process_memory_fraction(frac)
+            print(f"gpu_mem_fraction={frac}", flush=True)
     autocast = (lambda: torch.autocast("cuda", dtype=torch.bfloat16)) if device == "cuda" \
         else (lambda: contextlib.nullcontext())
     model = FTVerifier(model_path, args.feat_norm).to(device)
+    if os.environ.get("GOOSERAG_GRAD_CKPT", "0") == "1":
+        model.lm.gradient_checkpointing_enable()
+        print("grad_ckpt=on", flush=True)
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr)
     best_hit, best_lm, best_head = -1.0, None, None
 

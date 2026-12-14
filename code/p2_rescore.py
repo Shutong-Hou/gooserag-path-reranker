@@ -11,6 +11,7 @@ Every arm uses the *same* pool, so differences are attributable to the verifier 
 import argparse
 import json
 import os
+import re
 import sys
 from math import comb
 
@@ -46,6 +47,7 @@ def main():
     ap.add_argument("--gamma", type=float, default=0.5)
     ap.add_argument("--max-len", type=int, default=160)
     ap.add_argument("--out", default=os.path.join(ROOT, "data", "rog_qa", "p2_cwq_truncation.json"))
+    ap.add_argument("--dump-hits", default="")
     args = ap.parse_args()
 
     import eval_e2e as E
@@ -62,6 +64,9 @@ def main():
     results = {}
     hits = {}
     for arm in [a.strip() for a in args.arms.split(",") if a.strip()]:
+        # arm may carry a suffix ("full_s43", "full_gc42"); the file keeps it,
+        # the render mode is the token before the first underscore
+        mode = arm.split("_")[0]
         ckpt = os.path.join(ROOT, "data", "rog_qa", f"verifier_ft_cwq_p2_{arm}.pt")
         if not os.path.exists(ckpt):
             print("skip (missing)", arm, flush=True)
@@ -80,10 +85,10 @@ def main():
             if not cand:
                 arm_hits.append(0)
                 continue
-            if arm == "plain":
+            if mode == "plain":
                 texts = [E.prompt_verifier(r["question"], c["e"]) for c in cand]
             else:
-                texts = [E.prompt_verifier_path(r["question"], render(c["rels"], arm), c["e"])
+                texts = [E.prompt_verifier_path(r["question"], render(c["rels"], mode), c["e"])
                          for c in cand]
             vs = E.score_ft(ft, tok, texts, "cuda", 64, args.max_len)
             fused = [(c["e"], args.gamma * c["s"] + args.beta * float(v))
@@ -118,6 +123,11 @@ def main():
     print(json.dumps(results, indent=1, ensure_ascii=False))
     with open(args.out, "w", encoding="utf-8") as w:
         json.dump(results, w, indent=1, ensure_ascii=False)
+    if args.dump_hits:
+        with open(args.dump_hits, "w", encoding="utf-8") as w:
+            for arm, hs in hits.items():
+                w.write(json.dumps({"arm": arm, "hits": hs}, ensure_ascii=False) + "\n")
+        print("saved hits ->", args.dump_hits)
 
 
 if __name__ == "__main__":

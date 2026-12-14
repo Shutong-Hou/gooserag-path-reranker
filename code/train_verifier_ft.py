@@ -54,8 +54,10 @@ class FTVerifier(nn.Module):
         self.feat_norm = feat_norm
 
     def forward(self, ids, mask):
+        # logits_to_keep=1: we only read hidden states, so computing logits for every
+        # token wastes ~5 GB on a 128x160 batch. Mathematically inert (no gradient path).
         out = self.lm(input_ids=ids, attention_mask=mask,
-                      output_hidden_states=True, use_cache=False)
+                      output_hidden_states=True, use_cache=False, logits_to_keep=1)
         # GPT-2 / GPT-NeoX / RWKV7 的 hidden_states[-1] 均已是 final norm 之后的表示
         # （与 last_hidden_state 逐元素相同），不能再手动做一次 final norm。
         # 主表 ckpt 历史上按 double 训练，默认 double 以保持一致；single 仅作敏感性。

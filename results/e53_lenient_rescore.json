@@ -1,0 +1,122 @@
+{
+ "pool": {
+  "n": 1627,
+  "strict_inpool": 78.3,
+  "lenient_inpool": 78.49
+ },
+ "systems": [
+  {
+   "file": "ours_pool200.jsonl",
+   "n": 1627,
+   "strict_h1": 55.26,
+   "lenient_h1": 55.26,
+   "lift": 0.0,
+   "cats": {
+    "hit": 899,
+    "recall_miss": 350,
+    "ranking_miss": 378
+   },
+   "alias_examples": []
+  },
+  {
+   "file": "ext_bert_plain_test.json.preds.jsonl",
+   "n": 1627,
+   "strict_h1": 44.62,
+   "lenient_h1": 44.62,
+   "lift": 0.0,
+   "cats": {
+    "hit": 726,
+    "recall_miss": 350,
+    "ranking_miss": 551
+   },
+   "alias_examples": []
+  },
+  {
+   "file": "ext_bert_path_test.json.preds.jsonl",
+   "n": 1627,
+   "strict_h1": 56.55,
+   "lenient_h1": 56.55,
+   "lift": 0.0,
+   "cats": {
+    "hit": 920,
+    "ranking_miss": 357,
+    "recall_miss": 350
+   },
+   "alias_examples": []
+  },
+  {
+   "file": "ext_t5_path_test.json.preds.jsonl",
+   "n": 1627,
+   "strict_h1": 57.22,
+   "lenient_h1": 57.28,
+   "lift": 0.06,
+   "cats": {
+    "hit": 931,
+    "ranking_miss": 345,
+    "recall_miss": 350,
+    "alias_fixable": 1
+   },
+   "alias_examples": [
+    {
+     "id": "WebQTest-788",
+     "pred": "The Vimalakirti Sutra",
+     "gold": [
+      "Amitabha Sutra",
+      "Chinese Buddhist canon",
+      "Dhammapada",
+      "Gangōji Garan Engi",
+      "Longchen Nyingthig",
+      "Mahāvastu",
+      "Mahāyāna sūtras",
+      "Nīlakaṇṭha Dhāraṇī",
+      "Pāli Canon",
+      "Tibetan Buddhist canon",
+      "Uṣṇīṣa Vijaya Dhāraṇī Sūtra",
+      "Vimalakirti Sutra",
+      "Āgama",
+      "Śrīmālādevī Siṃhanāda Sūtra"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ext_qwen_path_trained_test.json.preds.jsonl",
+   "n": 1627,
+   "strict_h1": 59.8,
+   "lenient_h1": 59.8,
+   "lift": 0.0,
+   "cats": {
+    "hit": 973,
+    "ranking_miss": 304,
+    "recall_miss": 350
+   },
+   "alias_examples": []
+  },
+  {
+   "file": "ext_qwen_plain_test.json.preds.jsonl",
+   "n": 1627,
+   "strict_h1": 9.47,
+   "lenient_h1": 9.47,
+   "lift": 0.0,
+   "cats": {
+    "ranking_miss": 1123,
+    "recall_miss": 350,
+    "hit": 154
+   },
+   "alias_examples": []
+  },
+  {
+   "file": "ext_qwen_path_test.json.preds.jsonl",
+   "n": 1627,
+   "strict_h1": 7.44,
+   "lenient_h1": 7.44,
+   "lift": 0.0,
+   "cats": {
+    "ranking_miss": 1156,
+    "recall_miss": 350,
+    "hit": 121
+   },
+   "alias_examples": []
+  }
+ ]
+}
