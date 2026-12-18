@@ -1,0 +1,381 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{29}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{} and \showURL{}.  The latter does
+%%% not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showURL}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showURL #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+\makeatletter
+\@ifundefined{NAT@parse@date}{}{\let\NAT@parse@date@orig\NAT@parse@date}
+\@ifundefined{NAT@parse@date}{}{\def\NAT@parse@date#1#2#3#4#5#6@@{\NAT@parse@date@orig#1#2#3#4#5#6@@\def\NAT@tempyear{0000}\def\NAT@tempexlab{{?}}\ifx\NAT@year\NAT@tempyear\ifx\NAT@exlab\NAT@tempexlab\def\NAT@date{[n.\,d.]}\else\edef\NAT@date{[n.\,d.]\NAT@exlab}\fi\fi}}
+\makeatother
+
+\bibitem[Berant et~al\mbox{.}(2013)]%
+        {berant2013webqsp}
+\bibfield{author}{\bibinfo{person}{Jonathan Berant}, \bibinfo{person}{Andrew
+  Chou}, \bibinfo{person}{Roy Frostig}, {and} \bibinfo{person}{Percy Liang}.}
+  \bibinfo{year}{2013}\natexlab{}.
+\newblock \showarticletitle{Semantic Parsing on {Freebase} from Question-Answer
+  Pairs}. In \bibinfo{booktitle}{\emph{Conference on Empirical Methods in
+  Natural Language Processing (EMNLP)}}.
+\newblock
+
+
+\bibitem[Das et~al\mbox{.}(2018)]%
+        {das2018gowalk}
+\bibfield{author}{\bibinfo{person}{Rajarshi Das}, \bibinfo{person}{Shehzaad
+  Dhuliawala}, \bibinfo{person}{Manzil Zaheer}, \bibinfo{person}{Luke Vilnis},
+  \bibinfo{person}{Ishan Durugkar}, \bibinfo{person}{Akshay Krishnamurthy},
+  \bibinfo{person}{Alex Smola}, {and} \bibinfo{person}{Andrew McCallum}.}
+  \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Go for a Walk and Arrive at the Answer: Reasoning
+  Over Paths in Knowledge Bases using Reinforcement Learning}. In
+  \bibinfo{booktitle}{\emph{International Conference on Learning
+  Representations (ICLR)}}.
+\newblock
+
+
+\bibitem[Dhingra et~al\mbox{.}(2020)]%
+        {dhingra2020drkit}
+\bibfield{author}{\bibinfo{person}{Bhuwan Dhingra}, \bibinfo{person}{Manzil
+  Zaheer}, \bibinfo{person}{Vidhisha Balachandran}, \bibinfo{person}{Graham
+  Neubig}, \bibinfo{person}{Ruslan Salakhutdinov}, {and}
+  \bibinfo{person}{William~W. Cohen}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Differentiable Retrieval over Large Knowledge Bases
+  for Question Answering}. In \bibinfo{booktitle}{\emph{International Joint
+  Conference on Artificial Intelligence (IJCAI)}}.
+\newblock
+
+
+\bibitem[Efron(1979)]%
+        {efron1979}
+\bibfield{author}{\bibinfo{person}{Bradley Efron}.}
+  \bibinfo{year}{1979}\natexlab{}.
+\newblock \showarticletitle{Bootstrap Methods: Another Look at the Jackknife}.
+\newblock \bibinfo{journal}{\emph{The Annals of Statistics}}
+  \bibinfo{volume}{7}, \bibinfo{number}{1} (\bibinfo{year}{1979}),
+  \bibinfo{pages}{1--26}.
+\newblock
+
+
+\bibitem[Gardner and Mitchell(2015)]%
+        {gardner2015subgraph}
+\bibfield{author}{\bibinfo{person}{Matt Gardner} {and} \bibinfo{person}{Tom
+  Mitchell}.} \bibinfo{year}{2015}\natexlab{}.
+\newblock \showarticletitle{Efficient and Expressive Knowledge Base Completion
+  Using Subgraph Feature Extraction}. In \bibinfo{booktitle}{\emph{Proceedings
+  of the 2015 Conference on Empirical Methods in Natural Language Processing
+  (EMNLP)}}. \bibinfo{pages}{1488--1498}.
+\newblock
+
+
+\bibitem[He et~al\mbox{.}(2021)]%
+        {he2021nsm}
+\bibfield{author}{\bibinfo{person}{Gaole He}, \bibinfo{person}{Yunshi Lan},
+  \bibinfo{person}{Jing Jiang}, \bibinfo{person}{Wayne~Xin Zhao}, {and}
+  \bibinfo{person}{Ji-Rong Wen}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Improving Multi-hop Knowledge Base Question
+  Answering by Learning Intermediate Supervision Signals}. In
+  \bibinfo{booktitle}{\emph{ACM International Conference on Web Search and Data
+  Mining (WSDM)}}.
+\newblock
+
+
+\bibitem[Jiang et~al\mbox{.}(2023)]%
+        {jiang2023unikgqa}
+\bibfield{author}{\bibinfo{person}{Jinhao Jiang}, \bibinfo{person}{Kun Zhou},
+  \bibinfo{person}{Wayne~Xin Zhao}, {and} \bibinfo{person}{Ji-Rong Wen}.}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{{UniKGQA}: Unified Retrieval and Reasoning for
+  Solving Multi-hop Question Answering Over Knowledge Graph}. In
+  \bibinfo{booktitle}{\emph{International Conference on Learning
+  Representations (ICLR)}}.
+\newblock
+
+
+\bibitem[Lao et~al\mbox{.}(2011)]%
+        {lao2011pra}
+\bibfield{author}{\bibinfo{person}{Ni Lao}, \bibinfo{person}{Tom Mitchell},
+  {and} \bibinfo{person}{William~W. Cohen}.} \bibinfo{year}{2011}\natexlab{}.
+\newblock \showarticletitle{Random Walk Inference and Learning in A Large Scale
+  Knowledge Base}. In \bibinfo{booktitle}{\emph{Proceedings of the 2011
+  Conference on Empirical Methods in Natural Language Processing (EMNLP)}}.
+  \bibinfo{pages}{529--539}.
+\newblock
+
+
+\bibitem[Luo et~al\mbox{.}(2024)]%
+        {luo2024rog}
+\bibfield{author}{\bibinfo{person}{Linhao Luo}, \bibinfo{person}{Yuan-Fang Li},
+  \bibinfo{person}{Gholamreza Haffari}, {and} \bibinfo{person}{Shirui Pan}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Reasoning on Graphs: Faithful and Interpretable
+  Large Language Model Reasoning}. In \bibinfo{booktitle}{\emph{International
+  Conference on Learning Representations (ICLR)}}.
+\newblock
+
+
+\bibitem[Mavromatis and Karypis(2024)]%
+        {mavromatis2024gnnrag}
+\bibfield{author}{\bibinfo{person}{Costas Mavromatis} {and}
+  \bibinfo{person}{George Karypis}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{{GNN-RAG}: Graph Neural Retrieval for Large
+  Language Model Reasoning}.
+\newblock \bibinfo{journal}{\emph{arXiv preprint arXiv:2405.20139}}
+  (\bibinfo{year}{2024}).
+\newblock
+
+
+\bibitem[McNemar(1947)]%
+        {mcnemar1947}
+\bibfield{author}{\bibinfo{person}{Quinn McNemar}.}
+  \bibinfo{year}{1947}\natexlab{}.
+\newblock \showarticletitle{Note on the Sampling Error of the Difference
+  Between Correlated Proportions or Percentages}.
+\newblock \bibinfo{journal}{\emph{Psychometrika}} \bibinfo{volume}{12},
+  \bibinfo{number}{2} (\bibinfo{year}{1947}), \bibinfo{pages}{153--157}.
+\newblock
+
+
+\bibitem[Nogueira and Cho(2019)]%
+        {nogueira2019passage}
+\bibfield{author}{\bibinfo{person}{Rodrigo Nogueira} {and}
+  \bibinfo{person}{Kyunghyun Cho}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Passage Re-ranking with {BERT}}. In
+  \bibinfo{booktitle}{\emph{arXiv preprint arXiv:1901.04085}}.
+\newblock
+
+
+\bibitem[Nogueira et~al\mbox{.}(2020)]%
+        {nogueira2020monot5}
+\bibfield{author}{\bibinfo{person}{Rodrigo Nogueira}, \bibinfo{person}{Zhiying
+  Jiang}, \bibinfo{person}{Ronak Pradeep}, {and} \bibinfo{person}{Jimmy Lin}.}
+  \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Document Ranking with a Pretrained
+  Sequence-to-Sequence Model}. In \bibinfo{booktitle}{\emph{Findings of the
+  Association for Computational Linguistics: EMNLP}}.
+\newblock
+
+
+\bibitem[Peng et~al\mbox{.}(2023)]%
+        {peng2023rwkv}
+\bibfield{author}{\bibinfo{person}{Bo Peng}, \bibinfo{person}{Eric Alcaide},
+  \bibinfo{person}{Quentin Anthony}, \bibinfo{person}{Alon Albalak},
+  \bibinfo{person}{Samuel Arcadinho}, {et~al\mbox{.}}}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{{RWKV}: Reinventing {RNNs} for the Transformer
+  Era}. In \bibinfo{booktitle}{\emph{Findings of the Association for
+  Computational Linguistics: EMNLP}}.
+\newblock
+
+
+\bibitem[Peng et~al\mbox{.}(2025)]%
+        {peng2025rwkv7}
+\bibfield{author}{\bibinfo{person}{Bo Peng}, \bibinfo{person}{Ruichong Zhang},
+  \bibinfo{person}{Jonathan Peverell}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{{RWKV-7} ``Goose'' with Expressive Dynamic State
+  Evolution}.
+\newblock \bibinfo{journal}{\emph{arXiv preprint}} (\bibinfo{year}{2025}).
+\newblock
+
+
+\bibitem[Saxena et~al\mbox{.}(2022)]%
+        {saxena2022kgt5}
+\bibfield{author}{\bibinfo{person}{Apoorv Saxena}, \bibinfo{person}{Adrian
+  Kochsiek}, {and} \bibinfo{person}{Rainer Gemulla}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Sequence-to-Sequence Knowledge Graph Completion and
+  Question Answering}. In \bibinfo{booktitle}{\emph{Annual Meeting of the
+  Association for Computational Linguistics (ACL)}}.
+\newblock
+
+
+\bibitem[Saxena et~al\mbox{.}(2020)]%
+        {saxena2020embedkgqa}
+\bibfield{author}{\bibinfo{person}{Apoorv Saxena}, \bibinfo{person}{Aditay
+  Tripathi}, {and} \bibinfo{person}{Partha Talukdar}.}
+  \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Improving Multi-hop Question Answering over
+  Knowledge Graphs using Knowledge Base Embeddings}. In
+  \bibinfo{booktitle}{\emph{Annual Meeting of the Association for Computational
+  Linguistics (ACL)}}.
+\newblock
+
+
+\bibitem[Sui et~al\mbox{.}(2024)]%
+        {sui2024fidelis}
+\bibfield{author}{\bibinfo{person}{Yuan Sui}, \bibinfo{person}{Yufei He},
+  \bibinfo{person}{Nian Liu}, \bibinfo{person}{Xiaoxin He},
+  \bibinfo{person}{Kun Wang}, {and} \bibinfo{person}{Bryan Hooi}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{{FiDeLiS}: Faithful Reasoning in Large Language
+  Model for Knowledge Graph Question Answering}.
+\newblock \bibinfo{journal}{\emph{arXiv preprint arXiv:2405.13873}}
+  (\bibinfo{year}{2024}).
+\newblock
+
+
+\bibitem[Sun et~al\mbox{.}(2019)]%
+        {sun2019pullnet}
+\bibfield{author}{\bibinfo{person}{Haitian Sun}, \bibinfo{person}{Tania
+  Bedrax-Weiss}, {and} \bibinfo{person}{William~W. Cohen}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{{PullNet}: Open Domain Question Answering with
+  Iterative Retrieval on Knowledge Bases and Text}. In
+  \bibinfo{booktitle}{\emph{Conference on Empirical Methods in Natural Language
+  Processing and International Joint Conference on Natural Language Processing
+  (EMNLP-IJCNLP)}}.
+\newblock
+
+
+\bibitem[Sun et~al\mbox{.}(2018)]%
+        {sun2018graftnet}
+\bibfield{author}{\bibinfo{person}{Haitian Sun}, \bibinfo{person}{Bhuwan
+  Dhingra}, \bibinfo{person}{Manzil Zaheer}, \bibinfo{person}{Kathryn
+  Mazaitis}, \bibinfo{person}{Ruslan Salakhutdinov}, {and}
+  \bibinfo{person}{William~W. Cohen}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Open Domain Question Answering Using Early Fusion
+  of Knowledge Bases and Text}. In \bibinfo{booktitle}{\emph{Conference on
+  Empirical Methods in Natural Language Processing (EMNLP)}}.
+\newblock
+
+
+\bibitem[Sun et~al\mbox{.}(2024)]%
+        {sun2024tog}
+\bibfield{author}{\bibinfo{person}{Jiashuo Sun}, \bibinfo{person}{Chengjin Xu},
+  \bibinfo{person}{Lumingyuan Tang}, \bibinfo{person}{Saizhuo Wang},
+  \bibinfo{person}{Chen Lin}, \bibinfo{person}{Yeyun Gong},
+  \bibinfo{person}{Lionel~M. Ni}, \bibinfo{person}{Heung-Yeung Shum}, {and}
+  \bibinfo{person}{Jian Guo}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Think-on-Graph: Deep and Responsible Reasoning of
+  Large Language Model on Knowledge Graph}. In
+  \bibinfo{booktitle}{\emph{International Conference on Learning
+  Representations (ICLR)}}.
+\newblock
+
+
+\bibitem[Sun et~al\mbox{.}(2023)]%
+        {sun2023rankgpt}
+\bibfield{author}{\bibinfo{person}{Weiwei Sun}, \bibinfo{person}{Lingyong Yan},
+  \bibinfo{person}{Xinyu Ma}, \bibinfo{person}{Shuaiqiang Wang},
+  \bibinfo{person}{Pengjie Ren}, \bibinfo{person}{Zhumin Chen},
+  \bibinfo{person}{Dawei Yin}, {and} \bibinfo{person}{Zhaochun Ren}.}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Is {ChatGPT} Good at Search? Investigating Large
+  Language Models as Re-Ranking Agents}. In
+  \bibinfo{booktitle}{\emph{Conference on Empirical Methods in Natural Language
+  Processing (EMNLP)}}.
+\newblock
+
+
+\bibitem[Talmor and Berant(2018)]%
+        {talmor2018cwq}
+\bibfield{author}{\bibinfo{person}{Alon Talmor} {and} \bibinfo{person}{Jonathan
+  Berant}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{The Web as a Knowledge-Base for Answering Complex
+  Questions}. In \bibinfo{booktitle}{\emph{Conference of the North American
+  Chapter of the Association for Computational Linguistics (NAACL)}}.
+\newblock
+
+
+\bibitem[Xiong et~al\mbox{.}(2017)]%
+        {xiong2017deeppath}
+\bibfield{author}{\bibinfo{person}{Wenhan Xiong}, \bibinfo{person}{Thien
+  Hoang}, {and} \bibinfo{person}{William~Yang Wang}.}
+  \bibinfo{year}{2017}\natexlab{}.
+\newblock \showarticletitle{{DeepPath}: A Reinforcement Learning Method for
+  Knowledge Graph Reasoning}. In \bibinfo{booktitle}{\emph{Proceedings of the
+  2017 Conference on Empirical Methods in Natural Language Processing
+  (EMNLP)}}. \bibinfo{pages}{564--573}.
+\newblock
+
+
+\bibitem[Yang et~al\mbox{.}(2024)]%
+        {yang2024fla}
+\bibfield{author}{\bibinfo{person}{Songlin Yang}, \bibinfo{person}{Bailin
+  Wang}, \bibinfo{person}{Yikang Shen}, \bibinfo{person}{Rameswar Panda}, {and}
+  \bibinfo{person}{Yoon Kim}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Gated Linear Attention Transformers with
+  Hardware-Efficient Training}. In \bibinfo{booktitle}{\emph{International
+  Conference on Machine Learning (ICML)}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2022)]%
+        {zhang2022sr}
+\bibfield{author}{\bibinfo{person}{Jing Zhang}, \bibinfo{person}{Xiaokang
+  Zhang}, \bibinfo{person}{Jifan Yu}, \bibinfo{person}{Jian Tang},
+  \bibinfo{person}{Jie Tang}, \bibinfo{person}{Cuiping Li}, {and}
+  \bibinfo{person}{Hong Chen}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Subgraph Retrieval Enhanced Model for Multi-hop
+  Knowledge Base Question Answering}. In \bibinfo{booktitle}{\emph{Annual
+  Meeting of the Association for Computational Linguistics (ACL)}}.
+\newblock
+
+
+\bibitem[Zhang(2022)]%
+        {zhang2022arcaneqa}
+\bibfield{author}{\bibinfo{person}{Kun Zhang}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{{ArcaneQA}: Adaptive Program Induction over
+  Knowledge Base}. In \bibinfo{booktitle}{\emph{International Conference on
+  Computational Linguistics (COLING)}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2018)]%
+        {zhang2017metaqa}
+\bibfield{author}{\bibinfo{person}{Yuyu Zhang}, \bibinfo{person}{Hanjun Dai},
+  \bibinfo{person}{Zornitsa Kozareva}, \bibinfo{person}{Alexander~J. Smola},
+  {and} \bibinfo{person}{Le Song}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Variational Reasoning for Question Answering with
+  Knowledge Graph}. In \bibinfo{booktitle}{\emph{AAAI Conference on Artificial
+  Intelligence}}.
+\newblock
+
+
+\bibitem[Zhuang et~al\mbox{.}(2023)]%
+        {zhuang2023rankt5}
+\bibfield{author}{\bibinfo{person}{Honglei Zhuang}, \bibinfo{person}{Zhen Qin},
+  \bibinfo{person}{Rolf Jagerman}, \bibinfo{person}{Kai Hui},
+  \bibinfo{person}{Ji Ma}, \bibinfo{person}{Jing Lu}, \bibinfo{person}{Jianmo
+  Ni}, \bibinfo{person}{Xuanhui Wang}, {and} \bibinfo{person}{Michael
+  Bendersky}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{{RankT5}: Fine-Tuning {T5} for Text Ranking with
+  Ranking Losses}. In \bibinfo{booktitle}{\emph{International ACM SIGIR
+  Conference on Research and Development in Information Retrieval (SIGIR)}}.
+\newblock
+
+
+\end{thebibliography}

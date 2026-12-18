@@ -23,13 +23,22 @@ python ext_rerank.py llm --model Qwen/Qwen2.5-0.5B-Instruct \
     --mined mined_webqsp_test_vghn.jsonl --path --out qwen_path_test.json
 """
 import argparse
+import hashlib
 import json
 import os
+import random
 import re
 import time
 
+import numpy as np
 import torch
 import torch.nn as nn
+
+DATA = os.environ.get("GOOSERAG_ROGQA", r"E:\GooseRAG\data\rog_qa")
+
+
+def norm_q(q):
+    return re.sub(r"[^a-z0-9]+", " ", q.lower()).strip()
 
 
 def fmt_path(rels):
@@ -76,36 +85,94 @@ class CrossEncoder(nn.Module):
         return self.head(pooled.float())
 
 
-def load_groups(path, max_cands):
-    groups = []
-    with open(path, encoding="utf-8") as f:
-        for line in f:
-            if not line.strip():
-                continue
-            r = json.loads(line)
-            cands = r.get("cands") or []
-            if max_cands:
-                cands = cands[:max_cands]
-            if not cands or not any(c.get("label") for c in cands):
-                continue
-            groups.append((r["question"], cands))
-    return groups
-
-
 def tokenize(tok, texts, max_len):
     return tok(texts, padding=True, truncation=True, max_length=max_len,
                return_tensors="pt")
 
 
+def score_group(model, tok, q, cands, args, dev, bf16, chunk=0):
+    texts = [build_text(q, c["rels"], c["entity"], args.path) for c in cands]
+    chunk = chunk or len(texts)
+    parts = []
+    for i in range(0, len(texts), chunk):
+        batch = tokenize(tok, texts[i:i + chunk], args.max_len)
+        batch = {k: v.to(dev) for k, v in batch.items()}
+        with torch.autocast("cuda", dtype=bf16):
+            logits = model(batch["input_ids"], batch["attention_mask"])
+        parts.append((logits[:, 1] - logits[:, 0]).float())
+    return torch.cat(parts)
+
+
+@torch.no_grad()
+def eval_val(model, tok, groups, args, dev, bf16):
+    model.eval()
+    hit = tot = 0
+    for g in groups:
+        q, cands = g["question"], g["cands"]
+        pos = [i for i, c in enumerate(cands) if int(c.get("label", 0)) == 1]
+        if not pos:
+            continue
+        s = score_group(model, tok, q, cands, args, dev, bf16,
+                        getattr(args, "chunk", 0))
+        tot += 1
+        hit += int(int(s.argmax().item()) in pos)
+    model.train()
+    return hit / max(tot, 1), tot
+
+
+def prepare_groups(args):
+    """Identical to train_verifier_listwise.py: same candidate sampling (positives
+    kept + seeded negative sample to max_cands), same val/test leak filter, same
+    md5 90/10 train/val split, same per-epoch shuffle."""
+    groups = []
+    with open(args.groups, encoding="utf-8") as f:
+        for line in f:
+            if not line.strip():
+                continue
+            r = json.loads(line)
+            cands = r.get("cands") or []
+            if cands:
+                groups.append({"question": r["question"], "cands": cands})
+    if args.max_cands > 0:
+        rng = random.Random(args.seed)
+        kept = []
+        for g in groups:
+            pos = [c for c in g["cands"] if int(c["label"]) == 1]
+            neg = [c for c in g["cands"] if int(c["label"]) == 0]
+            rng.shuffle(neg)
+            cands = pos + neg[:max(args.max_cands - len(pos), 0)]
+            rng.shuffle(cands)
+            kept.append({"question": g["question"], "cands": cands})
+        groups = kept
+        print(f"truncated to <= {args.max_cands} cands/group", flush=True)
+    eval_q = set()
+    for sp in ("validation", "test"):
+        p = os.path.join(DATA, args.dataset, f"{sp}.jsonl")
+        if os.path.exists(p):
+            for line in open(p, encoding="utf-8"):
+                if line.strip():
+                    q = json.loads(line).get("question")
+                    if q:
+                        eval_q.add(norm_q(q))
+    n0 = len(groups)
+    groups = [g for g in groups if norm_q(g["question"]) not in eval_q]
+    print(f"groups={len(groups)} (removed {n0-len(groups)} leaked)", flush=True)
+    tr, va = [], []
+    for g in groups:
+        h = int(hashlib.md5(g["question"].encode()).hexdigest(), 16) % 10
+        (va if h == 0 else tr).append(g)
+    print(f"train_groups={len(tr)} val_groups={len(va)}", flush=True)
+    return tr, va
+
+
 def train(args):
-    if getattr(args, "seed", -1) >= 0:
-        import random
-        import numpy as np
-        random.seed(args.seed)
-        np.random.seed(args.seed)
-        torch.manual_seed(args.seed)
-        torch.cuda.manual_seed_all(args.seed)
-        print(f"seed={args.seed}", flush=True)
+    random.seed(args.seed)
+    np.random.seed(args.seed)
+    torch.manual_seed(args.seed)
+    torch.cuda.manual_seed_all(args.seed)
+    torch.backends.cudnn.deterministic = True
+    torch.backends.cudnn.benchmark = False
+    print(f"seed={args.seed}", flush=True)
     from transformers import AutoTokenizer
     dev = "cuda"
     tok = AutoTokenizer.from_pretrained(args.model)
@@ -117,43 +184,52 @@ def train(args):
         model.enc.gradient_checkpointing_enable()
         model.enc.enable_input_require_grads()
         print("gradient checkpointing on", flush=True)
-    groups = load_groups(args.groups, args.max_cands)
-    print(f"groups={len(groups)}", flush=True)
+    tr, va = prepare_groups(args)
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr)
     accum = max(1, args.accum)
     bf16 = torch.bfloat16
+    best_hit, best_state = -1.0, None
     for ep in range(args.epochs):
         t0 = time.time()
         tot = 0.0
         opt.zero_grad()
-        for gi, (q, cands) in enumerate(groups):
-            texts = [build_text(q, c["rels"], c["entity"], args.path) for c in cands]
-            labels = torch.tensor([1 if c["label"] else 0 for c in cands], device=dev)
+        random.shuffle(tr)
+        model.train()
+        for gi, g in enumerate(tr):
+            q, cands = g["question"], g["cands"]
+            labels = torch.tensor([1 if int(c["label"]) == 1 else 0 for c in cands], device=dev)
             pos = labels.nonzero().flatten()
             if len(pos) == 0:
                 continue
-            chunk = getattr(args, "chunk", 0) or len(texts)
-            parts = []
-            for i in range(0, len(texts), chunk):
-                batch = tokenize(tok, texts[i:i + chunk], args.max_len)
-                batch = {k: v.to(dev) for k, v in batch.items()}
-                with torch.autocast("cuda", dtype=bf16):
-                    logits = model(batch["input_ids"], batch["attention_mask"])
-                parts.append(logits[:, 1] - logits[:, 0])
-            scores = torch.cat(parts)
-            # listwise softmax over candidates, CE on the gold candidates
-            logp = torch.log_softmax(scores, dim=0)
-            loss = -logp[pos].mean() / accum
+            scores = score_group(model, tok, q, cands, args, dev, bf16,
+                                 getattr(args, "chunk", 0))
+            # Same objective as train_verifier_listwise.py: minus the log of the
+            # probability mass placed on the gold set,
+            #   logsumexp(all) - logsumexp(positives),
+            # not the mean of per-positive -log softmax (which differs whenever a
+            # question has several gold answers; 1,060/2,218 WebQSP groups do).
+            loss = (torch.logsumexp(scores, dim=0) - torch.logsumexp(scores[pos], dim=0)) / accum
             loss.backward()
             if (gi + 1) % accum == 0:
                 opt.step()
                 opt.zero_grad()
             tot += float(loss) * accum
             if (gi + 1) % 200 == 0:
-                print(f"ep{ep} {gi+1}/{len(groups)} loss={tot/(gi+1):.4f} "
+                print(f"ep{ep} {gi+1}/{len(tr)} loss={tot/(gi+1):.4f} "
                       f"{time.time()-t0:.0f}s", flush=True)
-        print(f"epoch {ep+1} loss={tot/max(len(groups),1):.4f} {time.time()-t0:.0f}s", flush=True)
-    torch.save({"model": args.model, "state": model.state_dict()}, args.out)
+        opt.step()
+        opt.zero_grad()
+        hit, nval = eval_val(model, tok, va, args, dev, bf16)
+        print(f"epoch {ep+1} loss={tot/max(len(tr),1):.4f} "
+              f"val_hit1={hit:.4f} n={nval} {time.time()-t0:.0f}s", flush=True)
+        if hit > best_hit:
+            best_hit = hit
+            best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
+    torch.save({"model": args.model, "state": best_state, "val_hit1": best_hit,
+                "seed": args.seed, "epochs": args.epochs, "lr": args.lr,
+                "max_len": args.max_len, "max_cands": args.max_cands,
+                "path": bool(args.path)}, args.out)
+    print(f"best val_hit1={best_hit:.4f}", flush=True)
     print("saved", args.out, flush=True)
 
 
@@ -185,7 +261,8 @@ def eval_ce(args):
                 continue
             batch = tokenize(tok, texts, args.max_len)
             batch = {k: v.to(dev) for k, v in batch.items()}
-            logits = model(batch["input_ids"], batch["attention_mask"])
+            with torch.autocast("cuda", dtype=torch.bfloat16):
+                logits = model(batch["input_ids"], batch["attention_mask"])
             scores = (logits[:, 1] - logits[:, 0]).float().cpu()
             order = torch.argsort(-scores)
             top = cand[int(order[0])][0]
@@ -273,6 +350,7 @@ def main():
 
     t = sub.add_parser("train")
     t.add_argument("--model", default="bert-base-uncased")
+    t.add_argument("--dataset", default="webqsp", choices=["webqsp", "cwq", "metaqa"])
     t.add_argument("--groups", required=True)
     t.add_argument("--path", action="store_true")
     t.add_argument("--epochs", type=int, default=2)
@@ -282,8 +360,8 @@ def main():
     t.add_argument("--max-len", type=int, default=192)
     t.add_argument("--grad-ckpt", action="store_true")
     t.add_argument("--chunk", type=int, default=0)
-    t.add_argument("--seed", type=int, default=-1,
-                   help="if >=0, fix torch/numpy/random seeds before training")
+    t.add_argument("--seed", type=int, default=42,
+                   help="random seed (same seed as train_verifier_listwise.py)")
     t.add_argument("--out", required=True)
 
     e = sub.add_parser("eval")

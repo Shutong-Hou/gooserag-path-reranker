@@ -32,8 +32,8 @@
 \email{praxel.cn@gmail.com}
 
 \begin{abstract}
-We release \textsc{GooseRAG}, a reusable resource for knowledge-graph question answering (KGQA) retrieval: a 0.19B RWKV-7 path-conditioned reranker, its walker and relation head, per-question dumps for every experiment, and a frozen evaluation protocol with scripts that reproduce each table and figure. It answers a measurement question: given a candidate set produced by any retriever, how much does the relation path itself contribute to ranking?
-Under a twin control (identical data, recipe and pool) the path lifts top-1 accuracy from 47.7 to 57.1 on WebQSP ($+9.5$) and from 57.2 to 89.1 on full MetaQA ($+31.9$); on the answer-disjoint clean residues (test gold absent from training gold) the gains are larger, $+18.1$ on WebQSP ($n=588$) and $+47.4$ on MetaQA ($n=407$). The effect is not tied to our backbone: a BERT-base cross-encoder gains $+13.5$ from the same path and our RWKV $+9.5$, and the three trained encoders are statistically indistinguishable (57.1/57.6/57.1), while a 0.5B LLM is near chance zero-shot and reaches 59.8 when trained. Without retraining, the verifier lifts RoG-7B's ranking from 60.9 to 66.1 (beam 3) and 47.7 to 66.7 (beam 10), and end-to-end accuracy from 73.8 to 75.6 with RoG's reader fixed. Insertion costs $+26$\,ms and $+2.2$\,GB in one batched pass per query. The resource also delimits the method: gains shrink with path length ($+18.2$ on 1-hop vs.\ $+3.5$ on 2-hop WebQSP) and across datasets ($+31.9$/$+9.5$/$+2.4$), the full relation sequence carries the gain (a relation-\emph{type} summary did not replicate, $-1.5$ over three), and transfer to a graph host appears only where that host is unsure ($-1.9$ averaged, $+9.6$ where it emits 21+ candidates). Code, logs, negative results and the protocol are public at the URL in \S\ref{sec:resource}.
+We release \textsc{GooseRAG}, a reusable resource for knowledge-graph question answering (KGQA) retrieval: a 0.19B RWKV-7 path-conditioned reranker, its walker and relation head, per-question hit files for every paired significance test, and a frozen evaluation protocol with scripts that reproduce each table and figure. It answers a measurement question: given a candidate set produced by any retriever, how much does the relation path itself contribute to ranking?
+Under a twin control (identical data, recipe and pool) the path lifts top-1 accuracy from 47.7 to 57.1 on WebQSP ($+9.5$) and from 57.2 to 89.1 on full MetaQA ($+31.9$); on the answer-disjoint clean residues (test gold absent from training gold) the gains are larger, $+18.1$ on WebQSP ($n=588$) and $+47.4$ on MetaQA ($n=407$). The effect is not tied to our backbone: a BERT-base cross-encoder gains $+10.4$ from the same path and our RWKV $+9.5$, while under the matched recipe our 191M verifier reaches 57.1 against 54.3 (BERT) and 52.1 (T5); a 0.5B LLM is near chance zero-shot and reaches 59.62 when trained. Without retraining, the verifier lifts RoG-7B's ranking from 60.9 to 66.1 (beam 3) and 47.7 to 66.7 (beam 10), and end-to-end accuracy from 73.8 to 75.6 with RoG's reader fixed. Insertion costs $+26$\,ms in one batched pass per query; a standalone verification pass peaks at 1.8\,GB, and the full shared-backbone system at 2.2\,GB. The resource also delimits the method: gains shrink with path length ($+18.2$ on 1-hop vs.\ $+3.5$ on 2-hop WebQSP) and across datasets ($+31.9$/$+9.5$/$+2.4$), the full relation sequence carries the gain (a relation-\emph{type} summary did not replicate, $-1.5$ over three), and transfer to a graph host appears only where that host is unsure ($-1.8$ averaged, $+7.5$ where it emits 21+ candidates). Code, logs, negative results and the protocol are public at the URL in \S\ref{sec:resource}.
 \end{abstract}
 
 \ccsdesc[500]{Information systems~Question answering}
@@ -48,24 +48,22 @@ Under a twin control (identical data, recipe and pool) the path lifts top-1 accu
 \section{Introduction}
 \label{sec:intro}
 
-Multi-hop knowledge-graph question answering (KGQA) is usually decomposed into retrieval and reasoning. The strongest recent systems place a 7B-parameter language model at the centre: RoG~\cite{luo2024rog} has the LLM plan relation paths over the question subgraph and then reason over the retrieved triples, reporting 85.7\% H@1 on WebQSP with Llama-2-7B. Smaller transductive systems such as NSM~\cite{he2021nsm} (110M) and KGT5~\cite{saxena2022kgt5} (60M) avoid the LLM but require a dense entity table or an entity-linking pipeline.
+Multi-hop knowledge-graph question answering (KGQA) usually decomposes into retrieval and reasoning. The strongest systems centre on a 7B language model: RoG~\cite{luo2024rog} plans relation paths over the question subgraph and reasons over the retrieved triples, reporting 85.7\% H@1 on WebQSP with Llama-2-7B. Smaller transductive systems such as NSM~\cite{he2021nsm} (110M) and KGT5~\cite{saxena2022kgt5} (60M) avoid the LLM but need a dense entity table or entity linking.
 
-This paper starts from a narrower question: \emph{given a candidate set produced by any retriever, what is the cheapest signal that reliably improves top-1 ranking?} Our answer is the relation path that the retriever already followed to reach each candidate---a short string that most rerankers discard.
-
-We instantiate the idea as a 0.19B RWKV-7~\cite{peng2023rwkv,peng2025rwkv7} cross-encoder that scores \texttt{(question, relation path, candidate)} with a linear head. It shares its backbone with our own graph walker, adds no parameters at inference, trains listwise in roughly seven minutes on one RTX~4090, and can be dropped onto the candidate set of a completely different retriever without any modification of that retriever. We call the resulting system \textsc{GooseRAG}.
+We ask a narrower question: \emph{given a candidate set from any retriever, what is the cheapest signal that reliably improves top-1 ranking?} Our answer is the relation path the retriever already followed to reach each candidate---a short string most rerankers discard. We instantiate a 0.19B RWKV-7~\cite{peng2023rwkv,peng2025rwkv7} cross-encoder scoring \texttt{(question, relation path, candidate)} with a linear head. It shares its backbone with our graph walker, adds no parameters at inference, trains listwise in roughly seven minutes on one RTX~4090, and drops onto another retriever's candidates unchanged (\textsc{GooseRAG}).
 
 \paragraph{What we find.}
 \begin{enumerate}
-\item \textbf{Path conditioning is the dominant ranking signal.} Holding the training data, the recipe, the candidate pool and the scoring rule fixed (a ``twin'' control we introduce in \S\ref{sec:twin}), adding the path to the prompt lifts H@1 by $+9.5$ points on WebQSP and $+31.9$ on the full MetaQA test set; on the answer-disjoint clean residues the gains are larger still ($+18.1$ and $+47.4$; \S\ref{sec:twin}).
-\item \textbf{The verifier is portable across retrievers.} Trained on our walker's candidates, it reranks RoG-7B's candidates with no retraining: $60.9\to66.1$ ($+5.2$, $p=8.5\times10^{-7}$); with RoG's own reader held fixed, end-to-end accuracy rises from 73.8 to 75.6 ($p=4.2\times10^{-4}$). When RoG emits twice as many candidates its own ranking collapses to 47.7, while ours stays at 66.7 ($+18.9$): extra recall is only realised by a competent reranker.
-\item \textbf{Insertion is cheap.} A cross-encoder performs one forward pass per candidate and no autoregressive decoding, so all candidates of a question are scored in a single batch: $+26$\,ms and $+2.2$\,GB on top of the host retriever. Scoring candidates one at a time would cost $+428$\,ms, which is what an LLM-based reranker is forced to do.
-\item \textbf{The benefit has a quantitative boundary, and replication corrects a prescription.} It shrinks with path length (1-hop: $+18.2$; 2-hop: $+3.5$ on WebQSP) and in magnitude across datasets ($+31.9$ MetaQA, $+9.5$ WebQSP, $+2.4$ CWQ), tracking positive density and relation-vocabulary size. The CWQ twin replicates on three seeds ($+1.90/+2.24/+3.04$), and replication withdraws a cheaper prescription: a relation-\emph{type} summary that matched the full chain on one seed does not on the other two ($-1.47$ overall; \S\ref{sec:boundary}).
-\item \textbf{The same verifier can buy back retrieval budget.} Guiding the beam by verifier score lets a 20-wide beam match a 200-wide beam (56.12 vs.\ 56.18) at a tenth of the search.
-\item \textbf{The gain is the path, not the backbone.} On the same pool, a BERT-base cross-encoder trained with the same objective and input gains $+13.5$ from the path and our RWKV verifier $+9.5$---both large, sized by the headroom each baseline leaves. At this scale the backbone does not separate: the three trained sub-0.2B encoders span 0.5 points (57.1/57.6/57.1) with no paired difference, while a 0.5B decoder trained the same way reaches 59.8 and the same 0.5B zero-shot is near chance (7--9\%). The signal must be learned; we compete on cost.
+\item \textbf{Path conditioning is the dominant ranking signal.} Holding the training data, recipe, candidate pool and scoring rule fixed (a ``twin'' control, \S\ref{sec:twin}), adding the path to the prompt lifts H@1 by $+9.5$ on WebQSP and $+31.9$ on full MetaQA; on the answer-disjoint clean residues the gains are larger ($+18.1$ and $+47.4$).
+\item \textbf{The verifier is portable across retrievers.} Trained on our walker's candidates, it reranks RoG-7B with no retraining: $60.9\to66.1$ ($p=8.5\times10^{-7}$); with RoG's reader fixed, end-to-end accuracy rises 73.8 to 75.6 ($p=4.2\times10^{-4}$). When RoG emits twice as many candidates its ranking collapses to 47.7 while ours stays at 66.7 ($+18.9$): extra recall needs a competent reranker.
+\item \textbf{Insertion is cheap.} All candidates are scored in one batched forward pass: $+26$\,ms per query; a standalone verification pass peaks at 1.8\,GB (2.2\,GB for the shared-backbone system), versus $+428$\,ms serial scoring for an LLM reranker.
+\item \textbf{A quantitative boundary, and a withdrawn prescription.} Gains shrink with path length (1-hop $+18.2$, 2-hop $+3.5$) and across datasets ($+31.9$ MetaQA, $+9.5$ WebQSP, $+2.4$ CWQ), tracking relation-vocabulary size and pool answer density. The CWQ twin replicates ($+1.90/+2.24/+3.04$), and replication withdraws a cheaper relation-\emph{type} summary that matched once but not on two further seeds ($-1.47$; \S\ref{sec:boundary}).
+\item \textbf{Buying back retrieval budget.} Verifier-guided pruning lets a 20-wide beam match a 200-wide beam (56.12 vs.\ 56.18) at a tenth of the search.
+\item \textbf{The gain is the path, not the backbone.} A BERT-base cross-encoder trained with the same data, objective and input gains $+10.4$ from the path and our RWKV $+9.5$; under the matched recipe our 191M RWKV reaches 57.1 vs.\ 54.3 (BERT) and 52.1 (T5), a 0.5B decoder reaches 59.62, and the same 0.5B zero-shot is near chance (7--9\%).
 \end{enumerate}
 
 \paragraph{What this is not.}
-Not a new architecture: a shared recurrent backbone, a path-conditioned prompt and a linear head. Not state of the art: NSM (110M, 68.7\% WebQSP~\cite{he2021nsm}) dominates us. Not the strongest reranker: BERT-base with the same path is statistically indistinguishable from ours ($p=0.23$ and $p=0.55$) at half the parameters (\S\ref{sec:external}). Our claim is what the path is worth and how cheaply it plugs in; we report every negative result (\S\ref{sec:neg}).
+Not a new architecture (a shared recurrent backbone, a path-conditioned prompt and a linear head), not state of the art (NSM, 110M, 68.7\% WebQSP~\cite{he2021nsm}, dominates the full pipeline), and not claimed as the best reranker: a 0.5B decoder trained the same way reaches 59.62. We claim what the path is worth and how cheaply it plugs in, and report every negative result (\S\ref{sec:neg}).
 
 %% ---------------------------------------------------------------- 2
 \section{The GooseRAG resource}
@@ -74,14 +72,9 @@ Not a new architecture: a shared recurrent backbone, a path-conditioned prompt a
 \paragraph{Pipeline.} A 191M RWKV-7 backbone, a relation head trained with gold paths and hard negatives, a beam walker (beam 200, top-15 relations, 2--3 hops) that emits candidates annotated with the relation sequence that reached them, and a cross-encoder scoring \texttt{(question, relation path, candidate)} listwise; walker and verifier share one set of weights.
 
 \paragraph{What is released.}
-(i) All code, with the frozen hyper-parameters as default arguments, so an omitted flag still follows the protocol.
-(ii) Per-question result dumps for every experiment, including the paired-test inputs, so significance claims can be recomputed without a GPU.
-(iii) All training, evaluation and analysis logs.
-(iv) The negative results---cross-KG zero-shot, hard-negative mining, top-$15\to25$ relations, beam 400, long-context reuse, the withdrawn relation-type prescription, and the second-host boundary of \S\ref{sec:portable-results}---as runnable configurations rather than prose.
-(v) A README from a bare 24\,GB machine: environment, data placement, five commands for the main table, expected numbers, and each table/figure's command.
-Checkpoints (0.6--0.8\,GB each) are regenerated rather than shipped: about seven minutes for the verifier, twenty for the relation head, on one GPU.
+(i) All code; frozen hyper-parameters are recorded in \texttt{PROTOCOL.md}, repeated verbatim in every released command, and used as defaults in the main evaluation script. (ii) Per-question hit files for every paired significance test and aggregate results for all runs, so significance claims can be recomputed without a GPU (the 41\,MB candidate dumps are regenerated by \texttt{eval\_e2e.py -{}-dump}). (iii) All training, evaluation and analysis logs. (iv) Negative results---cross-KG zero-shot, hard-negative mining, top-$15\to25$ relations, beam 400, long-context reuse, the withdrawn relation-type prescription, and the second-host boundary---as runnable configurations. (v) A README from a bare 24\,GB machine with environment, data placement, commands, expected numbers and per-table commands. Checkpoints (0.6--0.8\,GB) are regenerated rather than shipped: about seven minutes for the verifier and twenty for the relation head on one GPU.
 
-\paragraph{Protocol as a first-class artifact.} The evaluation protocol (pool construction, the $n=1{,}627$ denominator, exact-string H@1, paired McNemar with bootstrap intervals) is a separate versioned file; the evaluation defaults encode it, so any deviation is visible in the command recorded next to each result file.
+\paragraph{Protocol as a first-class artifact.} The evaluation protocol (pool construction, the $n=1{,}627$ denominator, exact-string H@1, paired McNemar with bootstrap intervals) is a separate versioned file; each result file records the command that produced it, so any deviation from the protocol is visible.
 
 \paragraph{Reuse and availability.} The reranker applies to any retriever that emits \texttt{(question, path, candidate)} triples with a recall-oriented pool (\S\ref{sec:portable-results}): no retraining, no access to the host model, one forward pass per candidate; re-fitting to a new knowledge graph costs about seven minutes. The resource is public at \url{https://github.com/Shutong-Hou/gooserag-path-reranker} (no login required). Code is MIT-licensed; datasets and the RWKV/RoG weights keep their original licences and are not redistributed; a SHA-256 manifest of shipped result files is included.
 
@@ -90,13 +83,13 @@ Checkpoints (0.6--0.8\,GB each) are regenerated rather than shipped: about seven
 \label{sec:related}
 
 \paragraph{Retrieval-then-reason KGQA.}
-NSM~\cite{he2021nsm} learns a symbolic search over a dense entity table; KGT5~\cite{saxena2022kgt5} casts KGQA as sequence-to-sequence generation over entity titles; EmbedKGQA~\cite{saxena2020embedkgqa} scores answers with knowledge-base embeddings. Earlier subgraph-retrieval systems score answers over iteratively retrieved subgraphs (GraftNet~\cite{sun2018graftnet}, PullNet~\cite{sun2019pullnet}, DrKIT~\cite{dhingra2020drkit}), and program-induction systems generate answers directly~\cite{zhang2022arcaneqa}; all are transductive or generation-bound. SR~\cite{zhang2022sr} and UniKGQA~\cite{jiang2023unikgqa} keep a retriever in the loop with a GNN. The frontier uses an LLM to plan paths (RoG~\cite{luo2024rog}) and reason over the subgraph; GNN-RAG~\cite{mavromatis2024gnnrag} replaces LLM planning with GNN retrieval. Our layer sits \emph{downstream} of all of them: we neither plan nor reason, we rank the triples a retriever already produced, which is why a verifier trained on our walker transfers to RoG's candidates without retraining.
+NSM~\cite{he2021nsm} searches a dense entity table; KGT5~\cite{saxena2022kgt5} generates answers over entity titles; EmbedKGQA~\cite{saxena2020embedkgqa} uses knowledge-base embeddings. Subgraph systems score iteratively retrieved subgraphs (GraftNet~\cite{sun2018graftnet}, PullNet~\cite{sun2019pullnet}, DrKIT~\cite{dhingra2020drkit}); all are transductive or generation-bound. SR~\cite{zhang2022sr} and UniKGQA~\cite{jiang2023unikgqa} keep a GNN retriever in the loop; RoG~\cite{luo2024rog} has an LLM plan paths and reason over the subgraph, and GNN-RAG~\cite{mavromatis2024gnnrag} replaces LLM planning with GNN retrieval. We sit \emph{downstream} of all of them: we neither plan nor reason, only rank the triples a retriever already produced, which is why a verifier trained on our walker transfers to RoG unchanged.
 
-\paragraph{Path scoring and path planning.}
-PRA~\cite{lao2011pra} and subgraph feature extraction~\cite{gardner2015subgraph} rank answers by the paths that reach them; DeepPath~\cite{xiong2017deeppath} and Go for a Walk~\cite{das2018gowalk} learn path-finding policies---these \emph{search for} paths at inference. A second line uses paths as reasoning traces (ToG~\cite{sun2024tog}, FiDeLiS~\cite{sui2024fidelis}) and still consumes an LLM at inference. Our contribution is orthogonal: the path is \emph{given} by whatever retriever produced the candidate, and we measure what a path-conditioned scorer adds at the ranking stage---lifting it onto another retriever's paths unchanged.
+\paragraph{Path scoring and planning.}
+PRA~\cite{lao2011pra} and subgraph features~\cite{gardner2015subgraph} rank answers by the paths that reach them; DeepPath~\cite{xiong2017deeppath} and Go for a Walk~\cite{das2018gowalk} learn path-finding policies and \emph{search for} paths at inference; ToG~\cite{sun2024tog} and FiDeLiS~\cite{sui2024fidelis} use paths as reasoning traces with an LLM. Our path is \emph{given} by whatever retriever produced the candidate; we measure what a path-conditioned scorer adds at the ranking stage.
 
 \paragraph{Reranking and backbones.}
-Cross-encoders such as monoBERT~\cite{nogueira2019passage} and ColBERT~\cite{khattab2020colbert} are portable but structure-blind; seq2seq rerankers such as monoT5~\cite{nogueira2020monot5} and RankT5~\cite{zhuang2023rankt5} read flat text; LLM listwise rerankers~\cite{sun2023rankgpt} buy context with extra autoregressive calls, and dense pipelines~\cite{karpukhin2020dpr} assume flat text. Ours is a cross-encoder over \texttt{(question, relation path, entity)}: cheap per item, conditioned on structure rerankers never see, sharing one RWKV-7~\cite{peng2023rwkv,peng2025rwkv7} backbone with our walker, whose linear kernels come from FLA~\cite{yang2024fla}; a long-context state-reuse advantage did \emph{not} materialise (\S\ref{sec:neg}), so we make no such claim.
+Cross-encoders such as monoBERT~\cite{nogueira2019passage} are portable but structure-blind; monoT5~\cite{nogueira2020monot5} reads flat text; LLM listwise rerankers~\cite{sun2023rankgpt} buy context with autoregressive calls. Ours scores \texttt{(question, relation path, entity)} per candidate in one pass, sharing an RWKV-7~\cite{peng2023rwkv,peng2025rwkv7} backbone with our walker (linear kernels from FLA~\cite{yang2024fla}); a long-context state-reuse advantage did \emph{not} materialise (\S\ref{sec:neg}).
 
 %% ---------------------------------------------------------------- 3
 \section{Method}
@@ -104,7 +97,7 @@ Cross-encoders such as monoBERT~\cite{nogueira2019passage} and ColBERT~\cite{kha
 
 \subsection{Shared backbone and graph walker}
 \label{sec:walker}
-The backbone is RWKV7-Goose-World2.8-0.1B (191M parameters). A relation head scores \texttt{(question, relation prefix)} $\rightarrow$ next relation and is trained with positives from gold paths and hard negatives---high-scoring wrong entities produced by a first verifier pass. Beam search (beam 200, top-15 relations per node, at most 128 children per relation, at most 2 hops, $\beta=2.0$, $\gamma=0.5$, generic relations banned) yields up to 200 candidates, each annotated with the relation sequence that produced it. On WebQSP the gold answer is inside this pool for 78.3\% of questions (1,274 of 1,627). This is a \emph{recall} quantity measured under one fixed walker configuration; being in the pool is necessary but not sufficient to be ranked first, and the remaining 353 questions (21.7\%) are unrecoverable at the ranking stage by construction: 12 have an empty candidate pool and 341 have a non-empty pool without the gold answer.
+The backbone is RWKV7-Goose-World2.8-0.1B (191M parameters). A relation head scores \texttt{(question, relation prefix)} $\rightarrow$ next relation and is trained with positives from gold paths and hard negatives---high-scoring wrong entities produced by a first verifier pass. Beam search (beam 200, top-15 relations per node, at most 128 children per relation, at most 2 hops, $\beta=2.0$, $\gamma=0.5$, generic relations banned) produces a pool of unique candidates, of which the top 200 walker-ranked ones are rescored by the verifier, each annotated with the relation sequence that produced it. On WebQSP the gold answer is inside this rescored set for 78.3\% of questions (1,274 of 1,627). This is a \emph{recall} quantity measured under one fixed walker configuration; being in the set is necessary but not sufficient to be ranked first, and the remaining 353 questions (21.7\%) are unrecoverable at the ranking stage by construction: 12 have an empty beam pool and 341 have a non-empty top-200 set without the gold answer (12 further questions have the gold only at walker rank $\ge$200, below the rescored cutoff).
 
 \subsection{Path-conditioned verifier}
 \label{sec:verifier}
@@ -115,7 +108,7 @@ Relation path: \{r1 -> r2\}\\
 Candidate: \{e\}\\
 Is this the final answer?
 \end{quote}
-A linear head on the final hidden state produces $\mathrm{logit}[1]-\mathrm{logit}[0]$. Training is listwise within a question: a softmax over the candidates of that question followed by cross-entropy on the gold candidate(s). Two epochs suffice (7 minutes, one RTX 4090). The deployed system then fine-tunes the backbone end-to-end on the same objective for 3 epochs and keeps a single head, so walker and verifier share one set of 191M weights.
+A linear head on the final hidden state produces $\mathrm{logit}[1]-\mathrm{logit}[0]$. Training is listwise within a question: a softmax over the candidates of that question followed by cross-entropy on the gold candidate(s). Two epochs suffice (7 minutes, one RTX 4090). Walker and verifier are built from the same 191M backbone; \S\ref{sec:cost} reports both separate-instance and shared-weight memory budgets.
 
 The path is rendered as a plain relation chain. \S\ref{sec:presentation} shows that the exact rendering barely matters: full Freebase names, namespace-stripped names, a natural-language sentence, and a chain with intermediate entities all fall within 1.6 points.\label{sec:presentation}
 
@@ -125,26 +118,26 @@ Given candidates from any retriever, we form the same triple from \emph{that ret
 
 \subsection{Pre-registered protocol}
 \label{sec:protocol}
-All pipeline hyperparameters were fixed before the final test runs (beam 200, top-15 relations, 128 children, 2 hops, $\beta=2.0$, $\gamma=0.5$, verifier top 200). Test sets were evaluated once per configuration. Validation was used only to check feasibility: validation candidate pools contain at most 100 candidates by construction, and validation and test select pipeline parameters in opposite directions, so tuning on validation is not possible here (\S\ref{sec:neg}).
+All pipeline hyperparameters were fixed before the final test runs (beam 200, top-15 relations, 128 children, 2 hops, $\beta=2.0$, $\gamma=0.5$, verifier top 200). Test sets were evaluated once per configuration. Validation was not used to choose these test-time parameters: validation candidate pools contain at most 100 candidates by construction, and validation and test rank pipeline parameters in opposite directions. Standard model selection was separate: the MetaQA relation head early-stopped on the released dev split, and verifier checkpoints selected the better of two epochs on an internal 10\% split of the training questions (by question hash); no test labels entered training or selection.
 
 %% ---------------------------------------------------------------- 4
 \section{Experimental Setup}
 \label{sec:setup}
 
 \paragraph{Datasets.}
-WebQSP~\cite{berant2013webqsp} (2,826/246/1,628 rows in the release we use; RoG's paper reports 2,848/246, and we use the released file verbatim; we report 1,627 after dropping the single test row with no answer), CWQ~\cite{talmor2018cwq} (3,520 test), and MetaQA~\cite{zhang2017metaqa} (vanilla 1/2/3-hop; 3,807 sampled training questions, the merged test file of 14,274 distinct questions, and a 2,000-question subset for ablations).
+WebQSP~\cite{berant2013webqsp} uses the released file verbatim (2,826/246/1,628 rows; RoG's paper reports 2,848/246), evaluated on 1,627 rows: \texttt{WebQTest-521} is excluded because its topic entity does not occur as a head in its two-edge stored subgraph (it has an answer, \texttt{Ted Bracewell}). CWQ~\cite{talmor2018cwq} evaluates 3,520 test rows; 11 of the 3,531 raw rows have a topic entity with no outgoing edge in the stored subgraph. MetaQA~\cite{zhang2017metaqa} uses 3,807 sampled training questions and the merged 14,274-question test file (a 2,000-question subset served earlier ablations).
 
 \paragraph{Metrics.}
-H@1 is primary. Operationally, each question has a gold set $G$ of answer entities and the system returns a ranked list; a question is correct iff the top-1 entity string is an element of $G$. Matching is exact on the entity names supplied by the dataset (the canonical names RoG uses), with no lower-casing, alias table, or fuzzy match; when a question has several gold answers, matching any one counts. H@$k$ and set-hit apply the same rule to the first $k$ items, and the in-pool oracle (gold $\in$ pool) separates recall from ranking. An empty candidate pool counts as a miss in the $n=1{,}627$ denominator. A lenient re-scoring (lower-casing, punctuation and article removal) moves no system by more than 0.2 points---the released gold sets already contain answer aliases, so strict matching is not load-bearing.
+H@1 is primary. Operationally, each question has a gold set $G$ of answer entities and the system returns a ranked list; a question is correct iff the top-1 entity string is an element of $G$. Matching is exact on the entity names supplied by the dataset (the canonical names RoG uses), with no lower-casing, alias table, or fuzzy match; when a question has several gold answers, matching any one counts. H@$k$ and set-hit apply the same rule to the first $k$ items, and the in-pool oracle (gold $\in$ pool) separates recall from ranking. An empty candidate pool counts as a miss in the $n=1{,}627$ denominator. A lenient re-scoring (lower-casing, punctuation and article removal) moves no system by more than 0.2 points---the released gold sets already contain answer aliases, so strict matching is not load-bearing. Reader-level answers are free-form text: we use RoG's normalized containment check (lower-case, punctuation stripped, a gold string contained in the output or in a comma/semicolon/newline token) and also report strict line-exact matching after the same normalization.
 
 \paragraph{Statistics.}
-Paired comparisons use the exact McNemar test~\cite{mcnemar1947} on per-question binary outcomes of two systems evaluated on the same questions, plus 10{,}000-sample bootstrap 95\% confidence intervals~\cite{efron1979} on the accuracy difference. All reported $p$ values are uncorrected. Twin effects are quoted in two fixed conventions: the \emph{seed-mean} delta (difference of mean accuracies over seeds, used in the abstract and tables) and the \emph{paired} same-seed McNemar delta on identical questions (used as the significance test and always reported alongside); for WebQSP these are $+9.5$ and $+7.4$, for MetaQA $+31.9$ and $+32.6$. The three headline comparisons (twin WebQSP, twin MetaQA, RoG portability) sit at $p\le 8.5\times10^{-7}$, far below a conservative Bonferroni threshold of $3\times10^{-3}$ ($\alpha=0.05$ over the $\sim$15 paired tests in this paper); the set-wise reranking comparison is weaker ($p=0.02$) and is treated as supportive rather than as a headline claim.
+Paired comparisons use the exact McNemar test~\cite{mcnemar1947} on per-question binary outcomes of two systems evaluated on the same questions, plus 10{,}000-sample bootstrap 95\% confidence intervals~\cite{efron1979} on the accuracy difference. All reported $p$ values are uncorrected. Twin effects are quoted in two fixed conventions: the \emph{seed-mean} delta (difference of mean accuracies over seeds, used in the abstract and tables) and the \emph{paired} same-seed McNemar delta on identical questions (used as the significance test and always reported alongside); for WebQSP these are $+9.5$ and $+7.4$; for MetaQA the seed-mean is $+31.9$ and the paired test is on the 407-question clean residue ($p\le3.4\times10^{-36}$). The three headline comparisons (twin WebQSP, twin MetaQA, RoG portability) sit at $p\le 8.5\times10^{-7}$, far below a conservative Bonferroni threshold of $3\times10^{-3}$ ($\alpha=0.05$ over the $\sim$15 paired tests in this paper); the set-wise reranking comparison is weaker ($p=0.02$) and is treated as supportive rather than as a headline claim.
 
 \paragraph{Systems compared.}
-(i) walker score; (ii) plain verifier (no path); (iii) fused walker+verifier score; (iv) path-conditioned verifier; (v) the same verifier after backbone fine-tuning; (vi) set-wise reranking over frozen hidden states as a reference point; (vii) RoG-7B as a host retriever for portability; (viii) published numbers for NSM, KGT5, RoG; (ix) external rerankers trained on the \emph{same} groups and evaluated on the \emph{same} pool---a BERT-base cross-encoder (with and without the path), a T5-base encoder cross-encoder, and a 0.5B instruction-tuned LLM used as a zero-shot listwise reranker; (x) a reader-level end-to-end comparison in which the top-5 paths under two orderings are fed to the RoG-7B reader.
+(i) walker score; (ii) plain verifier; (iii) fused walker+verifier; (iv) path verifier; (v) path verifier after backbone fine-tuning; (vi) set-wise reranking over frozen states; (vii) RoG-7B as host; (viii) published NSM/KGT5/RoG numbers; (ix) external rerankers trained on the \emph{same} groups and evaluated on the \emph{same} pool---BERT-base (with/without path), T5-base encoder, and a zero-shot 0.5B LLM; (x) end-to-end RoG reader given the top-5 paths under two orderings.
 
 \paragraph{Hardware.}
-All latency and memory numbers were measured on one RTX 4090 (24\,GB). Training runs were spread over that machine, an RTX 5090 and (for the revision experiments) an RTX 3090; re-running stored checkpoints on another GPU reproduces the reported accuracies within 0.5 points (on a 3090 the published plain checkpoint reproduces at 44.38 vs.\ 44.19), and every comparison in a table is computed on a single GPU and software stack. The FLA RWKV-7 kernels require CUDA and bf16.
+Latency and memory were measured on one RTX 4090 (24\,GB); training was spread over that machine, an RTX 5090 and a 3090. Re-running stored checkpoints on another GPU reproduces accuracies within 0.5 points (the plain checkpoint: 44.38 on a 3090 vs.\ 44.19 on the 4090); every table comparison is within one GPU and software stack. FLA RWKV-7 kernels require CUDA and bf16.
 
 %% ---------------------------------------------------------------- 5
 \section{Results}
@@ -153,26 +146,7 @@ All latency and memory numbers were measured on one RTX 4090 (24\,GB). Training 
 \subsection{Main results}
 \label{sec:main}
 
-\begin{table}[t]
-\centering\small
-\caption{WebQSP test, cumulative (n=1,627; verifier top 200). Empty candidate pools count as misses; Table~\ref{tab:samepool} instead uses the 1,615 questions with a non-empty pool, which is why its figures are 0.3--0.4 points higher for the same systems.}
-\label{tab:main}
-\begin{tabular}{lr}
-\toprule
-System & H@1 \\
-\midrule
-Plain verifier + fused score (published baseline) & 44.19 \\
-\quad + relation head (VGHN) & 47.94 \\
-\quad + path-conditioned verifier & 56.12 \\
-\quad + set-wise reranking (frozen states) & 57.22 \\
-\quad \textbf{+ backbone fine-tuning (deployed)} & \textbf{58.03} \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-Table~\ref{tab:main} shows the cumulative ablation. The deployed system reaches H@5 = 72.0\%; five seeds give $58.46\pm0.35$ on the 1,615 questions with a non-empty pool, i.e.\ 58.03 on all 1,627.
-
-On MetaQA the twin recipe gives $89.06\pm0.60$ (plain twin $57.20\pm2.23$, i.e.\ $+31.9$ under identical data) over all 14,274 test questions; set-hit is 99.61\%, so MetaQA measures ranking almost purely (\S\ref{sec:twin}).
+Our headline comparison is the twin control of \S\ref{sec:twin} (Table~\ref{tab:twin}); the earlier cumulative development chain is kept in the repository as legacy records, not as a reproduction target. On MetaQA the twin recipe gives $89.06\pm0.60$ (plain twin $57.21\pm2.23$, i.e.\ $+31.9$ under identical data) over all 14,274 test questions; set-hit is 99.62\%, so MetaQA measures ranking almost purely (\S\ref{sec:twin}).
 
 On CWQ the path verifier gains 2.40 points under a twin control over three seeds ($25.80\pm0.61\to28.20\pm0.70$); \S\ref{sec:boundary} reports the replication and the prescription it withdrew.
 
@@ -183,7 +157,7 @@ Published comparisons of ``path vs.\ no-path'' verifiers usually change two thin
 
 \begin{table}[t]
 \centering\footnotesize
-\caption{Twin-controlled path conditioning (identical data, recipe, and test pool), means $\pm$ std over three seeds. ``Clean'' is the answer-disjoint residue $Q_0=\{q:G(q)\cap E_{\text{train}}=\emptyset\}$, where $E_{\text{train}}$ is the set of entities in at least one training gold set (WebQSP 588/1{,}627; MetaQA 407/14{,}274). MetaQA full is all 14{,}274 test questions; the 2{,}000-question subset gives $53.75$ vs.\ $88.98$ ($+35.2$).}
+\caption{Twin-controlled path conditioning (identical data, recipe, and test pool), means $\pm$ std over three seeds. ``Clean'' is the answer-disjoint residue $Q_0=\{q:G(q)\cap E_{\text{train}}=\emptyset\}$, where $E_{\text{train}}$ is the set of entities in at least one training gold set (WebQSP 588/1{,}627; MetaQA 407/14{,}274). MetaQA full is all 14{,}274 test questions.}
 \label{tab:twin}
 \begin{tabular}{lccc}
 \toprule
@@ -191,15 +165,15 @@ Dataset & plain twin & path & $\Delta$ \\
 \midrule
 WebQSP (full, 1{,}627) & $47.65\pm2.11$ & $\mathbf{57.10\pm0.28}$ & $+9.45$ \\
 WebQSP (clean, 588) & $28.34\pm2.58$ & $\mathbf{46.49\pm1.16}$ & $+18.14$ \\
-MetaQA (full, 14{,}274) & $57.21\pm2.23$ & $\mathbf{89.06\pm0.60}$ & $+31.86$ \\
+MetaQA (full, 14{,}274) & $57.21\pm2.23$ & $\mathbf{89.06\pm0.60}$ & $+31.85$ \\
 MetaQA (clean, 407) & $26.45\pm10.65$ & $\mathbf{73.87\pm1.35}$ & $+47.42$ \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-Table~\ref{tab:twin} reports the result. On WebQSP the seed-mean gain is $+9.45$ ($47.65\pm2.11$ vs.\ $57.10\pm0.28$); same-seed paired (seed 42, $n=1{,}627$): $+7.44$, $b/c=207/86$, $p=1.1\times10^{-12}$, CI $[+5.47,+9.47]$. On the answer-disjoint clean residue (588 questions) the effect is larger: $28.34\pm2.58\to46.49\pm1.16$ ($+18.14$, CI $[15.1,21.2]$; per-seed paired $p\le1.7\times10^{-18}$, $b/c=115/18$, $132/21$, $131/19$). Both twins rank the same fixed pool, so this contrast is a within-pool selection effect; the clean row also removes training/test answer overlap, so the gain does not rely on seen answers (clean coverage 71.1\%; conditional precision $37.3$--$44.0\%$ vs.\ $64.1$--$67.2\%$). On MetaQA the full test set gives $57.21\pm2.23$ vs.\ $89.06\pm0.60$ ($+31.86$; paired 2{,}000-subset $+32.60$, $p=6.2\times10^{-142}$); on its 407-question clean residue the gain is larger still: $26.45\pm10.65\to73.87\pm1.35$ ($+47.42$, CI $[43.4,51.5]$; per-seed paired $p\le3.4\times10^{-36}$).
+On WebQSP the seed-mean gain is $+9.45$ (Table~\ref{tab:twin}); same-seed paired (seed 42, $n=1{,}627$): $+7.44$, $b/c=207/86$, $p=1.1\times10^{-12}$, CI $[+5.47,+9.47]$. On the 588-question clean residue the effect is larger: $28.34\pm2.58\to46.49\pm1.16$ ($+18.14$, CI $[15.1,21.2]$; per-seed paired $p\le1.7\times10^{-18}$). Both twins rank the same fixed pool, so this is a within-pool selection effect; the clean row also removes training/test answer overlap (coverage 71.1\%; conditional precision $37.3$--$44.0\%$ vs.\ $64.1$--$67.2\%$). On MetaQA the full test gives $+31.85$ and the 407-question clean residue $26.45\pm10.65\to73.87\pm1.35$ ($+47.42$, CI $[43.4,51.5]$; per-seed paired $p\le3.4\times10^{-36}$).
 
-Two remarks. The twin effect is smaller than against the historical baseline ($+14.1$ on WebQSP); path conditioning also shrinks the across-seed spread ($\pm0.28$ vs.\ $\pm2.11$), reported as a pattern.
+The twin effect is smaller than the legacy same-pool gap ($+13.9$: $41.98\to55.91$, $n=1{,}615$; Table~\ref{tab:samepool}) because the current plain twin is stronger ($47.65$ vs.\ $41.98$); path conditioning also shrinks the across-seed spread ($\pm0.28$ vs.\ $\pm2.11$), reported as a pattern.
 
 \subsection{Same-pool single-variable ablation}
 \label{sec:samepool}
@@ -208,7 +182,7 @@ Holding the candidate pool (top-200 from the relation-head mining) and the fusio
 
 \begin{table}[t]
 \centering\small
-\caption{One candidate pool, five ranking functions (WebQSP, n=1,615).}
+\caption{One candidate pool, six ranking functions (WebQSP, n=1,615; legacy checkpoint generation).}
 \label{tab:samepool}
 \begin{tabular}{lccc}
 \toprule
@@ -224,34 +198,34 @@ Fused (path) & 56.59 & 70.71 & 73.87 \\
 \end{tabular}
 \end{table}
 
-Path conditioning is the largest single effect we observe (Table~\ref{tab:samepool}). Set-wise reranking over the verifier's frozen states adds a further $+1.0$ over the fused path score; removing cross-candidate attention costs only 0.11 points, so the gain comes from reusing the verifier's hidden state and within-question normalisation rather than from candidate interaction.
+Path conditioning is the largest single effect we observe (Table~\ref{tab:samepool}); set-wise reranking over frozen states adds $+1.0$ over the fused path score, while removing cross-candidate attention costs only 0.11 points, so the gain comes from reusing the hidden state and within-question normalisation, not candidate interaction.
 
 \subsection{Is this the best cheap reranker? External baselines on the same pool}
 \label{sec:external}
 
-To test whether the path effect is ours or the input's, we train external rerankers on the same groups with the same objective, candidate budget (64) and length (128), and evaluate on the same pool ($n=1{,}627$); only the backbone changes. The 0.5B decoder is also used zero-shot over the first 100 candidates, where our verifier is re-scored.
+To test whether the path effect is ours or the input's, we train external rerankers with the same loader and objective as our verifier: the same 2,218 groups and positive-preserving seeded sampling to 64 candidates, the same 90/10 question-hash internal split (1,979/239) and validation-based epoch choice, the same set-mass listwise loss $\log\sum_j e^{s_j}-\log\sum_{j\in G}e^{s_j}$, 2 epochs, lr $10^{-5}$, accum 2, length 128; evaluation uses the same pool, paths and length 160 ($n=1{,}627$). Only the backbone changes. The 0.5B decoder is also used zero-shot over the first 100 candidates, where our verifier is re-scored.
 
 \begin{table}[t]
 \centering\footnotesize
-\caption{External rerankers on one candidate pool (WebQSP test, $n=1{,}627$; all trained rows are means over three runs). Path conditioning helps every backbone; at this scale the three sub-0.2B encoders are statistically indistinguishable. A 0.5B decoder trained the same way is 2.2 above the best encoder, while the same model zero-shot is near chance.}
+\caption{External rerankers on one candidate pool (WebQSP test, $n=1{,}627$; all encoder rows are means over three runs; the trained Qwen row is a single run). Path conditioning helps every backbone; under the matched recipe our 191M verifier leads both 110M encoders, while a 0.5B decoder trained the same way reaches 59.62 and the same model zero-shot is near chance.}
 \label{tab:external}
 \begin{tabular}{lccc}
 \toprule
 Reranker & Params & no path & + path \\
 \midrule
-RWKV-7 (ours, shared with walker) & 191M & 47.65 & 57.10 \\
-BERT-base cross-encoder & 110M & 44.09 & \textbf{57.57} \\
-T5-base encoder cross-encoder & 110M & -- & 57.06 \\
-Qwen2.5-0.5B, trained (same listwise objective) & 494M & -- & \textbf{59.80} \\
+RWKV-7 (ours, shared with walker) & 191M & 47.65 & \textbf{57.10} \\
+BERT-base cross-encoder & 110M & 43.93 & 54.33 \\
+T5-base encoder cross-encoder & 110M & -- & 52.06 \\
+Qwen2.5-0.5B, trained (same listwise objective) & 494M & -- & 59.62 \\
 Qwen2.5-0.5B, zero-shot listwise (top-100) & 494M & 9.47 & 7.44 \\
-\quad ours, same top-100 pool & 191M & -- & 53.29 \\
+\quad ours, same top-100 pool & 191M & -- & 54.72 \\
 \bottomrule
 \end{tabular}
 \par\vspace{3pt}
-\footnotesize All trained rows: mean over three runs (ours path 57.41/57.04/56.85, plain 49.97/47.14/45.85; BERT path 56.55/58.51/57.65, plain 44.62/43.09/44.56; T5 57.22/57.10/56.85); Qwen: single runs.
+\footnotesize Encoder rows: mean over three seeds (ours path 57.41/57.04/56.85, plain 49.97/47.14/45.85; BERT path 53.41/54.09/55.50, plain 44.25/43.52/44.01; T5 50.77/51.57/53.84); Qwen trained: one run (seed 42); top-100 ours: mean 55.19/54.33/54.64.
 \end{table}
 
-Three findings. (i) \emph{The path effect belongs to the input, not to our backbone}: every backbone gains---BERT $+13.5$, our RWKV $+9.5$---with the size set by the headroom each baseline leaves. (ii) \emph{At this scale the backbone does not separate}: the three sub-0.2B encoders span 0.5 points (57.1/57.6/57.1) with no paired difference (ours vs.\ BERT $p=0.23$ and $p=0.55$; ours vs.\ T5 $p=0.78$), while a 0.5B decoder trained the same way reaches 59.80; we compete on accounting and latency, sharing the walker's 191M weights. (iii) \emph{Zero-shot prompting is not a substitute}: the same 0.5B model answers 7--9\% zero-shot against 59.8\% trained.
+Three findings. (i) \emph{The path effect belongs to the input, not to our backbone}: every backbone gains---BERT $+10.4$ (same-seed paired $+9.16/+10.57/+11.49$, all $p\le2.6\times10^{-14}$), our RWKV $+9.5$---with the size set by the headroom each baseline leaves (our no-path baseline is 3.7 points above BERT's). (ii) \emph{Under the matched recipe the backbone separates}: our 191M RWKV (57.10) leads BERT (54.33) and T5 (52.06), mean gaps $+2.77$ and $+5.04$; same-seed paired tests favour ours on seeds 42 and 43 against BERT ($+4.00$, $p=1.9\times10^{-5}$; $+2.95$, $p=7.5\times10^{-4}$; seed 44 $+1.35$, $p=0.14$) and on all three seeds against T5 ($+6.64/+5.47/+3.01$, $p\le1.1\times10^{-3}$). A 0.5B decoder trained the same way reaches 59.62; we still do not claim the best reranker and compete on accounting and latency, sharing the walker's 191M weights. (iii) \emph{Zero-shot prompting is not a substitute}: the same 0.5B model answers 7--9\% zero-shot against 59.62\% trained.
 
 \subsection{Portability across retrievers}
 \label{sec:portable-results}
@@ -274,17 +248,17 @@ RoG beam & Cand./q & RoG-native & ours (frozen) & ours (fine-tuned) \\
 
 The candidate set is produced entirely by RoG; our verifier is trained only on our walker's candidates (``cross-retriever'' transfer). The beam-3 comparison is significant ($p=8.5\times10^{-7}$). The beam-10 row is informative: doubling the pool destroys RoG's count-based ranking ($-13.2$) while our verifier stays stable ($+0.6$); the $+18.92$ combines both effects, so extra recall is only realised by a competent reranker.
 
-Scope note: this table isolates retrieval and reranking. RoG's full pipeline adds a 7B reader and reports 85.7\% end-to-end with Llama-2-7B~\cite{luo2024rog} (GNN-RAG's re-evaluation: 81.5\%~\cite{mavromatis2024gnnrag}). Our replay re-implements its beam-3 rule set and keeps its reader unchanged, leaving 15.4\% of questions with an empty pool. Feeding the top-5 paths of both rankings to that reader raises end-to-end accuracy from 73.77 to 75.55 ($+1.78$; exact McNemar $p=4.2\times10^{-4}$, discordant 47/18).
+Scope note: the table isolates retrieval and reranking. RoG's full pipeline adds a 7B reader (85.7\% end-to-end with Llama-2-7B~\cite{luo2024rog}; GNN-RAG's re-evaluation 81.5\%~\cite{mavromatis2024gnnrag}). Our reader replay re-implements its beam-3 rule set and keeps its reader unchanged, leaving 15.4\% of questions with an empty pool (avg.\ 7.87 candidates). Feeding the top-5 paths of both rankings to that reader, on canonical $n=1{,}627$, raises end-to-end accuracy from 73.82 to 75.60 ($+1.78$, $p=4.2\times10^{-4}$, discordant 47/18) under normalized containment; strict line-exact is 72.96 vs.\ 74.62 ($+1.66$, $p=1.3\times10^{-3}$, 47/20). Portability and reader rows use the legacy first-generation path checkpoint (56.42 on this pool; \texttt{p11\_rel\_local.json}); Table~\ref{tab:twin} sweeps the current recipe over three seeds.
 
-Replacing the retriever is worse than reranking it: the top-5 chains of \emph{our} retrieval reach 68.98 through the same reader ($n=1{,}628$), against 73.77 for RoG's retrieval and 75.55 when our verifier reranks RoG's pool. Our walker covers 78.3\% of questions against RoG's 84.6\%, and no reranker recovers an unretrieved candidate; the inserted figure is the one that represents our system.
+Replacing the retriever is worse: our retrieval's top-5 chains reach 69.02 through the same reader (66.93 strict), vs.\ 73.82 for RoG's retrieval and 75.60 after reranking RoG's pool. Our walker covers 78.3\% of questions (top-200 pool) vs.\ RoG's 84.6\%, and no reranker recovers an unretrieved candidate.
 
 \paragraph{A second host delimits the claim.}
-We repeat the substitution on a \emph{graph} retriever, GNN-RAG's ReaRev-WebQSP checkpoint~\cite{mavromatis2024gnnrag}, with paths recovered by breadth-first search. Its pool is small and precise (8.1 candidates, 88.8\% gold present), its own score reaches 76.23; our verifier without retraining reaches 74.32 ($-1.90$, $p=0.037$), rank fusion does not exceed the host (76.29), and re-fitting on its split (75\% positive) lowers it to 73.77. Bucketing by host candidate count splits the average: $-2.5$ (0--2, $n=688$), $-5.6$ (3--5, $n=432$), $-0.9$ and $-1.5$ (6--20), $+9.6$ (21+, $n=146$, $p=0.004$); truncating the last bucket to five candidates keeps $+4.8$ ($p=0.039$), so the boundary is the host's uncertainty, not pool size.
+We repeat the substitution on a \emph{graph} retriever, GNN-RAG's ReaRev-WebQSP checkpoint~\cite{mavromatis2024gnnrag}, with paths recovered by breadth-first search. Its pool is small and precise (8.1 candidates, 88.8\% gold present), its own score reaches 76.23; our verifier without retraining reaches 74.45 ($-1.78$, $p=0.048$), rank fusion is statistically indistinguishable from the host (76.60, $+0.37$, $p=0.55$), and re-fitting on its split (75\% positive) lowers it to 73.77. Bucketing by host candidate count splits the average: $-3.05$ (0--2, $n=688$), $-3.70$ (3--5, $n=432$), $+0.87$ (6--10) and $-3.76$ (11--20), $+7.53$ (21+, $n=146$, $p=0.027$); truncating the last bucket to five candidates keeps $+6.16$ ($p=0.012$), so the boundary is the host's uncertainty, not pool size.
 
 \subsection{Cost and its structure}
 \label{sec:cost}
 
-The full system scores 1,627 questions in 278\,ms (beam 73 + scoring 205) with 2.2\,GB peak and no external LLM; insertion costs $+26$\,ms and $+2.2$\,GB. Scoring 16/32/200 candidates takes 26.0/28.6/163.9\,ms batched vs.\ 428/704/3,824\,ms serial: a verifier has no sequential dependency, while an LLM reranker generates its judgement token by token. Insertion buys $+5.2$ points for $\sim$4\% additional latency on a host that already takes $\sim$620\,ms.
+The full system takes 278\,ms per question (beam 73 + scoring 205; 200 WebQSP questions) with no external LLM. The verifier alone peaks at 1.8\,GB; separate walker+verifier instances at 3.0\,GB; sharing one 0.76\,GB copy of the 191M weights gives 2.2\,GB (measured for the joint system). Scoring 16/32/200 candidates takes 26.0/28.6/163.9\,ms batched vs.\ 428/704/3,824\,ms serial: a verifier has no sequential dependency, while an LLM reranker generates its judgement token by token. Insertion buys $+5.2$ points for $\sim$4\% additional latency on a host that already takes $\sim$620\,ms.
 
 A candidate-count sweep (25/50/100/200 scored candidates) gives 49.23/51.38/54.33/56.18 H@1 at $\sim$0.8\,ms per candidate, degrading gracefully on small pools. A verifier-guided beam does nothing at beam 200 (60.50 vs.\ 60.50, first 400 questions) but on the full test set lifts beam 20 from 53.78 to 56.12, matching beam 200 with a tenth of the search: the verifier can \emph{buy back} retrieval budget.
 
@@ -292,7 +266,7 @@ A candidate-count sweep (25/50/100/200 scored candidates) gives 49.23/51.38/54.3
 \label{sec:boundary}
 
 \paragraph{A boundary rule, and what the path must contain.}
-The effect is positive on all three datasets, but its size tracks positive density and the size of the relation vocabulary: $+31.9$ on MetaQA (18 relations over 3 hops, nearly saturated pools), $+9.5$ on WebQSP (thousands of relations, 2 hops), $+2.4$ on CWQ (thousands of relations, 3 hops, 1.07\% positive). The CWQ number is twin-controlled and replicated on three seeds: per-seed deltas of $+1.90/+2.24/+3.04$ ($25.80\pm0.61\to28.20\pm0.70$). Replication also withdraws a prescription: the first relation alone recovers only a fifth ($+0.50$, $p=0.55$), and a relation-\emph{domain} summary (740 strings against 6{,}204 chains) that matched the full chain on seed~42 (28.27 vs.\ 28.32) does not on the other two ($26.73\pm1.34$, mean gap $-1.47$): the full sequence carries the gain.
+The effect is positive on all three datasets, but its size tracks the size of the closed-set relation vocabulary and the answer density of the candidate pool: $+31.9$ on MetaQA (18 head classes over 3 hops, 99.8\% pool oracle), $+9.5$ on WebQSP (555 head classes, 2 hops; 2.30\% of pooled candidates are gold), $+2.4$ on CWQ (958 head classes, 3 hops; 0.63\% of pooled candidates are gold). The CWQ number is twin-controlled and replicated on three seeds: per-seed deltas of $+1.90/+2.24/+3.04$ ($25.80\pm0.61\to28.20\pm0.70$). Replication also withdraws a prescription: the first relation alone recovers only a fifth ($+0.50$, $p=0.55$), and a relation-\emph{domain} summary (740 strings against 6{,}204 chains) that matched the full chain on seed~42 (28.27 vs.\ 28.32) does not on the other two ($26.73\pm1.34$, mean gap $-1.47$): the full sequence carries the gain. (We audited the CWQ raw split: 5 normalized questions also occur in CWQ train; excluding them from evaluation moves every arm by $\le0.03$ points, so the table is reported on all 3,520 evaluated questions.)
 
 \paragraph{Path length, dose and controls.}
 On WebQSP, 1-hop questions ($n=609$) go from 69.79 to 88.01 ($+18.2$) while 2-hop questions ($n=662$) gain only 3.5 points; MetaQA, dominated by 3-hop templates but with a tiny vocabulary, gains at every distance ($+18.5$/$+30.4$/$+24.0$). Bucketing by the number of gold answers in the pool, the effect is positive in every WebQSP and MetaQA bucket; the largest WebQSP gain is in the hardest one, a single gold candidate ($+14.9$, $n=643$). Replacing each path with random relations of the same length drops H@1 from 56.18 to 39.52, and masking the candidate name while keeping the path drops it to 42.10, below the no-path fused baseline (48.30)---both out-of-distribution inputs, read as directional evidence that the gain comes from the correct path \emph{with} the entity.
@@ -306,11 +280,11 @@ A WebQSP-trained verifier scores 29.2\% on MetaQA and 24.1\% on CWQ: no zero-sho
 \begin{itemize}
 \item \textbf{Renderings.} Full chain / namespace-stripped / natural sentence / chain with entities: 54.89 / 55.87 / 56.48 / 56.36; the method does not depend on dataset-specific naming, and intermediate entities add nothing.
 \item \textbf{Backbone control.} Same pool, prompt and recipe: RWKV-7-Goose 191M 55.50, GPT-2 124M 48.37, Pythia-160M 46.28 (confounded by pre-training data).
-\item \textbf{Answer-type constraints} cost 0.43 points; a \textbf{two-stage head} is below the single fine-tuned head in 4/5 seeds (58.29 vs.\ 58.46) and was removed.
+\item \textbf{Answer-type constraints} cost 0.43 points; a \textbf{two-stage head} was below the single fine-tuned head in all four seeds where it was trained and was removed.
 \item \textbf{Beam 400} is negative ($-0.7$); \textbf{max-children} 128$\to$512 changes nothing, refuting a recall-bound hypothesis. \textbf{Hard negatives} (0.2$\to$0.3) leave validation recall unchanged (0.7796).
-\item \textbf{Top-15$\to$25 relations} gives 57.13 vs.\ 57.60 over three seeds: the pipeline is at its plateau.
+\item \textbf{Top-15$\to$25 relations} with the set-wise reranker gives 57.13 (three seeds) vs.\ $57.60\pm0.12$ (five seeds; Table~\ref{tab:samepool}): the pipeline is at its plateau.
 \item \textbf{Long-context state reuse} does not pay off without multi-turn training: the recurrent state matched concatenation in accuracy but was slower and lost 6.6 points in a 30-question pilot.
-\item \textbf{Validation-based tuning} is impossible: validation pools are $\le$100 candidates and validation and test rank parameters in opposite directions.
+\item \textbf{Validation-based tuning} of test-time pipeline hyperparameters is impossible: validation pools are $\le$100 candidates and validation and test rank parameters in opposite directions.
 \end{itemize}
 
 %% ---------------------------------------------------------------- 6
@@ -319,23 +293,24 @@ A WebQSP-trained verifier scores 29.2\% on MetaQA and 24.1\% on CWQ: no zero-sho
 
 \begin{enumerate}
 \item \textbf{Accuracy is not the selling point.} NSM (110M, 68.7\% WebQSP) dominates us on the parameter--accuracy plane, and KGT5 (60M, 56.1\%) is more parameter-efficient.
-\item \textbf{Not a new architecture.} The deployed system is a shared recurrent backbone, a path-conditioned prompt and a linear head.
-\item \textbf{The boundary is narrow.} On WebQSP the benefit concentrates on 1-hop questions ($+18.2$) while 2-hop questions gain 3.5 points, and on CWQ the twin-controlled gain is $+2.4$ against $+9.5$ on WebQSP.
-\item \textbf{MetaQA is easy}: pool oracle 99.8\%; its clean residue is only 407 questions (2.85\%), so that row has wide seed variance even though the paired effect is large.
-\item \textbf{Insertion is not free}: $+26$\,ms batched, $+428$\,ms if candidates are scored serially; $+2.2$\,GB.
+\item \textbf{Not a new architecture:} a shared recurrent backbone, a path-conditioned prompt and a linear head.
+\item \textbf{The boundary is narrow.} On WebQSP gains concentrate on 1-hop questions ($+18.2$) while 2-hop gains 3.5; CWQ's twin gain is $+2.4$ vs.\ $+9.5$ on WebQSP.
+\item \textbf{MetaQA is easy} (pool oracle 99.8\%); its clean residue is only 407 questions (2.85\%), so that row has wide seed variance though the paired effect is large.
+\item \textbf{Insertion is not free}: $+26$\,ms batched, $+428$\,ms serial; 1.8\,GB standalone, 2.2\,GB shared, 3.0\,GB as separate instances.
 \item \textbf{Cross-KG zero-shot fails}; per-dataset re-fitting is required.
-\item \textbf{Portability has a measured boundary, and it is the host's confidence.} RoG-7B takes the verifier without retraining ($+5.2$). GNN-RAG loses 1.9 on average, but that is $-2.5$/$-5.6$ where it emits at most two or three-to-five candidates and is already 75--89\% correct, a tie in 6--20, and $+9.6$ where it emits 21+ ($p=0.004$); truncating those questions to five candidates keeps the gain. We do not improve a host that is already confident.
+\item \textbf{Portability has a measured boundary: the host's confidence.} RoG-7B takes the verifier without retraining ($+5.2$). GNN-RAG loses 1.78 on average, but $-3.05$/$-3.70$ where it emits at most two or 3--5 candidates and is already 75--89\% correct, mixed in 6--20, and $+7.53$ at 21+ ($p=0.027$); truncating those to five keeps $+6.16$ ($p=0.012$). We do not improve a confident host.
 \item \textbf{Companion audit.} A companion submission audits train/test answer overlap with a different protocol; datasets and backbone are shared, results are not.
+\item \textbf{Split hygiene.} The released CWQ split shares 5 normalized questions between train and test; excluding them moves every E56 arm by $\le0.03$ points. Internal relation-head files (\texttt{g1\_*}) are partitions of training questions, not benchmark val/test; the CWQ relation-head file includes 3 test-shared questions, bounded by the same sensitivity.
 \end{enumerate}
 
 \paragraph{Threats to validity.}
-All test numbers are single-shot under a pre-registered protocol; ablation recipes differ slightly from the deployed checkpoint and are compared within one fixed recipe. The 2-hop and MetaQA 2-hop buckets are small ($n=662$ and 23) and descriptive; both batched and serial latency figures are given. Training is not bit-reproducible: a same-seed re-run under a different memory setting moves test H@1 by $+0.45$, below that arm's across-seed standard deviation (0.70).
+All test numbers are single-shot under the pre-registered protocol; ablation recipes differ slightly from the deployed checkpoint and are compared within one fixed recipe. The 2-hop buckets are small ($n=662$; MetaQA 2-hop $n=23$) and descriptive; both batched and serial latency are given. Training is not bit-reproducible: a same-seed re-run under different memory settings moves CWQ test H@1 by $+0.45$, below the 0.70 across-seed std.
 
 %% ---------------------------------------------------------------- 7
 \section{Conclusion}
 \label{sec:conclusion}
 
-The expensive part of LLM-based KGQA is generating paths; the useful part may simply be \emph{showing the path to a ranker}. A 0.19B path-conditioned verifier, trained in minutes, improves a 7B retriever's top-1 accuracy by 5.2 points (18.9 when it over-generates) at $+26$\,ms and $+2.2$\,GB, and can buy back retrieval budget at narrow beams. We release the whole measurement---including the prescription replication withdrew---as a reusable resource.
+The expensive part of LLM-based KGQA is generating paths; the useful part may simply be \emph{showing the path to a ranker}. A 0.19B path-conditioned verifier, trained in minutes, improves a 7B retriever's top-1 accuracy by 5.2 points (18.9 when it over-generates) at $+26$\,ms and 1.8--2.2\,GB, and can buy back retrieval budget at narrow beams. We release the whole measurement---including the prescription replication withdrew---as a reusable resource.
 
 \begin{acks}
 We thank the maintainers of the public datasets and models used in this resource.

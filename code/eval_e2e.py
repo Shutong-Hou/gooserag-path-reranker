@@ -391,11 +391,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dataset", default="webqsp")
     ap.add_argument("--backing", default="rwkv7", choices=["rwkv7", "gpt2", "pythia"])
-    ap.add_argument("--split", default="validation")
-    ap.add_argument("--beam", type=int, default=50)
-    ap.add_argument("--topk-rel", type=int, default=5)
+    ap.add_argument("--split", default="test")
+    ap.add_argument("--beam", type=int, default=200)
+    ap.add_argument("--topk-rel", type=int, default=15)
     ap.add_argument("--max-children", type=int, default=128)
-    ap.add_argument("--max-hops", type=int, default=2)
+    ap.add_argument("--max-hops", type=int, default=0,
+                    help="0 = protocol default by dataset (2 for webqsp/cwq, 3 for metaqa)")
     ap.add_argument("--length-mode", choices=["final", "all"], default="all")
     ap.add_argument("--score-norm", choices=["mean", "sum"], default="mean")
     ap.add_argument("--limit", type=int, default=0)
@@ -404,7 +405,8 @@ def main():
     ap.add_argument("--dump-top", type=int, default=100)
     ap.add_argument("--eval-top", type=int, default=100,
                     help="set_hit / 排名统计使用的候选数（与 dump-top 解耦）")
-    ap.add_argument("--ban-generic", action="store_true")
+    ap.add_argument("--ban-generic", action=argparse.BooleanOptionalAction, default=True,
+                    help="ban generic relations (default: on, as in the frozen protocol)")
     ap.add_argument("--generic-mode", choices=["all", "notable", "none"], default="all",
                     help="all=当前全禁; notable=只禁 notable_types/valuenotation/type.object; none=不禁")
     ap.add_argument("--cond", action="store_true")
@@ -417,8 +419,8 @@ def main():
                     help="判定器输入包含实际关系路径")
     ap.add_argument("--no-reach", action="store_true",
                     help="跳过 reachable_in_vocab（大子图上很慢）")
-    ap.add_argument("--beta", type=float, default=1.0)
-    ap.add_argument("--gamma", type=float, default=1.0)
+    ap.add_argument("--beta", type=float, default=2.0)
+    ap.add_argument("--gamma", type=float, default=0.5)
     ap.add_argument("--verifier-top", type=int, default=200,
                     help="判定器重打分的候选数；已发表主表用 200（不是 100），改小会显著掉 top-1")
     ap.add_argument("--head-feat-norm", choices=["single", "double"], default="double",
@@ -446,6 +448,8 @@ def main():
     ap.add_argument("--guide-top", type=int, default=400,
                     help="引导时每跳先按 walker 取多少个候选交给判定器")
     args = ap.parse_args()
+    if args.max_hops <= 0:
+        args.max_hops = 3 if args.dataset == "metaqa" else 2
     global PATH_STYLE
     PATH_STYLE = args.path_style
 
