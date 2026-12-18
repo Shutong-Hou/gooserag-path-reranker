@@ -23,7 +23,7 @@ deviation appears explicitly in the commands saved next to each result file in `
 | model | recipe |
 |---|---|
 | VGHN relation head | gold paths + hard negatives (top 20% of verifier scores), 20 epochs, lr 1e-3, batch 4096, seed 42 |
-| path / plain verifier | listwise softmax within a question, 2 epochs, lr 1e-5, 1 group per step × accum 2, max 64 candidates, max length 128, seed 42 (twins use identical settings, only the prompt differs); reported means over seeds 42/43/44 |
+| path / plain verifier | listwise softmax within a question, 2 epochs, lr 1e-5, 1 group per step × accum 2, max 64 candidates, max length 128, seeds 42/43/44 (twins use identical settings on the current 2,218 WebQSP groups; only the prompt differs) |
 | backbone fine-tuning | 3 epochs, lr 2e-6 (LM) / 1e-4 (stage-1 head), 4 groups per step, max 32 candidates, max length 96, seeds 42–46 |
 | MetaQA verifier | 1 epoch, otherwise identical (3,807 training questions sampled with stride 30); full-test means and twin means over seeds 42/43/44 |
 | CWQ verifier (four arms) | 1–2 epochs, otherwise identical; plain / first-hop / full-chain / relation-type renderings of the same groups; seeds 42/43/44 |
@@ -46,6 +46,12 @@ standard deviation; `results/e56_gc_equiv.json` records it.
 * MetaQA: 3,807 train questions (stride 30 across hops, to avoid only 1-hop items), 14,274 test
   questions (merged, no duplicates), plus a 2,000-question subset (stride 7) used for ablations and
   paired tests.
+* **Answer-disjoint clean residue**: `Q0 = {q : G(q) ∩ E_train = ∅}`, where `E_train` is the set
+  of entities appearing in at least one training gold set (pipeline train split: WebQSP 2,826
+  questions; MetaQA 3,807 questions). Counts: WebQSP 588/1,627; MetaQA 407/14,274 (2.85%);
+  CWQ 1,391/3,520. IDs are in `results/e63_clean_ids.json`. Clean-subset numbers are produced by
+  evaluating the same checkpoints on the filtered test rows (no retraining) and reading
+  `gold_rank == 0`; aggregate in `results/e63_clean_subsets.json`.
 
 ## 4. Analysis plan
 
@@ -58,8 +64,9 @@ standard deviation; `results/e56_gc_equiv.json` records it.
   seed-averaged tables, with the same seed and the same pool. Two delta conventions are always
   distinguished: the *seed-mean* delta (difference of mean accuracies over seeds, used in the
   abstract and tables) and the *paired* same-seed McNemar delta on identical questions (used as the
-  significance test). For WebQSP the twin gives +8.1 (seed-mean) and +6.6 (paired); for MetaQA
-  +31.9 and +32.6.
+  significance test). For WebQSP the twin gives +9.5 (seed-mean) and +7.4 (paired, seed 42); for
+  MetaQA +31.9 and +32.6; on the clean residues the seed-mean gains are +18.1 (WebQSP, n=588)
+  and +47.4 (MetaQA, n=407).
 * No multiplicity correction is applied; the three headline comparisons are at p ≤ 8.5e-7, below a
   conservative Bonferroni threshold (3e-3) for the ~15 tests reported; set-wise reranking is weaker
   (p=0.02) and treated as supportive.

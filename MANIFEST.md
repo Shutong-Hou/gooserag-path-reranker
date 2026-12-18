@@ -1,8 +1,8 @@
 | file | bytes | sha256 |
 |---|---|---|
 | LICENSE | 1072 | 943586417f516ac8fb4e99fc574be9111d5f31b271bb0add4a781926412da18a |
-| PROTOCOL.md | 5179 | 2313f0bf59328f655e577b06130c47e38d6f2af739407dd009f252e91e9be24e |
-| README.md | 19648 | 3e4edd747b763a5abdc94e8439049afe550b1ba57b1f34325090bd8b5d64cbaa |
+| PROTOCOL.md | 5829 | 28a7d7d22f1b0bd6e440acd9a2fa23b2277c64045a8a8945d09487b450b0434c |
+| README.md | 21154 | bdf79994c3d34eca13e722c9dec7e536a1a30e9c5308aa4510fd6258141a6d50 |
 | requirements.txt | 126 | 7c663767f33ce4d14766c3f36ee68cfeb6ccb76aa51b1058710485f5f1889645 |
 | code/_add_entity_chain.py | 1983 | c2ed3dbe0a569182cbeb43e49b378c9c987de3750d9b60bd9b094881077fae04 |
 | code/_add_entity_chain2.py | 2122 | f97d5bc07aec79fc6f213a06e3c2c22c6e2ccb9df8e702d491c355ee0c413aaa |
@@ -32,6 +32,7 @@
 | code/_e57_summary.py | 2893 | 0f975c97ab5c82770cb09a016d46c5574dedf9d0037b1bc1524adc826a52cfeb |
 | code/_e58_system_to_reader.py | 6495 | 34075f087022a3ef58a1e9d31db69ddc10f1d26da8cbdb5d0fa4e717042c8b67 |
 | code/_e60c_paired.py | 2527 | 903b82a22a355c76104a702a751f6432ca367ca61ebf95663e3b610785cfd1b0 |
+| code/_e63_clean_subset.py | 9051 | a751a7fbeb12418468f0dea639d6ff72ef126d85b62e41c76ca36ab62b449141 |
 | code/_export_joint.py | 523 | 0bd04a095c073d606e164bfdc85c5c75c4edf28a84ae0237dcee32ae0d232552 |
 | code/_metaqa_hop.py | 2070 | 761a998fe08cd07f9c9afb926c179dad2e36b6218e6ee1ccb85c4bef5102e487 |
 | code/_p01_samepool.py | 3446 | 036ea41bf77c5d7008e9569dbe2ece4683a9feb3ad9e479ed17cc2af38d23c3e |
@@ -142,9 +143,9 @@
 | docs/GooseRAG_实验补齐清单.md | 10509 | 336789a3a9eb63152e6e8cac22d9a52fccf81998368d52bafd895da9cf57cb97 |
 | docs/GooseRAG_结果与定位.md | 78523 | 10ea886815dbf90718737547ed813f0aac9d45b26b4e4d0e232c6eda71c545e0 |
 | docs/GooseRAG_论文骨架.md | 9848 | 9ae1a1fd8467b043ceecf741f250e1bdd00f931ddee1d818bb59c75df67792b3 |
-| docs/实验台账.md | 66489 | b0ec0d78ec56dd90944471f24d0548c1d828f1cd7f60a758eb117f5615417a84 |
-| paper/main_resource.pdf | 596501 | 133763538f577f1f82b875637072981fc4487a650152e681e378a954dd404e85 |
-| paper/main_resource.tex | 36772 | 80b565a1f7875391965c27d1bd9456e162d4b1b4a0018425bffc49c24574a39a |
+| docs/实验台账.md | 69689 | 8dbeb7af1814eecd00356f81ac642a7e4885c89df8e016948b36d9ff628d4fed |
+| paper/main_resource.pdf | 608970 | 881f771b0c833e31ef3051ea3089b0b35284db40a1ccd30573dd446b81ca5864 |
+| paper/main_resource.tex | 37194 | e5c7d3691b3d433911b1f330d8bc23f7a45d3aa3bfd578c3993318835ca23a63 |
 | paper/refs.bib | 10032 | 870a3e61d21c6125562e861645e434c8ee528805c3cba2ef913f88b92fb6c678 |
 | results/_local_plain_full.json | 1045 | e87650ea60acfb62e1c4ab679fd0c7066ed201444ab34e1b9563281d9478edaa |
 | results/_tmp_mem_eval.json | 901 | f9d977f23d52b1f88b9312a71d3cee4943e6719db22d0d6d8f2315716a1d7900 |
@@ -229,6 +230,10 @@
 | results/e62_ours_plain_s42.json | 1040 | 348ba007389a4305e0648e47b9ae1e84570bddfaa6e48aa4f2f5b5221fadfee9 |
 | results/e62_ours_plain_s43.json | 1036 | b9499c2bb2d5a46a4004fb8476f71fb034f4f700b4e456a665ec8c5955d85db8 |
 | results/e62_ours_plain_s44.json | 1036 | e87fc1d562ae41fa748ff2fb58d2e0096d94173194304ab820089fed6dd4ba12 |
+| results/e63_clean_hits_metaqa.jsonl | 228915 | 535dd318b776c9c29219958cb32fa24e4d9cdb233a31212128bb9241158af391 |
+| results/e63_clean_hits_webqsp.jsonl | 342030 | 7324e65915e69f43a55d39937a331b20ea23f8711931e787bcc7adb617912fbb |
+| results/e63_clean_ids.json | 18214 | a040f740934f8bee2f0371560a94f440f760e9bbd1f8a0ffcb383e097bbe7eb4 |
+| results/e63_clean_subsets.json | 4016 | b0dadb8e8c4f5346779c2a461bac3f79c62e6526274b940b6dcb00abec0d3a91 |
 | results/eval_joint_s42_128.json | 559979 | d7bb84e9a5b9db208405ed1d60ff612ef8fd28218b2e4c91186f73c21d2969e1 |
 | results/ext_bert_path_s42_test.json | 179 | ffa4a8db3de807f4626f4ebf49290c81be8d20f15ae964dcd8b97a9b14208970 |
 | results/ext_bert_path_s42_test.json.preds.jsonl | 513343 | f0199d07617e42b92f41c1db7a8e4fc91b2f75915d26670591c74bbe91c708b4 |
@@ -265,6 +270,12 @@
 | results/m0_gnnrag_host_eval.jsonl.summary.json | 313 | c5ffcc8f891a720a9494c5069981794f911e6087f5b802378f5ab670b6d05690 |
 | results/m0_gnnrag_host_eval_refit.jsonl | 857865 | 5e357358a729542dd6063e8198605af2e32df309c17719cce86da56bf06d6edf |
 | results/m0_gnnrag_host_eval_refit.jsonl.summary.json | 314 | 2c2d1e99b6aeee1f2d09b682cf0eb520adb476a6163e7e737812269da8f9abeb |
+| results/metaqa_path_s42_clean_summary.json | 963 | be7a1f67416a318350638efd77e01bcf9bdfe20e1205b9a6398a321cd760a585 |
+| results/metaqa_path_s43_clean_summary.json | 962 | 74ebd195bdef9bf766a4bb659431243ed41ba47efbb02294a5a0c1c40e5b4171 |
+| results/metaqa_path_s44_clean_summary.json | 961 | 187439beab96ef5763dcf1315640b479ed4889a26a33c24a58f1326aa21ac60c |
+| results/metaqa_plain_s42_clean_summary.json | 994 | ed95c274ef8f645c1ed60e2a9fc52ce7142a8269fc8b340ff095af3435ba58aa |
+| results/metaqa_plain_s43_clean_summary.json | 995 | f7cfed13a0866ede44be9203b0428274ca34c5487797af13bd191635f9045aa3 |
+| results/metaqa_plain_s44_clean_summary.json | 995 | 0143369723e149e9f39ebaf04d97c99cf498c3ed2ebf66101092b1d79c60e8cd |
 | results/metaqa_test_full_path.json | 992 | 73f4cdcc802a739b9b2351c7bd19e22bf232d4aca06d5fbdcad7dfb21aefbaaa |
 | results/metaqa_test_pointwise_b200.json | 989 | 3acdbcde213cad14a8dea0b4a26f1191f916045aca0a9ee55a9a10f96ccaa3e2 |
 | results/metaqa_test_s2000_path.json | 890 | 8322b5c5bb509372e9d29193d0b8ed2f82ac05db2d3fcf655657106a49e19d5b |
@@ -398,6 +409,9 @@
 | results/vghn_pos.jsonl | 1392687 | b02608c7c43ab465b2deb31bec0c21a29c233738785a9ba34d23823b63178498 |
 | results/walker_cands_webqsp_train.jsonl | 14810479 | d507a3386a8ef21bdead11a7ccda2d0334619ec15702ef7d689cc34e50094d0b |
 | results/walker_cands_webqsp_train_beam200.jsonl | 16608307 | d53a64c8f12c1e0b6822819e836243a1aca1418dafb7300cbecdcb3f098e1b35 |
+| results/webqsp_plain_s42_clean_summary.json | 1035 | 3039b9e3ca83e22edd04ae06ca3f2b590fc6b4a6844ba910558090a0e2c176e8 |
+| results/webqsp_plain_s43_clean_summary.json | 1035 | aa959d56abb52a9cad58b6886caea7d35b4e103da22aa9b6b5b8cca09523706c |
+| results/webqsp_plain_s44_clean_summary.json | 1036 | f6ce2ee4abb5ec3af65c2f9c79a3daa95d925665f01b58269a95b4696ec1628d |
 | results/webqsp_test_listwise_beam200_s3407_vt200.json | 1004 | aed24e5599f29c8d89450a8efc7c92f53d993f92a6149798c2184971ee41be2a |
 | results/webqsp_test_listwise_beam200_s42_vt200.json | 1007 | a725734b0f2e18f203ffa1a757591753b65d61954a24744bac7a2cf3787bc2b7 |
 | results/webqsp_test_listwise_beam200_s777_vt200.json | 1007 | 2e0409d50be35748d5f7c377082645e249e59493e2bdc611607caf0c3240279e |

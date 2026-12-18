@@ -136,8 +136,10 @@ Expected values (see `results/` for the exact files):
 | paper item | command(s) | expected |
 |---|---|---|
 | Table 1 (cumulative) | §4 above; `train_joint.py` for the last row | 44.19 / 47.94 / 56.12 / 57.22 / 58.03 |
-| Table 2 (twin, WebQSP) | `run_p18.sh` (plain twin, seeds 42/43/44) + `run_p11.sh` (path, seeds 42/43/44) + `_stats_pair.py` | seed-mean 46.75±1.38 vs 54.89±0.12 (+8.14); same-seed paired +6.58, p=2.1e-10 |
-| Table 2 (twin, MetaQA) | `run_m4.ps1` / `run_e59_metaqa_s44.ps1` (full 14,274-question test set, seeds 42–44) | seed-mean 57.20±2.23 vs 89.06±0.60 (+31.86); paired on the 2,000-question subset +32.60, p=6.2e-142 |
+| Table 2 (twin, WebQSP) | `run_e60_ours_seeds.ps1` (path) + `run_e62_ours_plain_seeds.ps1` (plain), seeds 42–44 | seed-mean 47.65±2.11 vs 57.10±0.28 (+9.45); same-seed paired (seed 42, n=1,627) +7.44, b/c=207/86, p=1.1e-12, CI [+5.47,+9.47] |
+| Table 2 (clean residue, WebQSP 588) | evaluate E62 plain (3 seeds) and E60 path on the 588 clean test rows; `_e63_clean_subset.py` | 28.34±2.58 vs 46.49±1.16 (+18.14); per-seed paired p≤1.7e-18 (b/c 115/18, 132/21, 131/19); CI [15.1,21.2]; clean coverage 71.1% for both arms |
+| Table 2 (twin, MetaQA) | `run_m4.ps1` / `run_e59_metaqa_s44.ps1` (full 14,274-question test set, seeds 42–44) | seed-mean 57.21±2.23 vs 89.06±0.60 (+31.86); paired on the 2,000-question subset +32.60, p=6.2e-142 |
+| Table 2 (clean residue, MetaQA 407) | evaluate p110 plain/path checkpoints (3 seeds) on the 407 clean test rows; `_e63_clean_subset.py` | 26.45±10.65 vs 73.87±1.35 (+47.42); per-seed paired p≤3.4e-36; CI [43.4,51.5] |
 | Table 3 (one pool, five rankers) | `pool_table.py`, `_p01_samepool.py` | 17.77 / 41.98 / 48.30 / 55.91 / 56.59 / 57.60±0.12 |
 | Table 4 (RoG host) | `rog_plugplay.py` (n_beam 3 and 10) | 60.93 → 65.36 / 66.09; beam 10: 47.73 → 66.65 |
 | Table 5 (cost) | `_breakdown.py`, `_bench_lat.py`, `_bench_plugcost.py` | 278 ms = 73 + 205; +26 / +428 ms; 2.2 GB |
@@ -231,6 +233,12 @@ only a fifth (+0.50, p=0.55), and a coarse relation-*type* summary that matched 
 seed 42 (28.27 vs 28.32) does not replicate (26.73±1.34; mean gap −1.47). The earlier stronger
 reading (a domain summary recovers the effect) is withdrawn.
 
+```bash
+# Clean-residue twin (E63, no retraining): evaluate the same checkpoints on the 588/407
+# clean test rows (IDs in results/e63_clean_ids.json) with eval_e2e.py --dump, then
+python _e63_clean_subset.py   # writes results/e63_clean_subsets.json + e63_clean_hits_*.jsonl
+```
+
 ---
 
 ## 6. Evaluation definitions (why the numbers are auditable)
@@ -248,10 +256,17 @@ reading (a domain summary recovers the effect) is withdrawn.
   stage by construction.
 * Empty pools are counted as misses in the `n=1,627` denominator; tables that use the 1,615 questions
   with a non-empty pool say so in the caption.
+* **Answer-disjoint clean residue**: `Q0 = {q : G(q) ∩ E_train = ∅}`, where `E_train` is the set of
+  entities occurring in at least one training gold set (pipeline train split). Counts: WebQSP
+  588/1,627, MetaQA 407/14,274 (CWQ 1,391/3,520). Clean-subset twins re-use the same checkpoints and
+  pools on the filtered test rows; per-question hits are in `results/e63_clean_hits_webqsp.jsonl` and
+  `results/e63_clean_hits_metaqa.jsonl`, IDs in `e63_clean_ids.json`, and the aggregate in
+  `e63_clean_subsets.json`. The clean-residue twin test is `_e63_clean_subset.py`.
 * **Two delta conventions**: the *seed-mean* delta is the difference of mean accuracies over seeds
   (used in the abstract and tables); the *paired* delta is the same-seed exact McNemar difference on
   identical questions (used as the significance test and always reported alongside). For WebQSP the
-  twin gives +8.1 (seed-mean) and +6.6 (paired); for MetaQA +31.9 and +32.6.
+  twin gives +9.5 (seed-mean) and +7.4 (paired, seed 42); for MetaQA +31.9 and +32.6. On the clean
+  residues the seed-mean gains are +18.1 (WebQSP, n=588) and +47.4 (MetaQA, n=407).
 
 ---
 
