@@ -1,0 +1,42 @@
+drop leaked eval questions: 0 pairs (64282 -> 64282)
+train=57452 val=6830
+ep0 step0 loss=1.0859
+ep0 step3200 loss=0.1377
+ep0 step6400 loss=0.3594
+ep0 step9600 loss=0.4551
+ep0 step12800 loss=0.5234
+ep0 step16000 loss=0.0420
+ep0 step19200 loss=0.0972
+ep0 step22400 loss=0.1357
+ep0 step25600 loss=0.1069
+ep0 step28800 loss=0.1562
+ep0 step32000 loss=0.2734
+ep0 step35200 loss=0.2305
+ep0 step38400 loss=0.2295
+ep0 step41600 loss=0.1123
+ep0 step44800 loss=0.0630
+ep0 step48000 loss=0.0884
+ep0 step51200 loss=0.0557
+ep0 step54400 loss=0.0942
+ep0 val_acc=0.9381
+ep1 step0 loss=0.1094
+ep1 step3200 loss=0.0908
+ep1 step6400 loss=0.0161
+ep1 step9600 loss=0.0366
+ep1 step12800 loss=0.0060
+ep1 step16000 loss=0.1953
+ep1 step19200 loss=0.0237
+ep1 step22400 loss=0.1689
+ep1 step25600 loss=0.7891
+ep1 step28800 loss=0.0128
+ep1 step32000 loss=0.0128
+ep1 step35200 loss=0.0889
+ep1 step38400 loss=0.1011
+ep1 step41600 loss=0.2109
+ep1 step44800 loss=0.2832
+ep1 step48000 loss=0.0393
+ep1 step51200 loss=0.0089
+ep1 step54400 loss=0.1357
+ep1 val_acc=0.9367
+best val_acc=0.9381
+saved -> /root/autodl-tmp/GooseRAG/data/rog_qa/verifier_ft_webqsp_rwkv7_s777.pt

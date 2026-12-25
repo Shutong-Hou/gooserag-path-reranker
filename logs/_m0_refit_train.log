@@ -1,0 +1,56 @@
+﻿groups=2703 (removed 0 leaked)
+train_groups=2412 val_groups=291
+ep0 step0 loss=0.4651
+ep0 step50 loss=0.3788
+ep0 step100 loss=0.3741
+ep0 step150 loss=0.0000
+ep0 step200 loss=0.7335
+ep0 step250 loss=0.0000
+ep0 step300 loss=0.0000
+ep0 step350 loss=0.0000
+ep0 step400 loss=0.0000
+ep0 step450 loss=0.2880
+ep0 step500 loss=0.6777
+ep0 step550 loss=0.0000
+ep0 step600 loss=0.0000
+ep0 step650 loss=0.0000
+ep0 step700 loss=0.0000
+ep0 step750 loss=0.0000
+ep0 step800 loss=0.0558
+ep0 step850 loss=0.0000
+ep0 step900 loss=0.3437
+ep0 step950 loss=0.1020
+ep0 step1000 loss=0.0000
+ep0 step1050 loss=1.4685
+ep0 step1100 loss=0.0000
+ep0 step1150 loss=0.0000
+ep0 step1200 loss=0.4376
+ep0 val_hit1=0.8866 mrr=0.9228 n=291
+ep1 step0 loss=0.0000
+ep1 step50 loss=0.0000
+ep1 step100 loss=0.0000
+ep1 step150 loss=0.0000
+ep1 step200 loss=0.0000
+ep1 step250 loss=1.1414
+ep1 step300 loss=0.5893
+ep1 step350 loss=0.8515
+ep1 step400 loss=0.0000
+ep1 step450 loss=0.0000
+ep1 step500 loss=0.1175
+ep1 step550 loss=0.0000
+ep1 step600 loss=0.0000
+ep1 step650 loss=0.0000
+ep1 step700 loss=0.0000
+ep1 step750 loss=0.0000
+ep1 step800 loss=0.4133
+ep1 step850 loss=0.2321
+ep1 step900 loss=1.6681
+ep1 step950 loss=2.8266
+ep1 step1000 loss=0.0000
+ep1 step1050 loss=0.0466
+ep1 step1100 loss=0.0000
+ep1 step1150 loss=0.0000
+ep1 step1200 loss=0.0386
+ep1 val_hit1=0.8935 mrr=0.9269 n=291
+best val_hit1=0.8935
+saved -> E:\GooseRAG\data\rog_qa\verifier_ft_gnnrag_refit_s42.pt

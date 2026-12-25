@@ -1,0 +1,64 @@
+﻿python.exe : E:\miniconda3\envs\gooserag\Lib\site-packages\torch\nn\modules\module.py:1326: UserWarning: expandable_seg
+ments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\p
+ytorch\c10/cuda/CUDAAllocatorConfig.h:28.)
+所在位置 行:15 字符: 1987
++ ... ents:True'; & 'E:\miniconda3\envs\gooserag\python.exe' 'eval_e2e.py'  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (E:\miniconda3\e...orConfig.h:28.):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  return t.to(
+loading tokenizer E:\GooseRAG\models\RWKV7-Goose-World2.8-0.1B-HF ...
+loading model dtype=torch.bfloat16 ...
+model loaded
+loaded, classes=555, cond=False, device=cuda
+loaded fine-tuned verifier
+  200/1628 hit1=0.4300 set_hit=0.7500
+  400/1628 hit1=0.4725 set_hit=0.7575
+  600/1628 hit1=0.4758 set_hit=0.7546
+  800/1628 hit1=0.4631 set_hit=0.7422
+  1000/1628 hit1=0.4525 set_hit=0.7377
+  1200/1628 hit1=0.4454 set_hit=0.7356
+  1400/1628 hit1=0.4525 set_hit=0.7384
+  1600/1628 hit1=0.4440 set_hit=0.7355
+{
+ "dataset": "webqsp",
+ "backing": "rwkv7",
+ "split": "test",
+ "policy": "model",
+ "search": "entity",
+ "cond": false,
+ "verifier": false,
+ "beta": 2.0,
+ "gamma": 0.5,
+ "n": 1627,
+ "hits1": 0.4437615242778119,
+ "set_hit": 0.7357098955132145,
+ "set_f1_top5": 0.25988402101606045,
+ "set_f1_top10": 0.1995062521143686,
+ "set_f1_top20": 0.14372751760797528,
+ "reachable_in_vocab": 0.8125384142593731,
+ "gold_rank_rate": {
+  "top1": 0.4437615242778119,
+  "top5": 0.629379225568531,
+  "top20": 0.6963736939151813,
+  "top100": 0.7357098955132145,
+  "in_cand": 0.7553779963122311,
+  "miss": 0.2446220036877689
+ },
+ "beam": 200,
+ "topk_rel": 15,
+ "max_hops": 2,
+ "length_mode": "all",
+ "score_norm": "mean",
+ "eval_top": 100,
+ "ban_generic": true,
+ "generic_mode": "all",
+ "head_feat_norm": "double",
+ "verifier_feat_norm": "double",
+ "max_children": 128,
+ "verifier_top": 200,
+ "verifier_ft": "E:\\GooseRAG\\data\\rog_qa\\verifier_ft_webqsp_rwkv7_listwise_beam200.pt",
+ "verifier_ft_val_acc": 0.6896551724137931
+}
+saved -> E:\GooseRAG\data\rog_qa\_local_plain_full.json

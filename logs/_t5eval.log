@@ -1,0 +1,24 @@
+﻿python.exe : E:\GooseRAG\code\rog_qa_1127\ext_rerank.py:142: FutureWarning: You are using `torch.load` with `weights_on
+ly=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct mal
+icious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/mai
+n/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be fli
+pped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be
+ allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_saf
+e_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of th
+e loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+所在位置 行:15 字符: 1838
++ ... HREADS='4'; & 'E:\miniconda3\envs\gooserag\python.exe' ext_rerank.py  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (E:\GooseRAG\cod...mental feature.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  blob = torch.load(args.ckpt, map_location="cpu")
+  200 hit1=0.5750 106s
+  400 hit1=0.5950 216s
+  600 hit1=0.5900 325s
+  800 hit1=0.5800 429s
+  1000 hit1=0.5750 542s
+  1200 hit1=0.5717 654s
+  1400 hit1=0.5757 763s
+  1600 hit1=0.5706 868s
+{"model": "E:\\GooseRAG\\models\\t5-base", "ckpt": "E:\\GooseRAG\\data\\rog_qa\\ext_t5_path.pt", "path": true, "n": 1627, "hits1": 0.5722188076213891}

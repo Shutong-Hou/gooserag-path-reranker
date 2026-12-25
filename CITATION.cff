@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use GooseRAG or GooseRAG-PathPools, please cite this resource."
+type: software
+title: "GooseRAG: A Reusable Path-Conditioned Reranker and a Controlled Testbed for KGQA Retrieval"
+version: 1.4.1
+date-released: 2026-12-25
+authors:
+  - family-names: Hou
+    given-names: Shutong
+    affiliation: "Faculty of Software Technologies, Shanxi Agricultural University, China"
+    email: praxel.cn@gmail.com
+repository-code: "https://github.com/Shutong-Hou/gooserag-path-reranker"
+url: "https://github.com/Shutong-Hou/gooserag-path-reranker"
+doi: 10.5281/zenodo.25621494
+license: MIT
+keywords:
+  - knowledge-graph question answering
+  - reranking
+  - relation path
+  - resource
+  - reproducible evaluation
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25621494
+    description: "All-versions Zenodo DOI"
+  - type: url
+    value: "https://github.com/Shutong-Hou/gooserag-path-reranker/releases/tag/v1.4.1"
+    description: "Versioned release with the seed-42 path verifier checkpoint"

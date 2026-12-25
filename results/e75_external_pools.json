@@ -1,0 +1,86 @@
+{
+ "n": 1627,
+ "pools": {
+  "bm25_subgraph": {
+   "n": 1627,
+   "avg_candidates": 193.76090964966195,
+   "zero_candidates": 0,
+   "oracle_pt": 67.05593116164721,
+   "base_h1_pt": 8.2360172095882,
+   "per_seed": [
+    {
+     "seed": 42,
+     "h1_pt": 42.16349108789183,
+     "base_h1_pt": 8.2360172095882,
+     "delta_pt": 33.92747387830363,
+     "b_verifier_only": 582,
+     "c_base_only": 30,
+     "mcnemar_p": 9.092461399207811e-134
+    },
+    {
+     "seed": 43,
+     "h1_pt": 42.90104486785495,
+     "base_h1_pt": 8.2360172095882,
+     "delta_pt": 34.66502765826675,
+     "b_verifier_only": 587,
+     "c_base_only": 23,
+     "mcnemar_p": 1.4379346278386648e-142
+    },
+    {
+     "seed": 44,
+     "h1_pt": 44.37615242778119,
+     "base_h1_pt": 8.2360172095882,
+     "delta_pt": 36.140135218192995,
+     "b_verifier_only": 604,
+     "c_base_only": 16,
+     "mcnemar_p": 8.84979886264465e-156
+    }
+   ],
+   "verifier_mean_pt": 43.14689612784266,
+   "verifier_std_pt": 1.1266320085939365,
+   "mean_delta_pt": 34.91087891825446,
+   "max_mcnemar_p": 9.092461399207811e-134
+  },
+  "rog_beam3_plus_1hop": {
+   "n": 1627,
+   "avg_candidates": 99.42901044867855,
+   "zero_candidates": 77,
+   "oracle_pt": 86.84695759065765,
+   "base_h1_pt": 61.03257529194837,
+   "rog_base_avg_candidates": 15.732636754763368,
+   "per_seed": [
+    {
+     "seed": 42,
+     "h1_pt": 63.859864781807005,
+     "base_h1_pt": 61.03257529194837,
+     "delta_pt": 2.827289489858636,
+     "b_verifier_only": 184,
+     "c_base_only": 138,
+     "mcnemar_p": 0.012031899819474832
+    },
+    {
+     "seed": 43,
+     "h1_pt": 63.42962507682852,
+     "base_h1_pt": 61.03257529194837,
+     "delta_pt": 2.397049784880153,
+     "b_verifier_only": 191,
+     "c_base_only": 152,
+     "mcnemar_p": 0.040032537463659854
+    },
+    {
+     "seed": 44,
+     "h1_pt": 64.78180700676091,
+     "base_h1_pt": 61.03257529194837,
+     "delta_pt": 3.749231714812545,
+     "b_verifier_only": 183,
+     "c_base_only": 122,
+     "mcnemar_p": 0.0005692147333336988
+    }
+   ],
+   "verifier_mean_pt": 64.02376562179882,
+   "verifier_std_pt": 0.6908303749267527,
+   "mean_delta_pt": 2.9911903298504448,
+   "max_mcnemar_p": 0.040032537463659854
+  }
+ }
+}

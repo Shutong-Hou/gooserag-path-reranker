@@ -1,0 +1,33 @@
+{
+ "n_pool": 3520,
+ "n_excluded": 5,
+ "excluded_ids": [
+  "WebQTrn-2209_a031d7238f92d1a0cb027f0118f36510",
+  "WebQTrn-25_ab3df3acea94d14f912dab2c2e13c8af",
+  "WebQTrn-2314_be3d335c63904299f0103e947254a9f7",
+  "WebQTest-1178_4b7058a69c5eb71df36a89837b1e4f60",
+  "WebQTrn-60_c85d20633dd493d5f7dfd6f8034d5c95"
+ ],
+ "arms": {
+  "plain": {
+   "all_mean": 25.804924242424242,
+   "excl_mean": 25.803698435277383,
+   "max_abs_delta": 0.02020561231087825
+  },
+  "full": {
+   "all_mean": 28.200757575757574,
+   "excl_mean": 28.193456614509245,
+   "max_abs_delta": 0.017861761282812694
+  },
+  "hop1": {
+   "all_mean": 26.306818181818183,
+   "excl_mean": 26.306306306306308,
+   "max_abs_delta": 0.018993275572224633
+  },
+  "type": {
+   "all_mean": 26.732954545454547,
+   "excl_mean": 26.733048838311994,
+   "max_abs_delta": 0.016689835768783468
+  }
+ }
+}

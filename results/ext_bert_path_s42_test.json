@@ -1,0 +1,7 @@
+{
+ "model": "E:/GooseRAG/models/bert-base-uncased",
+ "ckpt": "E:/GooseRAG/_e64_tmp/ext/ext_bert_path_s42.pt",
+ "path": true,
+ "n": 1627,
+ "hits1": 0.5341118623232944
+}

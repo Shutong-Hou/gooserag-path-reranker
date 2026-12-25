@@ -1,0 +1,32 @@
+﻿python.exe : Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+所在位置 行:15 字符: 1816
++ ... g_qa_1127"; & "E:\miniconda3\envs\gooserag\python.exe" ext_rerank.py  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Sliding Window ...be encountered.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+gradient checkpointing on
+groups=2101
+ep0 200/2101 loss=2.7179 73s
+ep0 400/2101 loss=2.3155 142s
+ep0 600/2101 loss=2.1419 211s
+ep0 800/2101 loss=2.0548 280s
+ep0 1000/2101 loss=1.9870 349s
+ep0 1200/2101 loss=1.9441 419s
+ep0 1400/2101 loss=1.8895 489s
+ep0 1600/2101 loss=1.8476 559s
+ep0 1800/2101 loss=1.8034 629s
+ep0 2000/2101 loss=1.7830 699s
+epoch 1 loss=1.7747 734s
+ep1 200/2101 loss=1.5610 70s
+ep1 400/2101 loss=1.4107 140s
+ep1 600/2101 loss=1.3419 210s
+ep1 800/2101 loss=1.3447 280s
+ep1 1000/2101 loss=1.3152 349s
+ep1 1200/2101 loss=1.2818 419s
+ep1 1400/2101 loss=1.2783 489s
+ep1 1600/2101 loss=1.2677 560s
+ep1 1800/2101 loss=1.2509 630s
+ep1 2000/2101 loss=1.2389 700s
+epoch 2 loss=1.2315 735s
+saved E:\GooseRAG\data\rog_qa\ext_qwen_path_trained.pt

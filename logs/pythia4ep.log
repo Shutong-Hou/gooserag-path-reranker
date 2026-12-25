@@ -1,0 +1,11 @@
+﻿groups=2133 (removed 0 leaked)
+train_groups=1901 val_groups=232
+ep0 step0 loss=3.8020
+ep0 step50 loss=3.9293
+ep0 step100 loss=3.5793
+ep0 step150 loss=3.6458
+ep0 step200 loss=3.1844
+ep0 step250 loss=2.5892
+ep0 step300 loss=3.0292
+ep0 step350 loss=2.3236
+ep0 step400 loss=2.9865

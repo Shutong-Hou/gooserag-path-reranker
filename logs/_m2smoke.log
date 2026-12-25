@@ -1,0 +1,91 @@
+﻿rows=20
+python.exe : 
+所在位置 行:15 字符: 1838
++ ... HREADS='4'; & 'E:\miniconda3\envs\gooserag\python.exe' rog_reader_eva ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.12s/it]
+Loading checkpoint shards:  40%|████      | 2/5 [00:02<00:03,  1.30s/it]
+Loading checkpoint shards:  60%|██████    | 3/5 [00:03<00:02,  1.34s/it]
+Loading checkpoint shards:  80%|████████  | 4/5 [00:08<00:02,  2.52s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  2.03s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.88s/it]
+rog loaded
+verifier loaded
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:629: UserWarning: `do_samp
+le` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation mode
+s. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:634: UserWarning: `do_samp
+le` is set to `False`. However, `top_p` is set to `0.9` -- this flag is only used in sample-based generation modes. You
+ should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:629: UserWarning: `do_samp
+le` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation mode
+s. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:634: UserWarning: `do_samp
+le` is set to `False`. However, `top_p` is set to `0.9` -- this flag is only used in sample-based generation modes. You
+ should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:629: UserWarning: `do_samp
+le` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation mode
+s. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:634: UserWarning: `do_samp
+le` is set to `False`. However, `top_p` is set to `0.9` -- this flag is only used in sample-based generation modes. You
+ should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:629: UserWarning: `do_samp
+le` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation mode
+s. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:634: UserWarning: `do_samp
+le` is set to `False`. However, `top_p` is set to `0.9` -- this flag is only used in sample-based generation modes. You
+ should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:629: UserWarning: `do_samp
+le` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation mode
+s. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:634: UserWarning: `do_samp
+le` is set to `False`. However, `top_p` is set to `0.9` -- this flag is only used in sample-based generation modes. You
+ should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:629: UserWarning: `do_samp
+le` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation mode
+s. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:634: UserWarning: `do_samp
+le` is set to `False`. However, `top_p` is set to `0.9` -- this flag is only used in sample-based generation modes. You
+ should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:629: UserWarning: `do_samp
+le` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation mode
+s. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:634: UserWarning: `do_samp
+le` is set to `False`. However, `top_p` is set to `0.9` -- this flag is only used in sample-based generation modes. You
+ should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:629: UserWarning: `do_samp
+le` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation mode
+s. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+E:\miniconda3\envs\gooserag\Lib\site-packages\transformers\generation\configuration_utils.py:634: UserWarning: `do_samp
+le` is set to `False`. However, `top_p` is set to `0.9` -- this flag is only used in sample-based generation modes. You
+ should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+  20/20 reader_rog=0.8500 reader_ours=0.8500 4.3s/q
+{
+ "n": 20,
+ "n_beam": 3,
+ "topk": 5,
+ "reader_h1_rog": 0.85,
+ "reader_h1_ours": 0.85,
+ "avg_cand": 4.3,
+ "empty_rate": 0.1
+}

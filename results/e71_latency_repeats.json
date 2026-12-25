@@ -1,0 +1,89 @@
+{
+ "ckpt": "E:\\GooseRAG\\data\\rog_qa\\verifier_ft_webqsp_exp_path_s42.pt",
+ "nq": 50,
+ "repeats": 3,
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "configs": {
+  "K16_bs1": {
+   "ms_per_query": 320.81735800000007,
+   "ms_std": 7.804655766726217,
+   "ms_min": 314.7154999999998,
+   "ms_max": 329.61181800000077,
+   "ms_repeats": [
+    329.61181800000077,
+    318.1247559999997,
+    314.7154999999998
+   ],
+   "peak_gb_max": 1.010800838470459,
+   "peak_gb_mean": 1.010800838470459,
+   "warmup_queries": 50
+  },
+  "K16_bs32": {
+   "ms_per_query": 27.789056666758068,
+   "ms_std": 0.9283450024356585,
+   "ms_min": 27.01171799999429,
+   "ms_max": 28.81697000004351,
+   "ms_repeats": [
+    27.5384820002364,
+    27.01171799999429,
+    28.81697000004351
+   ],
+   "peak_gb_max": 1.2152605056762695,
+   "peak_gb_mean": 1.2152605056762695
+  },
+  "K32_bs1": {
+   "ms_per_query": 651.7286693332911,
+   "ms_std": 15.764875823240047,
+   "ms_min": 640.8232159999898,
+   "ms_max": 669.8041779999039,
+   "ms_repeats": [
+    669.8041779999039,
+    644.5586139999796,
+    640.8232159999898
+   ],
+   "peak_gb_max": 1.011655330657959,
+   "peak_gb_mean": 1.011655330657959
+  },
+  "K32_bs32": {
+   "ms_per_query": 40.02977133330811,
+   "ms_std": 0.11459065189038067,
+   "ms_min": 39.936716000083834,
+   "ms_max": 40.15776399988681,
+   "ms_repeats": [
+    40.15776399988681,
+    39.9948339999537,
+    39.936716000083834
+   ],
+   "peak_gb_max": 1.4106979370117188,
+   "peak_gb_mean": 1.4106979370117188
+  },
+  "K200_bs1": {
+   "ms_per_query": 3492.4227099999553,
+   "ms_std": 30.01687900779665,
+   "ms_min": 3462.486801999912,
+   "ms_max": 3522.5199099999736,
+   "ms_repeats": [
+    3522.5199099999736,
+    3492.26141799998,
+    3462.486801999912
+   ],
+   "peak_gb_max": 1.0247159004211426,
+   "peak_gb_mean": 1.0247159004211426
+  },
+  "K200_bs32": {
+   "ms_per_query": 216.8605979999605,
+   "ms_std": 3.5121151383262155,
+   "ms_min": 213.26683799998136,
+   "ms_max": 220.28493599995272,
+   "ms_repeats": [
+    220.28493599995272,
+    213.26683799998136,
+    217.0300199999474
+   ],
+   "peak_gb_max": 1.8323988914489746,
+   "peak_gb_mean": 1.8323988914489746
+  },
+  "__note__": "times are per-query over nq=50 mined WebQSP test questions, R=3 repeats on RTX 3090 with the current path checkpoint; peak_gb is torch.cuda.max_memory_allocated"
+ },
+ "warmup_note": "K16_bs1 was re-measured with a full-pass warmup (warmup_queries=50) because the first pass after model load is cold; all other configs used a 3-query warmup."
+}

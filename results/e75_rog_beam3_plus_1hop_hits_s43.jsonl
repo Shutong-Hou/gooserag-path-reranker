@@ -1,0 +1,1627 @@
+{"id": "WebQTest-0", "hit": 1, "base_hit": 1, "pred": "Jamaican Creole English Language", "base_top1": "Jamaican Creole English Language", "n_cand": 6}
+{"id": "WebQTest-1", "hit": 1, "base_hit": 1, "pred": "United States Representative", "base_top1": "United States Representative", "n_cand": 10}
+{"id": "WebQTest-3", "hit": 0, "base_hit": 0, "pred": "David Hanson", "base_top1": "Phil Collinson", "n_cand": 49}
+{"id": "WebQTest-6", "hit": 0, "base_hit": 1, "pred": "United States of America", "base_top1": "Mobile", "n_cand": 169}
+{"id": "WebQTest-7", "hit": 0, "base_hit": 1, "pred": "Tuskegee", "base_top1": "Diamond", "n_cand": 98}
+{"id": "WebQTest-8", "hit": 1, "base_hit": 1, "pred": "Lightning rod", "base_top1": "Bifocals", "n_cand": 72}
+{"id": "WebQTest-9", "hit": 0, "base_hit": 0, "pred": "Henry Kissinger", "base_top1": "Hunter S. Thompson", "n_cand": 200}
+{"id": "WebQTest-12", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-13", "hit": 1, "base_hit": 1, "pred": "Lyndon B. Johnson", "base_top1": "Lyndon B. Johnson", "n_cand": 200}
+{"id": "WebQTest-14", "hit": 1, "base_hit": 0, "pred": "Japan", "base_top1": "Fukushima", "n_cand": 79}
+{"id": "WebQTest-16", "hit": 1, "base_hit": 1, "pred": "England", "base_top1": "Scotland", "n_cand": 155}
+{"id": "WebQTest-19", "hit": 1, "base_hit": 1, "pred": "Central Time Zone", "base_top1": "Central Time Zone", "n_cand": 61}
+{"id": "WebQTest-20", "hit": 1, "base_hit": 1, "pred": "Physician", "base_top1": "Writer", "n_cand": 200}
+{"id": "WebQTest-21", "hit": 0, "base_hit": 0, "pred": "Daniel Hiram Gibson Jr.", "base_top1": "Daniel Hiram Gibson Jr.", "n_cand": 87}
+{"id": "WebQTest-22", "hit": 1, "base_hit": 1, "pred": "Semi-presidential system", "base_top1": "Semi-presidential system", "n_cand": 7}
+{"id": "WebQTest-23", "hit": 1, "base_hit": 1, "pred": "Memphis", "base_top1": "Memphis", "n_cand": 6}
+{"id": "WebQTest-24", "hit": 1, "base_hit": 1, "pred": "Baltimore", "base_top1": "Baltimore", "n_cand": 72}
+{"id": "WebQTest-26", "hit": 1, "base_hit": 1, "pred": "Margaret Mitchell House & Museum", "base_top1": "Georgia State Capitol", "n_cand": 200}
+{"id": "WebQTest-28", "hit": 0, "base_hit": 0, "pred": "New South Wales", "base_top1": "Western Australia", "n_cand": 6}
+{"id": "WebQTest-31", "hit": 0, "base_hit": 0, "pred": "The London 2012 Summer Olympics", "base_top1": "London", "n_cand": 9}
+{"id": "WebQTest-32", "hit": 0, "base_hit": 0, "pred": "Australian dollar", "base_top1": "Australia", "n_cand": 200}
+{"id": "WebQTest-33", "hit": 1, "base_hit": 1, "pred": "Central European Time Zone", "base_top1": "Central European Time Zone", "n_cand": 41}
+{"id": "WebQTest-34", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-35", "hit": 1, "base_hit": 1, "pred": "Frederick County", "base_top1": "Frederick County", "n_cand": 200}
+{"id": "WebQTest-36", "hit": 0, "base_hit": 0, "pred": "University of Alabama", "base_top1": "University of Alabama", "n_cand": 11}
+{"id": "WebQTest-37", "hit": 1, "base_hit": 1, "pred": "Mountain Time Zone", "base_top1": "Mountain Time Zone", "n_cand": 54}
+{"id": "WebQTest-38", "hit": 0, "base_hit": 0, "pred": "George W. Bush military service controversy", "base_top1": "George W. Bush military service controversy", "n_cand": 2}
+{"id": "WebQTest-39", "hit": 0, "base_hit": 0, "pred": "Margaret Thatcher", "base_top1": "Niall Ferguson", "n_cand": 200}
+{"id": "WebQTest-41", "hit": 1, "base_hit": 0, "pred": "Pacific Ocean", "base_top1": "Wolf Island", "n_cand": 200}
+{"id": "WebQTest-42", "hit": 1, "base_hit": 1, "pred": "Heartbreaker", "base_top1": "Thought Of You", "n_cand": 154}
+{"id": "WebQTest-43", "hit": 1, "base_hit": 1, "pred": "Journalist", "base_top1": "Statesman", "n_cand": 200}
+{"id": "WebQTest-44", "hit": 1, "base_hit": 0, "pred": "Saguaro", "base_top1": "Apache trout", "n_cand": 12}
+{"id": "WebQTest-45", "hit": 0, "base_hit": 1, "pred": "Barbados", "base_top1": "Saint Michael Parish", "n_cand": 11}
+{"id": "WebQTest-46", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-47", "hit": 1, "base_hit": 1, "pred": "Mission Hills", "base_top1": "Mission Hills", "n_cand": 188}
+{"id": "WebQTest-48", "hit": 0, "base_hit": 1, "pred": "Daegu", "base_top1": "Suwon", "n_cand": 108}
+{"id": "WebQTest-49", "hit": 1, "base_hit": 1, "pred": "Monotheism", "base_top1": "Monotheism", "n_cand": 46}
+{"id": "WebQTest-51", "hit": 1, "base_hit": 1, "pred": "Jamie Dornan", "base_top1": "Jamie Dornan", "n_cand": 3}
+{"id": "WebQTest-52", "hit": 1, "base_hit": 1, "pred": "Tuberculosis", "base_top1": "Tuberculosis", "n_cand": 15}
+{"id": "WebQTest-54", "hit": 0, "base_hit": 0, "pred": "German Reich", "base_top1": "Adolf Hitler", "n_cand": 200}
+{"id": "WebQTest-55", "hit": 1, "base_hit": 1, "pred": "Actor", "base_top1": "Singer", "n_cand": 63}
+{"id": "WebQTest-56", "hit": 1, "base_hit": 1, "pred": "Wyandotte County", "base_top1": "Wyandotte County", "n_cand": 200}
+{"id": "WebQTest-58", "hit": 1, "base_hit": 0, "pred": "UCLA Bruins football", "base_top1": "Brooklyn Dodgers", "n_cand": 19}
+{"id": "WebQTest-59", "hit": 0, "base_hit": 0, "pred": "July", "base_top1": "Tessie", "n_cand": 89}
+{"id": "WebQTest-60", "hit": 1, "base_hit": 1, "pred": "Manhattan", "base_top1": "Manhattan", "n_cand": 75}
+{"id": "WebQTest-61", "hit": 1, "base_hit": 1, "pred": "Hinduism", "base_top1": "Islam", "n_cand": 28}
+{"id": "WebQTest-62", "hit": 1, "base_hit": 0, "pred": "Firearm", "base_top1": "Jesse James", "n_cand": 200}
+{"id": "WebQTest-63", "hit": 1, "base_hit": 1, "pred": "Andrew Johnson", "base_top1": "Hannibal Hamlin", "n_cand": 200}
+{"id": "WebQTest-64", "hit": 1, "base_hit": 0, "pred": "The Mystery of Edwin Drood", "base_top1": "Jenny Wren", "n_cand": 200}
+{"id": "WebQTest-65", "hit": 0, "base_hit": 0, "pred": "Joseph Stalin", "base_top1": "Liana Tsotadze", "n_cand": 174}
+{"id": "WebQTest-66", "hit": 1, "base_hit": 1, "pred": "United States Dollar", "base_top1": "United States Dollar", "n_cand": 86}
+{"id": "WebQTest-67", "hit": 1, "base_hit": 1, "pred": "Lung cancer", "base_top1": "Lung cancer", "n_cand": 144}
+{"id": "WebQTest-68", "hit": 1, "base_hit": 0, "pred": "William Daniels", "base_top1": "Rebecca Holden", "n_cand": 200}
+{"id": "WebQTest-69", "hit": 1, "base_hit": 0, "pred": "Williamson County", "base_top1": "James Johnston House", "n_cand": 46}
+{"id": "WebQTest-71", "hit": 0, "base_hit": 0, "pred": "Margot Kidder", "base_top1": "Michael J. Fox", "n_cand": 200}
+{"id": "WebQTest-72", "hit": 1, "base_hit": 1, "pred": "Battle of Chancellorsville", "base_top1": "Battle of Front Royal", "n_cand": 200}
+{"id": "WebQTest-73", "hit": 1, "base_hit": 1, "pred": "Maasai Language", "base_top1": "Maasai Language", "n_cand": 12}
+{"id": "WebQTest-74", "hit": 0, "base_hit": 0, "pred": "Mary Morrill", "base_top1": "Benjamin Franklin", "n_cand": 200}
+{"id": "WebQTest-75", "hit": 1, "base_hit": 1, "pred": "Pancreatic cancer", "base_top1": "Pancreatic cancer", "n_cand": 85}
+{"id": "WebQTest-76", "hit": 0, "base_hit": 0, "pred": "Painting", "base_top1": "Drawing", "n_cand": 84}
+{"id": "WebQTest-77", "hit": 0, "base_hit": 0, "pred": "Salzburg", "base_top1": "Bludenz District", "n_cand": 137}
+{"id": "WebQTest-78", "hit": 1, "base_hit": 0, "pred": "Cervical cancer", "base_top1": "Cancer", "n_cand": 200}
+{"id": "WebQTest-79", "hit": 1, "base_hit": 1, "pred": "Nepal", "base_top1": "Nepal", "n_cand": 14}
+{"id": "WebQTest-80", "hit": 1, "base_hit": 1, "pred": "Weld County", "base_top1": "Weld County", "n_cand": 200}
+{"id": "WebQTest-82", "hit": 1, "base_hit": 1, "pred": "Librettist", "base_top1": "Musician", "n_cand": 67}
+{"id": "WebQTest-83", "hit": 1, "base_hit": 1, "pred": "Luxembourg", "base_top1": "Austria", "n_cand": 200}
+{"id": "WebQTest-84", "hit": 1, "base_hit": 1, "pred": "Rock music", "base_top1": "Experimental music", "n_cand": 200}
+{"id": "WebQTest-85", "hit": 1, "base_hit": 0, "pred": "Mark Udall", "base_top1": "John A. Carroll", "n_cand": 52}
+{"id": "WebQTest-86", "hit": 0, "base_hit": 0, "pred": "North America", "base_top1": "Qasigiannguit", "n_cand": 121}
+{"id": "WebQTest-87", "hit": 1, "base_hit": 1, "pred": "98111", "base_top1": "98105", "n_cand": 200}
+{"id": "WebQTest-88", "hit": 1, "base_hit": 1, "pred": "Jada Pinkett Smith", "base_top1": "Jada Pinkett Smith", "n_cand": 200}
+{"id": "WebQTest-89", "hit": 1, "base_hit": 1, "pred": "Chinese characters", "base_top1": "Chinese characters", "n_cand": 24}
+{"id": "WebQTest-90", "hit": 0, "base_hit": 1, "pred": "Billy Dee Williams", "base_top1": "Marla Gibbs", "n_cand": 67}
+{"id": "WebQTest-91", "hit": 1, "base_hit": 0, "pred": "San Francisco Chronicle", "base_top1": "San Francisco", "n_cand": 200}
+{"id": "WebQTest-93", "hit": 1, "base_hit": 1, "pred": "Europe", "base_top1": "Europe", "n_cand": 75}
+{"id": "WebQTest-94", "hit": 1, "base_hit": 1, "pred": "heart attack", "base_top1": "heart attack", "n_cand": 133}
+{"id": "WebQTest-95", "hit": 1, "base_hit": 1, "pred": "The Correspondence of Charles Darwin, Volume 16: 1868", "base_top1": "The Correspondence of Charles Darwin, Volume 15: 1867", "n_cand": 49}
+{"id": "WebQTest-96", "hit": 1, "base_hit": 1, "pred": "New York City", "base_top1": "New York City", "n_cand": 15}
+{"id": "WebQTest-97", "hit": 0, "base_hit": 1, "pred": "Song", "base_top1": "Tracks of My Tears", "n_cand": 66}
+{"id": "WebQTest-98", "hit": 1, "base_hit": 0, "pred": "Lyndon B. Johnson", "base_top1": "John F. Kennedy", "n_cand": 200}
+{"id": "WebQTest-99", "hit": 1, "base_hit": 0, "pred": "Serbian language", "base_top1": "Torlakian dialect", "n_cand": 31}
+{"id": "WebQTest-100", "hit": 1, "base_hit": 1, "pred": "Haitian Creole", "base_top1": "Haitian Creole", "n_cand": 15}
+{"id": "WebQTest-102", "hit": 1, "base_hit": 1, "pred": "Ilyssa Fradin", "base_top1": "Ilyssa Fradin", "n_cand": 21}
+{"id": "WebQTest-103", "hit": 1, "base_hit": 1, "pred": "Orlando Magic", "base_top1": "Los Angeles Lakers", "n_cand": 37}
+{"id": "WebQTest-104", "hit": 1, "base_hit": 1, "pred": "New Rochelle", "base_top1": "New Rochelle", "n_cand": 200}
+{"id": "WebQTest-105", "hit": 1, "base_hit": 1, "pred": "Phu Thai language", "base_top1": "Vietnamese Language", "n_cand": 25}
+{"id": "WebQTest-106", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-107", "hit": 0, "base_hit": 0, "pred": "Alexander Hamilton", "base_top1": "William Howard Taft", "n_cand": 200}
+{"id": "WebQTest-108", "hit": 0, "base_hit": 0, "pred": "Darwin's big book", "base_top1": "England", "n_cand": 160}
+{"id": "WebQTest-109", "hit": 1, "base_hit": 1, "pred": "Florida Gators football", "base_top1": "Florida Gators football", "n_cand": 9}
+{"id": "WebQTest-110", "hit": 1, "base_hit": 1, "pred": "Denver Broncos", "base_top1": "Denver Broncos", "n_cand": 61}
+{"id": "WebQTest-111", "hit": 1, "base_hit": 0, "pred": "Europe", "base_top1": "Ukraine", "n_cand": 200}
+{"id": "WebQTest-112", "hit": 1, "base_hit": 1, "pred": "Author", "base_top1": "Poet", "n_cand": 200}
+{"id": "WebQTest-114", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-115", "hit": 0, "base_hit": 0, "pred": "2004 NFL season", "base_top1": "2006 NFL season", "n_cand": 7}
+{"id": "WebQTest-116", "hit": 1, "base_hit": 0, "pred": "Canada", "base_top1": "London", "n_cand": 26}
+{"id": "WebQTest-118", "hit": 0, "base_hit": 1, "pred": "Donald Rumsfeld", "base_top1": "United States of America", "n_cand": 200}
+{"id": "WebQTest-119", "hit": 0, "base_hit": 0, "pred": "Cole Sprouse", "base_top1": "Phill Lewis", "n_cand": 200}
+{"id": "WebQTest-121", "hit": 0, "base_hit": 0, "pred": "Manchester United F.C.", "base_top1": "Paris Saint-Germain F.C.", "n_cand": 30}
+{"id": "WebQTest-122", "hit": 1, "base_hit": 1, "pred": "Salamanca", "base_top1": "Salamanca", "n_cand": 200}
+{"id": "WebQTest-123", "hit": 0, "base_hit": 0, "pred": "Software development", "base_top1": "Software development", "n_cand": 7}
+{"id": "WebQTest-124", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-125", "hit": 1, "base_hit": 1, "pred": "Ishmael", "base_top1": "Ishmael", "n_cand": 44}
+{"id": "WebQTest-126", "hit": 1, "base_hit": 1, "pred": "Ram Singh Thakur", "base_top1": "Ram Singh Thakur", "n_cand": 9}
+{"id": "WebQTest-127", "hit": 1, "base_hit": 1, "pred": "Ovarian cancer", "base_top1": "Ovarian cancer", "n_cand": 145}
+{"id": "WebQTest-128", "hit": 1, "base_hit": 1, "pred": "Daryl Sabara", "base_top1": "Daryl Sabara", "n_cand": 7}
+{"id": "WebQTest-129", "hit": 1, "base_hit": 1, "pred": "Actor", "base_top1": "Television producer", "n_cand": 87}
+{"id": "WebQTest-131", "hit": 1, "base_hit": 0, "pred": "Saul Alinsky", "base_top1": "Barack Obama", "n_cand": 200}
+{"id": "WebQTest-132", "hit": 1, "base_hit": 0, "pred": "Tracy Pollan", "base_top1": "Justin Theroux", "n_cand": 200}
+{"id": "WebQTest-133", "hit": 1, "base_hit": 1, "pred": "Sevierville", "base_top1": "Sevierville", "n_cand": 8}
+{"id": "WebQTest-134", "hit": 0, "base_hit": 0, "pred": "Crime Fiction", "base_top1": "The Murder of Roger Ackroyd", "n_cand": 175}
+{"id": "WebQTest-138", "hit": 1, "base_hit": 1, "pred": "Spanish Language", "base_top1": "Occitan language", "n_cand": 35}
+{"id": "WebQTest-139", "hit": 0, "base_hit": 1, "pred": "United States of America", "base_top1": "Fairfax", "n_cand": 4}
+{"id": "WebQTest-141", "hit": 1, "base_hit": 1, "pred": "Gloin", "base_top1": "Gloin", "n_cand": 8}
+{"id": "WebQTest-142", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-145", "hit": 1, "base_hit": 0, "pred": "University of Zurich", "base_top1": "Europe", "n_cand": 127}
+{"id": "WebQTest-146", "hit": 1, "base_hit": 1, "pred": "Jordan national football team", "base_top1": "Jordan national football team", "n_cand": 2}
+{"id": "WebQTest-147", "hit": 1, "base_hit": 0, "pred": "William Haslam", "base_top1": "Boyd C. Fugate", "n_cand": 28}
+{"id": "WebQTest-149", "hit": 1, "base_hit": 1, "pred": "Portuguese Language", "base_top1": "Portuguese Language", "n_cand": 20}
+{"id": "WebQTest-150", "hit": 1, "base_hit": 1, "pred": "Spanish Language", "base_top1": "Lucumi Language", "n_cand": 33}
+{"id": "WebQTest-153", "hit": 1, "base_hit": 1, "pred": "La Vaguada", "base_top1": "El Escorial", "n_cand": 200}
+{"id": "WebQTest-154", "hit": 1, "base_hit": 0, "pred": "Trumpet", "base_top1": "Louis Armstrong", "n_cand": 200}
+{"id": "WebQTest-155", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-156", "hit": 1, "base_hit": 1, "pred": "Pacific Time Zone", "base_top1": "Pacific Time Zone", "n_cand": 83}
+{"id": "WebQTest-157", "hit": 1, "base_hit": 1, "pred": "Ventura County", "base_top1": "93001", "n_cand": 180}
+{"id": "WebQTest-159", "hit": 1, "base_hit": 1, "pred": "Hawaii-Aleutian Time Zone", "base_top1": "Hawaii-Aleutian Time Zone", "n_cand": 49}
+{"id": "WebQTest-160", "hit": 1, "base_hit": 1, "pred": "University of W\u00fcrzburg", "base_top1": "Humboldt University of Berlin", "n_cand": 14}
+{"id": "WebQTest-161", "hit": 1, "base_hit": 1, "pred": "University of Edinburgh", "base_top1": "University of Edinburgh", "n_cand": 22}
+{"id": "WebQTest-162", "hit": 1, "base_hit": 0, "pred": "Republic of Macedonia", "base_top1": "Greece", "n_cand": 200}
+{"id": "WebQTest-163", "hit": 1, "base_hit": 0, "pred": "Super Bowl XLVIII", "base_top1": "2014 NFC Championship Game", "n_cand": 15}
+{"id": "WebQTest-164", "hit": 1, "base_hit": 1, "pred": "Author", "base_top1": "Cosmologist", "n_cand": 200}
+{"id": "WebQTest-165", "hit": 0, "base_hit": 0, "pred": "Susan Foreman", "base_top1": "Susan Foreman", "n_cand": 24}
+{"id": "WebQTest-166", "hit": 1, "base_hit": 1, "pred": "University of Oxford", "base_top1": "Dartmouth College", "n_cand": 46}
+{"id": "WebQTest-167", "hit": 0, "base_hit": 1, "pred": "Queensland", "base_top1": "Queen Victoria", "n_cand": 4}
+{"id": "WebQTest-168", "hit": 1, "base_hit": 1, "pred": "Papers of James Madison Volume 10: May 27, 1787-March 3, 1788", "base_top1": "Federalist No. 49", "n_cand": 178}
+{"id": "WebQTest-169", "hit": 1, "base_hit": 1, "pred": "French", "base_top1": "German Language", "n_cand": 74}
+{"id": "WebQTest-170", "hit": 0, "base_hit": 0, "pred": "Martin Freeman", "base_top1": "Mikhail Danilov", "n_cand": 10}
+{"id": "WebQTest-171", "hit": 1, "base_hit": 1, "pred": "Destin\u2013Fort Walton Beach Airport", "base_top1": "Destin\u2013Fort Walton Beach Airport", "n_cand": 56}
+{"id": "WebQTest-172", "hit": 0, "base_hit": 0, "pred": "President pro tempore of the United States Senate", "base_top1": "United States Senate majority leader", "n_cand": 43}
+{"id": "WebQTest-173", "hit": 1, "base_hit": 1, "pred": "Lithuania", "base_top1": "Lithuania", "n_cand": 200}
+{"id": "WebQTest-174", "hit": 0, "base_hit": 1, "pred": "Nevada Wolf Pack football", "base_top1": "San Francisco 49ers", "n_cand": 9}
+{"id": "WebQTest-175", "hit": 1, "base_hit": 1, "pred": "University of Delaware", "base_top1": "University of Delaware", "n_cand": 10}
+{"id": "WebQTest-176", "hit": 0, "base_hit": 0, "pred": "Conrad Ostberg Stone", "base_top1": "Krista Stone", "n_cand": 149}
+{"id": "WebQTest-177", "hit": 1, "base_hit": 1, "pred": "Youngs Memorial Cemetery", "base_top1": "Youngs Memorial Cemetery", "n_cand": 9}
+{"id": "WebQTest-178", "hit": 0, "base_hit": 0, "pred": "Chiang Kai-shek", "base_top1": "Hideki Tojo", "n_cand": 38}
+{"id": "WebQTest-179", "hit": 1, "base_hit": 1, "pred": "Fauvism", "base_top1": "Impressionism", "n_cand": 200}
+{"id": "WebQTest-180", "hit": 0, "base_hit": 0, "pred": "James River", "base_top1": "Gallatin River", "n_cand": 200}
+{"id": "WebQTest-181", "hit": 1, "base_hit": 1, "pred": "Thai baht", "base_top1": "Thai baht", "n_cand": 2}
+{"id": "WebQTest-182", "hit": 0, "base_hit": 0, "pred": "Marlon Brando", "base_top1": "Khlo\u00e9 Kardashian", "n_cand": 195}
+{"id": "WebQTest-184", "hit": 0, "base_hit": 1, "pred": "Michigan", "base_top1": "Massachusetts", "n_cand": 23}
+{"id": "WebQTest-185", "hit": 1, "base_hit": 1, "pred": "Constitutional republic", "base_top1": "Unitary state", "n_cand": 32}
+{"id": "WebQTest-186", "hit": 0, "base_hit": 0, "pred": "Valdemar II of Denmark", "base_top1": "Cnut the Great", "n_cand": 175}
+{"id": "WebQTest-187", "hit": 1, "base_hit": 1, "pred": "Physics", "base_top1": "Physics", "n_cand": 200}
+{"id": "WebQTest-188", "hit": 1, "base_hit": 1, "pred": "Juneau-Douglas High School", "base_top1": "West Anchorage High School", "n_cand": 4}
+{"id": "WebQTest-189", "hit": 0, "base_hit": 0, "pred": "Arab world", "base_top1": "Asyut Governorate", "n_cand": 62}
+{"id": "WebQTest-190", "hit": 1, "base_hit": 1, "pred": "Writer", "base_top1": "Poet", "n_cand": 127}
+{"id": "WebQTest-191", "hit": 1, "base_hit": 1, "pred": "Stanford Graduate School of Business", "base_top1": "Stanford Graduate School of Business", "n_cand": 10}
+{"id": "WebQTest-193", "hit": 0, "base_hit": 1, "pred": "James A. Rhodes State College", "base_top1": "Miami University", "n_cand": 13}
+{"id": "WebQTest-194", "hit": 1, "base_hit": 1, "pred": "Ontario", "base_top1": "Qu\u00e9bec", "n_cand": 200}
+{"id": "WebQTest-195", "hit": 0, "base_hit": 0, "pred": "Bass guitar", "base_top1": "Mandolin", "n_cand": 65}
+{"id": "WebQTest-196", "hit": 1, "base_hit": 1, "pred": "English Language", "base_top1": "Spanish Language", "n_cand": 200}
+{"id": "WebQTest-197", "hit": 0, "base_hit": 0, "pred": "Northern New England", "base_top1": "Southern New England", "n_cand": 200}
+{"id": "WebQTest-199", "hit": 1, "base_hit": 1, "pred": "Federal republic", "base_top1": "Parliamentary system", "n_cand": 28}
+{"id": "WebQTest-200", "hit": 1, "base_hit": 1, "pred": "South Vietnam", "base_top1": "North Vietnam", "n_cand": 200}
+{"id": "WebQTest-201", "hit": 0, "base_hit": 0, "pred": "Richard Nixon", "base_top1": "Richard Nixon", "n_cand": 200}
+{"id": "WebQTest-202", "hit": 1, "base_hit": 1, "pred": "Euro", "base_top1": "Euro", "n_cand": 16}
+{"id": "WebQTest-204", "hit": 1, "base_hit": 0, "pred": "Cairo", "base_top1": "Asyut Governorate", "n_cand": 50}
+{"id": "WebQTest-205", "hit": 1, "base_hit": 1, "pred": "University of Cambridge", "base_top1": "University of Cambridge", "n_cand": 106}
+{"id": "WebQTest-206", "hit": 1, "base_hit": 1, "pred": "Shooting guard", "base_top1": "Shooting guard", "n_cand": 6}
+{"id": "WebQTest-207", "hit": 1, "base_hit": 1, "pred": "Cambridge", "base_top1": "Cambridge", "n_cand": 200}
+{"id": "WebQTest-209", "hit": 0, "base_hit": 0, "pred": "Luang Prabang", "base_top1": "Sainyabuli", "n_cand": 128}
+{"id": "WebQTest-210", "hit": 0, "base_hit": 1, "pred": "United States of America", "base_top1": "Watts", "n_cand": 168}
+{"id": "WebQTest-211", "hit": 0, "base_hit": 1, "pred": "Italy", "base_top1": "Switzerland", "n_cand": 200}
+{"id": "WebQTest-212", "hit": 0, "base_hit": 0, "pred": "Kentucky", "base_top1": "United States of America", "n_cand": 200}
+{"id": "WebQTest-213", "hit": 1, "base_hit": 0, "pred": "Justin Timberlake", "base_top1": "Scarlett Johansson", "n_cand": 200}
+{"id": "WebQTest-214", "hit": 1, "base_hit": 1, "pred": "Europe", "base_top1": "Europe", "n_cand": 27}
+{"id": "WebQTest-215", "hit": 1, "base_hit": 1, "pred": "Paddington", "base_top1": "Paddington", "n_cand": 4}
+{"id": "WebQTest-216", "hit": 1, "base_hit": 1, "pred": "Mongolia", "base_top1": "Mongolia", "n_cand": 200}
+{"id": "WebQTest-217", "hit": 1, "base_hit": 1, "pred": "Presidential system", "base_top1": "Constitutional republic", "n_cand": 13}
+{"id": "WebQTest-218", "hit": 1, "base_hit": 0, "pred": "Europe", "base_top1": "Saarland", "n_cand": 96}
+{"id": "WebQTest-220", "hit": 1, "base_hit": 1, "pred": "Turkish Language", "base_top1": "Ladino Language", "n_cand": 25}
+{"id": "WebQTest-221", "hit": 0, "base_hit": 0, "pred": "New York Knicks", "base_top1": "New York Knicks", "n_cand": 4}
+{"id": "WebQTest-222", "hit": 1, "base_hit": 0, "pred": "Africa", "base_top1": "Cascade, Seychelles", "n_cand": 171}
+{"id": "WebQTest-224", "hit": 1, "base_hit": 0, "pred": "University of Oxford", "base_top1": "Marlborough College", "n_cand": 88}
+{"id": "WebQTest-225", "hit": 1, "base_hit": 0, "pred": "Washington", "base_top1": "Cascade Range", "n_cand": 200}
+{"id": "WebQTest-226", "hit": 1, "base_hit": 1, "pred": "Disc jockey", "base_top1": "Disc jockey", "n_cand": 137}
+{"id": "WebQTest-227", "hit": 1, "base_hit": 1, "pred": "New York", "base_top1": "New York", "n_cand": 200}
+{"id": "WebQTest-231", "hit": 0, "base_hit": 0, "pred": "Miami Marlins", "base_top1": "Little Havana", "n_cand": 12}
+{"id": "WebQTest-232", "hit": 1, "base_hit": 1, "pred": "Chile", "base_top1": "Cuba", "n_cand": 200}
+{"id": "WebQTest-233", "hit": 1, "base_hit": 1, "pred": "Grand Canyon", "base_top1": "Arizona Science Center", "n_cand": 200}
+{"id": "WebQTest-234", "hit": 1, "base_hit": 1, "pred": "Panama", "base_top1": "Panama", "n_cand": 200}
+{"id": "WebQTest-235", "hit": 1, "base_hit": 1, "pred": "Actor", "base_top1": "Film Producer", "n_cand": 200}
+{"id": "WebQTest-237", "hit": 1, "base_hit": 0, "pred": "Guitarist", "base_top1": "Fred Durst", "n_cand": 200}
+{"id": "WebQTest-239", "hit": 1, "base_hit": 0, "pred": "United States of America", "base_top1": "Dog", "n_cand": 200}
+{"id": "WebQTest-240", "hit": 0, "base_hit": 0, "pred": "Luitpold Gymnasium", "base_top1": "Europe", "n_cand": 123}
+{"id": "WebQTest-241", "hit": 0, "base_hit": 1, "pred": "Alex Borstein", "base_top1": "Seth MacFarlane", "n_cand": 200}
+{"id": "WebQTest-243", "hit": 1, "base_hit": 1, "pred": "New Haven", "base_top1": "New Haven", "n_cand": 90}
+{"id": "WebQTest-245", "hit": 0, "base_hit": 0, "pred": "Miss America 1949", "base_top1": "Miss America 1976", "n_cand": 200}
+{"id": "WebQTest-246", "hit": 1, "base_hit": 1, "pred": "Induction motor", "base_top1": "Induction motor", "n_cand": 30}
+{"id": "WebQTest-247", "hit": 1, "base_hit": 1, "pred": "Australia", "base_top1": "Australia", "n_cand": 163}
+{"id": "WebQTest-248", "hit": 1, "base_hit": 0, "pred": "New York", "base_top1": "Crocheron Park", "n_cand": 200}
+{"id": "WebQTest-249", "hit": 1, "base_hit": 1, "pred": "Cerebral edema", "base_top1": "Cerebral edema", "n_cand": 24}
+{"id": "WebQTest-250", "hit": 1, "base_hit": 1, "pred": "Presidential system", "base_top1": "Constitutional republic", "n_cand": 13}
+{"id": "WebQTest-251", "hit": 1, "base_hit": 1, "pred": "Pound sterling", "base_top1": "Pound sterling", "n_cand": 8}
+{"id": "WebQTest-252", "hit": 1, "base_hit": 1, "pred": "Boston Latin School", "base_top1": "Boston Latin School", "n_cand": 135}
+{"id": "WebQTest-253", "hit": 1, "base_hit": 0, "pred": "England", "base_top1": "Sovereign state", "n_cand": 155}
+{"id": "WebQTest-254", "hit": 1, "base_hit": 1, "pred": "Canada", "base_top1": "China", "n_cand": 200}
+{"id": "WebQTest-255", "hit": 1, "base_hit": 1, "pred": "Punahou School", "base_top1": "Harvard Law School", "n_cand": 98}
+{"id": "WebQTest-256", "hit": 0, "base_hit": 1, "pred": "Portuguese Language", "base_top1": "Standard Chinese", "n_cand": 18}
+{"id": "WebQTest-257", "hit": 0, "base_hit": 0, "pred": "Joseph Stalin", "base_top1": "Liana Tsotadze", "n_cand": 174}
+{"id": "WebQTest-258", "hit": 0, "base_hit": 0, "pred": "Kiribati", "base_top1": "Australia", "n_cand": 200}
+{"id": "WebQTest-260", "hit": 1, "base_hit": 1, "pred": "Jerusalem", "base_top1": "Jerusalem", "n_cand": 163}
+{"id": "WebQTest-261", "hit": 1, "base_hit": 1, "pred": "Film director", "base_top1": "Photographer", "n_cand": 200}
+{"id": "WebQTest-262", "hit": 1, "base_hit": 1, "pred": "The Tom Show", "base_top1": "The Stand", "n_cand": 81}
+{"id": "WebQTest-264", "hit": 1, "base_hit": 1, "pred": "Australian dollar", "base_top1": "Australian dollar", "n_cand": 8}
+{"id": "WebQTest-265", "hit": 0, "base_hit": 1, "pred": "Rome Viterbo Airport", "base_top1": "Ciampino\u2013G. B. Pastine International Airport", "n_cand": 200}
+{"id": "WebQTest-266", "hit": 1, "base_hit": 1, "pred": "Negro Leagues Baseball Museum", "base_top1": "Ewing and Muriel Kauffman Memorial Garden", "n_cand": 200}
+{"id": "WebQTest-267", "hit": 1, "base_hit": 1, "pred": "Atlanta", "base_top1": "Atlanta", "n_cand": 200}
+{"id": "WebQTest-268", "hit": 1, "base_hit": 1, "pred": "2003\u201304 NBA season", "base_top1": "2003\u201304 NBA season", "n_cand": 15}
+{"id": "WebQTest-269", "hit": 1, "base_hit": 1, "pred": "West Branch Delaware River", "base_top1": "West Branch Delaware River", "n_cand": 200}
+{"id": "WebQTest-270", "hit": 1, "base_hit": 1, "pred": "Constitutional monarchy", "base_top1": "Constitutional monarchy", "n_cand": 21}
+{"id": "WebQTest-271", "hit": 1, "base_hit": 1, "pred": "Detroit", "base_top1": "Detroit", "n_cand": 69}
+{"id": "WebQTest-273", "hit": 0, "base_hit": 0, "pred": "1984 NBA draft", "base_top1": "1987\u201388 NBA season", "n_cand": 19}
+{"id": "WebQTest-276", "hit": 1, "base_hit": 1, "pred": "Marin County", "base_top1": "Marin County", "n_cand": 200}
+{"id": "WebQTest-277", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-278", "hit": 0, "base_hit": 0, "pred": "Matt Damon", "base_top1": "Claire Danes", "n_cand": 200}
+{"id": "WebQTest-279", "hit": 1, "base_hit": 1, "pred": "Russell County", "base_top1": "Wise County", "n_cand": 200}
+{"id": "WebQTest-281", "hit": 1, "base_hit": 1, "pred": "Japan men's national volleyball team", "base_top1": "Japan women's national volleyball team", "n_cand": 13}
+{"id": "WebQTest-282", "hit": 0, "base_hit": 0, "pred": "Uzbekistan", "base_top1": "Russia", "n_cand": 200}
+{"id": "WebQTest-284", "hit": 1, "base_hit": 1, "pred": "Indo-European languages", "base_top1": "Italic languages", "n_cand": 75}
+{"id": "WebQTest-286", "hit": 1, "base_hit": 1, "pred": "Karlsruhe Institute of Technology", "base_top1": "Karlsruhe Institute of Technology", "n_cand": 20}
+{"id": "WebQTest-287", "hit": 1, "base_hit": 1, "pred": "Scary Movie", "base_top1": "30 Days Until I'm Famous", "n_cand": 112}
+{"id": "WebQTest-289", "hit": 0, "base_hit": 0, "pred": "Action of 23 April 1945", "base_top1": "Bombardment of Fort Stevens", "n_cand": 200}
+{"id": "WebQTest-291", "hit": 1, "base_hit": 1, "pred": "Los Angeles City College", "base_top1": "Los Angeles City College", "n_cand": 33}
+{"id": "WebQTest-294", "hit": 1, "base_hit": 1, "pred": "Biologist", "base_top1": "Biologist", "n_cand": 127}
+{"id": "WebQTest-295", "hit": 1, "base_hit": 1, "pred": "Parliamentary republic", "base_top1": "Parliamentary republic", "n_cand": 8}
+{"id": "WebQTest-296", "hit": 1, "base_hit": 1, "pred": "Parliamentary republic", "base_top1": "Provisional government", "n_cand": 28}
+{"id": "WebQTest-297", "hit": 1, "base_hit": 1, "pred": "Pacific Time Zone", "base_top1": "Pacific Time Zone", "n_cand": 200}
+{"id": "WebQTest-298", "hit": 1, "base_hit": 1, "pred": "1966 World Series", "base_top1": "1983 World Series", "n_cand": 15}
+{"id": "WebQTest-300", "hit": 1, "base_hit": 1, "pred": "Philosopher", "base_top1": "Author", "n_cand": 200}
+{"id": "WebQTest-301", "hit": 0, "base_hit": 1, "pred": "Author", "base_top1": "Writer", "n_cand": 167}
+{"id": "WebQTest-302", "hit": 1, "base_hit": 0, "pred": "Blue", "base_top1": "Dallas Cowboys", "n_cand": 200}
+{"id": "WebQTest-303", "hit": 1, "base_hit": 1, "pred": "Davidson College", "base_top1": "Davidson College", "n_cand": 46}
+{"id": "WebQTest-304", "hit": 0, "base_hit": 1, "pred": "Trevor Oliver", "base_top1": "Petal Blossom Rainbow Oliver", "n_cand": 14}
+{"id": "WebQTest-305", "hit": 1, "base_hit": 1, "pred": "Los Angeles", "base_top1": "Los Angeles", "n_cand": 7}
+{"id": "WebQTest-306", "hit": 1, "base_hit": 0, "pred": "Walter Mazzarri", "base_top1": "Jos\u00e9 Mourinho", "n_cand": 11}
+{"id": "WebQTest-308", "hit": 0, "base_hit": 0, "pred": "Jake Gyllenhaal", "base_top1": "Reese Witherspoon", "n_cand": 200}
+{"id": "WebQTest-310", "hit": 1, "base_hit": 1, "pred": "Costa Rican col\u00f3n", "base_top1": "Costa Rican col\u00f3n", "n_cand": 3}
+{"id": "WebQTest-311", "hit": 1, "base_hit": 1, "pred": "Las Vegas", "base_top1": "Las Vegas", "n_cand": 6}
+{"id": "WebQTest-312", "hit": 1, "base_hit": 1, "pred": "William Shatner", "base_top1": "William Shatner", "n_cand": 28}
+{"id": "WebQTest-313", "hit": 0, "base_hit": 0, "pred": "St. Louis Cardinals", "base_top1": "St. Louis Cardinals", "n_cand": 18}
+{"id": "WebQTest-314", "hit": 1, "base_hit": 1, "pred": "Constitutional monarchy", "base_top1": "Parliamentary system", "n_cand": 26}
+{"id": "WebQTest-315", "hit": 1, "base_hit": 1, "pred": "Saratoga", "base_top1": "Saratoga", "n_cand": 11}
+{"id": "WebQTest-316", "hit": 1, "base_hit": 1, "pred": "Author", "base_top1": "Author", "n_cand": 46}
+{"id": "WebQTest-317", "hit": 0, "base_hit": 0, "pred": "Moscow", "base_top1": "Ukraine", "n_cand": 200}
+{"id": "WebQTest-318", "hit": 1, "base_hit": 1, "pred": "Swiss franc", "base_top1": "Swiss franc", "n_cand": 3}
+{"id": "WebQTest-321", "hit": 1, "base_hit": 1, "pred": "English Language", "base_top1": "English Language", "n_cand": 43}
+{"id": "WebQTest-322", "hit": 1, "base_hit": 1, "pred": "The Anomaly", "base_top1": "Pulse", "n_cand": 51}
+{"id": "WebQTest-323", "hit": 0, "base_hit": 1, "pred": "Curious George", "base_top1": "Cotton Candy", "n_cand": 200}
+{"id": "WebQTest-326", "hit": 1, "base_hit": 1, "pred": "Cardiovascular disease", "base_top1": "Cardiovascular disease", "n_cand": 16}
+{"id": "WebQTest-327", "hit": 0, "base_hit": 1, "pred": "Southeast Europe", "base_top1": "Eurasia", "n_cand": 140}
+{"id": "WebQTest-328", "hit": 1, "base_hit": 1, "pred": "University of California, Los Angeles", "base_top1": "University of California, Los Angeles", "n_cand": 49}
+{"id": "WebQTest-329", "hit": 1, "base_hit": 0, "pred": "Parliamentary republic", "base_top1": "Italy", "n_cand": 200}
+{"id": "WebQTest-331", "hit": 1, "base_hit": 1, "pred": "Egypt", "base_top1": "Egypt", "n_cand": 200}
+{"id": "WebQTest-333", "hit": 1, "base_hit": 1, "pred": "The Shawshank Redemption", "base_top1": "Million Dollar Baby", "n_cand": 200}
+{"id": "WebQTest-334", "hit": 0, "base_hit": 0, "pred": "Jacqueline Kennedy Onassis", "base_top1": "John F. Kennedy", "n_cand": 200}
+{"id": "WebQTest-335", "hit": 1, "base_hit": 1, "pred": "Cuban peso", "base_top1": "Cuban peso", "n_cand": 4}
+{"id": "WebQTest-336", "hit": 1, "base_hit": 1, "pred": "Moroccan dirham", "base_top1": "Moroccan dirham", "n_cand": 3}
+{"id": "WebQTest-337", "hit": 0, "base_hit": 0, "pred": "Mary McLeod Bethune", "base_top1": "g.121bkpjb", "n_cand": 195}
+{"id": "WebQTest-338", "hit": 1, "base_hit": 1, "pred": "Japanese yen", "base_top1": "Japanese yen", "n_cand": 35}
+{"id": "WebQTest-339", "hit": 1, "base_hit": 1, "pred": "India", "base_top1": "Ottoman Empire", "n_cand": 110}
+{"id": "WebQTest-340", "hit": 1, "base_hit": 1, "pred": "Steven Pryor", "base_top1": "Steven Pryor", "n_cand": 200}
+{"id": "WebQTest-341", "hit": 1, "base_hit": 0, "pred": "Portugal", "base_top1": "Spain", "n_cand": 200}
+{"id": "WebQTest-342", "hit": 1, "base_hit": 1, "pred": "Barbados", "base_top1": "Tuvalu", "n_cand": 200}
+{"id": "WebQTest-343", "hit": 1, "base_hit": 1, "pred": "Asia-Pacific Economic Cooperation", "base_top1": "Shanghai Cooperation Organisation", "n_cand": 24}
+{"id": "WebQTest-344", "hit": 1, "base_hit": 1, "pred": "Dakota County", "base_top1": "Dakota County", "n_cand": 200}
+{"id": "WebQTest-346", "hit": 0, "base_hit": 0, "pred": "Detective Mike Moriarty", "base_top1": "Cole Sear", "n_cand": 58}
+{"id": "WebQTest-347", "hit": 1, "base_hit": 0, "pred": "John Adams", "base_top1": "Montesquieu", "n_cand": 200}
+{"id": "WebQTest-349", "hit": 1, "base_hit": 1, "pred": "Cleveland Cavaliers", "base_top1": "Utah Jazz", "n_cand": 12}
+{"id": "WebQTest-351", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-352", "hit": 1, "base_hit": 1, "pred": "Reich Chancellery", "base_top1": "Reich Chancellery", "n_cand": 54}
+{"id": "WebQTest-354", "hit": 1, "base_hit": 0, "pred": "High Renaissance", "base_top1": "Drawing", "n_cand": 106}
+{"id": "WebQTest-356", "hit": 1, "base_hit": 1, "pred": "Arlington Municipal Airport", "base_top1": "Arlington Municipal Airport", "n_cand": 200}
+{"id": "WebQTest-359", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-360", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-361", "hit": 1, "base_hit": 1, "pred": "Sch\u00f6nbrunn Palace", "base_top1": "Museum of Military History, Vienna", "n_cand": 200}
+{"id": "WebQTest-362", "hit": 1, "base_hit": 1, "pred": "Irish Rebellion of 1798", "base_top1": "Second Desmond Rebellion", "n_cand": 200}
+{"id": "WebQTest-365", "hit": 1, "base_hit": 1, "pred": "Wildlife Prairie State Park", "base_top1": "John C. Flanagan House Museum", "n_cand": 200}
+{"id": "WebQTest-366", "hit": 1, "base_hit": 1, "pred": "Scottish Gaelic", "base_top1": "British Sign Language", "n_cand": 60}
+{"id": "WebQTest-367", "hit": 0, "base_hit": 1, "pred": "Celebrity", "base_top1": "Musician", "n_cand": 200}
+{"id": "WebQTest-370", "hit": 1, "base_hit": 1, "pred": "Dutch Language", "base_top1": "Frisian languages", "n_cand": 62}
+{"id": "WebQTest-371", "hit": 1, "base_hit": 0, "pred": "Greek Language", "base_top1": "Albanian language", "n_cand": 57}
+{"id": "WebQTest-374", "hit": 1, "base_hit": 1, "pred": "Painting", "base_top1": "Painting", "n_cand": 200}
+{"id": "WebQTest-375", "hit": 0, "base_hit": 0, "pred": "The Mystery of Edwin Drood", "base_top1": "Jenny Wren", "n_cand": 200}
+{"id": "WebQTest-376", "hit": 0, "base_hit": 1, "pred": "Black Coffee: A Hercule Poirot Novel", "base_top1": "The Murder of Roger Ackroyd", "n_cand": 175}
+{"id": "WebQTest-377", "hit": 1, "base_hit": 1, "pred": "University of North Carolina at Chapel Hill", "base_top1": "University of North Carolina at Chapel Hill", "n_cand": 24}
+{"id": "WebQTest-379", "hit": 0, "base_hit": 0, "pred": "Muammar Gaddafi", "base_top1": "Ballistic trauma", "n_cand": 60}
+{"id": "WebQTest-380", "hit": 0, "base_hit": 1, "pred": "Stratovolcano", "base_top1": "Cascade Range", "n_cand": 200}
+{"id": "WebQTest-381", "hit": 1, "base_hit": 1, "pred": "Flight of the Conchords", "base_top1": "The Stand", "n_cand": 37}
+{"id": "WebQTest-382", "hit": 0, "base_hit": 1, "pred": "Paperback", "base_top1": "The rose that grew from concrete", "n_cand": 25}
+{"id": "WebQTest-383", "hit": 0, "base_hit": 0, "pred": "French", "base_top1": "China", "n_cand": 200}
+{"id": "WebQTest-384", "hit": 1, "base_hit": 1, "pred": "Author", "base_top1": "Poet", "n_cand": 200}
+{"id": "WebQTest-385", "hit": 0, "base_hit": 0, "pred": "Theodore Roosevelt 1901 presidential inauguration", "base_top1": "Buffalo", "n_cand": 91}
+{"id": "WebQTest-386", "hit": 0, "base_hit": 0, "pred": "California", "base_top1": "United States of America", "n_cand": 200}
+{"id": "WebQTest-388", "hit": 1, "base_hit": 0, "pred": "Eid al-Fitr", "base_top1": "Islam", "n_cand": 200}
+{"id": "WebQTest-389", "hit": 1, "base_hit": 1, "pred": "Classical music", "base_top1": "French opera", "n_cand": 200}
+{"id": "WebQTest-390", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-392", "hit": 1, "base_hit": 1, "pred": "Philadelphia Eagles", "base_top1": "Philadelphia Eagles", "n_cand": 69}
+{"id": "WebQTest-393", "hit": 1, "base_hit": 0, "pred": "Paraguayan Guaran\u00ed", "base_top1": "Ukrainian Language", "n_cand": 34}
+{"id": "WebQTest-395", "hit": 1, "base_hit": 1, "pred": "Pittsburgh", "base_top1": "Pittsburgh", "n_cand": 107}
+{"id": "WebQTest-396", "hit": 1, "base_hit": 1, "pred": "Trinity College, Cambridge", "base_top1": "Trinity College, Cambridge", "n_cand": 110}
+{"id": "WebQTest-397", "hit": 1, "base_hit": 1, "pred": "Crimson", "base_top1": "Crimson", "n_cand": 200}
+{"id": "WebQTest-398", "hit": 1, "base_hit": 0, "pred": "Colorado Springs", "base_top1": "University of the Rockies", "n_cand": 200}
+{"id": "WebQTest-399", "hit": 1, "base_hit": 1, "pred": "Myelodysplastic syndrome", "base_top1": "Breast cancer", "n_cand": 187}
+{"id": "WebQTest-400", "hit": 1, "base_hit": 0, "pred": "Constantinople", "base_top1": "Near East", "n_cand": 133}
+{"id": "WebQTest-401", "hit": 0, "base_hit": 1, "pred": "Alan Arkin", "base_top1": "Johnny Depp", "n_cand": 200}
+{"id": "WebQTest-402", "hit": 0, "base_hit": 0, "pred": "Bass guitar", "base_top1": "Guitar", "n_cand": 200}
+{"id": "WebQTest-403", "hit": 1, "base_hit": 1, "pred": "Turkish Language", "base_top1": "Ladino Language", "n_cand": 25}
+{"id": "WebQTest-404", "hit": 1, "base_hit": 1, "pred": "Cleveland Cavaliers", "base_top1": "Cleveland Cavaliers", "n_cand": 12}
+{"id": "WebQTest-405", "hit": 0, "base_hit": 1, "pred": "George Armstrong Custer", "base_top1": "Union", "n_cand": 200}
+{"id": "WebQTest-406", "hit": 0, "base_hit": 0, "pred": "Bruce Bochy", "base_top1": "m.0527d1b", "n_cand": 38}
+{"id": "WebQTest-408", "hit": 1, "base_hit": 1, "pred": "Lamar Hunt", "base_top1": "Bud Adams", "n_cand": 50}
+{"id": "WebQTest-409", "hit": 1, "base_hit": 1, "pred": "Naples", "base_top1": "Naples", "n_cand": 119}
+{"id": "WebQTest-410", "hit": 1, "base_hit": 0, "pred": "Kiev", "base_top1": "Lviv Oblast", "n_cand": 105}
+{"id": "WebQTest-414", "hit": 1, "base_hit": 0, "pred": "Denver Broncos", "base_top1": "Clemson Tigers football", "n_cand": 26}
+{"id": "WebQTest-415", "hit": 1, "base_hit": 1, "pred": "Juice", "base_top1": "Gridlock'd", "n_cand": 169}
+{"id": "WebQTest-416", "hit": 1, "base_hit": 1, "pred": "Renminbi", "base_top1": "Renminbi", "n_cand": 5}
+{"id": "WebQTest-417", "hit": 1, "base_hit": 0, "pred": "Jack McBrayer", "base_top1": "Dennis Miller", "n_cand": 29}
+{"id": "WebQTest-418", "hit": 1, "base_hit": 1, "pred": "AFC South", "base_top1": "AFC South", "n_cand": 13}
+{"id": "WebQTest-419", "hit": 1, "base_hit": 1, "pred": "Kingdom of Portugal", "base_top1": "Kingdom of Portugal", "n_cand": 200}
+{"id": "WebQTest-420", "hit": 1, "base_hit": 0, "pred": "Languedoc-Roussillon", "base_top1": "Stade Aim\u00e9 Giral", "n_cand": 120}
+{"id": "WebQTest-421", "hit": 0, "base_hit": 0, "pred": "John J. Collett", "base_top1": "John J. Collett", "n_cand": 2}
+{"id": "WebQTest-422", "hit": 1, "base_hit": 1, "pred": "Bosnian Genocide", "base_top1": "Ahmi\u0107i massacre", "n_cand": 200}
+{"id": "WebQTest-423", "hit": 1, "base_hit": 0, "pred": "Super Bowl XLIII", "base_top1": "Super Bowl XIV", "n_cand": 47}
+{"id": "WebQTest-425", "hit": 1, "base_hit": 1, "pred": "Barbados", "base_top1": "Tuvalu", "n_cand": 200}
+{"id": "WebQTest-426", "hit": 1, "base_hit": 1, "pred": "Giza", "base_top1": "Giza", "n_cand": 200}
+{"id": "WebQTest-427", "hit": 1, "base_hit": 1, "pred": "79701", "base_top1": "79711", "n_cand": 119}
+{"id": "WebQTest-428", "hit": 1, "base_hit": 1, "pred": "Minnesota", "base_top1": "Missouri", "n_cand": 200}
+{"id": "WebQTest-430", "hit": 1, "base_hit": 1, "pred": "Vocals", "base_top1": "Vocals", "n_cand": 5}
+{"id": "WebQTest-431", "hit": 1, "base_hit": 1, "pred": "English Language", "base_top1": "English Language", "n_cand": 43}
+{"id": "WebQTest-432", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-433", "hit": 1, "base_hit": 1, "pred": "James Marsters", "base_top1": "Gene Hackman", "n_cand": 200}
+{"id": "WebQTest-434", "hit": 0, "base_hit": 1, "pred": "Zambezi", "base_top1": "Mwinilunga", "n_cand": 200}
+{"id": "WebQTest-436", "hit": 1, "base_hit": 1, "pred": "West Africa Time Zone", "base_top1": "West Africa Time Zone", "n_cand": 64}
+{"id": "WebQTest-437", "hit": 1, "base_hit": 1, "pred": "Iturbide", "base_top1": "Iturbide", "n_cand": 42}
+{"id": "WebQTest-438", "hit": 1, "base_hit": 0, "pred": "Brigham Young University", "base_top1": "Harvard University", "n_cand": 52}
+{"id": "WebQTest-439", "hit": 1, "base_hit": 1, "pred": "Mountain Time Zone", "base_top1": "Central Time Zone", "n_cand": 200}
+{"id": "WebQTest-440", "hit": 1, "base_hit": 1, "pred": "Mechanicsville", "base_top1": "California", "n_cand": 39}
+{"id": "WebQTest-441", "hit": 0, "base_hit": 1, "pred": "Jimi Hendrix", "base_top1": "Inhalation of vomit", "n_cand": 10}
+{"id": "WebQTest-442", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-443", "hit": 1, "base_hit": 0, "pred": "Miller County", "base_top1": "Orr School", "n_cand": 200}
+{"id": "WebQTest-446", "hit": 1, "base_hit": 1, "pred": "Classical music", "base_top1": "Opera", "n_cand": 59}
+{"id": "WebQTest-447", "hit": 1, "base_hit": 1, "pred": "1998 Laura Ingalls Wilder Country Engagement Book", "base_top1": "My Little House Book of Memories", "n_cand": 200}
+{"id": "WebQTest-448", "hit": 1, "base_hit": 1, "pred": "Parliamentary republic", "base_top1": "Unitary state", "n_cand": 28}
+{"id": "WebQTest-449", "hit": 1, "base_hit": 1, "pred": "3 by Irving", "base_top1": "A Widow for One Year", "n_cand": 176}
+{"id": "WebQTest-450", "hit": 1, "base_hit": 1, "pred": "Hawaiian hibiscus", "base_top1": "Hawaiian hibiscus", "n_cand": 2}
+{"id": "WebQTest-451", "hit": 0, "base_hit": 0, "pred": "Women's suffrage", "base_top1": "Women's suffrage", "n_cand": 21}
+{"id": "WebQTest-453", "hit": 1, "base_hit": 1, "pred": "Jamaican Creole English Language", "base_top1": "Limonese Creole", "n_cand": 21}
+{"id": "WebQTest-454", "hit": 1, "base_hit": 1, "pred": "Newcastle upon Tyne", "base_top1": "Newcastle upon Tyne", "n_cand": 111}
+{"id": "WebQTest-455", "hit": 1, "base_hit": 1, "pred": "1990 Major League Baseball Draft", "base_top1": "1990 Major League Baseball Draft", "n_cand": 22}
+{"id": "WebQTest-456", "hit": 0, "base_hit": 0, "pred": "Kim", "base_top1": "Blanca Trueba", "n_cand": 34}
+{"id": "WebQTest-459", "hit": 1, "base_hit": 1, "pred": "Kansas City", "base_top1": "Kansas City", "n_cand": 200}
+{"id": "WebQTest-461", "hit": 1, "base_hit": 1, "pred": "University of Southern California", "base_top1": "University of Southern California", "n_cand": 91}
+{"id": "WebQTest-462", "hit": 1, "base_hit": 1, "pred": "Central Time Zone", "base_top1": "Central Time Zone", "n_cand": 200}
+{"id": "WebQTest-463", "hit": 1, "base_hit": 1, "pred": "Carrie Fisher", "base_top1": "Carrie Fisher", "n_cand": 30}
+{"id": "WebQTest-464", "hit": 1, "base_hit": 1, "pred": "Communist state", "base_top1": "Single-party state", "n_cand": 7}
+{"id": "WebQTest-465", "hit": 1, "base_hit": 0, "pred": "LaGuardia Airport", "base_top1": "East 34th Street Heliport", "n_cand": 200}
+{"id": "WebQTest-466", "hit": 1, "base_hit": 1, "pred": "Portuguese Language", "base_top1": "Italian Language", "n_cand": 95}
+{"id": "WebQTest-467", "hit": 1, "base_hit": 1, "pred": "Ewan McGregor", "base_top1": "Ewan McGregor", "n_cand": 20}
+{"id": "WebQTest-468", "hit": 0, "base_hit": 1, "pred": "United States of America", "base_top1": "Lynwood", "n_cand": 185}
+{"id": "WebQTest-469", "hit": 1, "base_hit": 1, "pred": "United States Dollar", "base_top1": "United States Dollar", "n_cand": 73}
+{"id": "WebQTest-470", "hit": 0, "base_hit": 1, "pred": "Zambezi", "base_top1": "Mwinilunga", "n_cand": 200}
+{"id": "WebQTest-472", "hit": 0, "base_hit": 0, "pred": "Cruzeiro Esporte Clube", "base_top1": "Sport Club Corinthians Paulista", "n_cand": 17}
+{"id": "WebQTest-473", "hit": 0, "base_hit": 1, "pred": "New York City", "base_top1": "Bloomfield Hills", "n_cand": 200}
+{"id": "WebQTest-474", "hit": 1, "base_hit": 0, "pred": "Taylor Lautner", "base_top1": "Robert Pattinson", "n_cand": 200}
+{"id": "WebQTest-477", "hit": 1, "base_hit": 1, "pred": "Don Torcuato Airport", "base_top1": "Aeroparque Jorge Newbery", "n_cand": 200}
+{"id": "WebQTest-479", "hit": 0, "base_hit": 0, "pred": "Minnesota Vikings", "base_top1": "Minnesota Vikings", "n_cand": 60}
+{"id": "WebQTest-480", "hit": 1, "base_hit": 0, "pred": "William Penn", "base_top1": "USS Pennsylvania (BB-38)", "n_cand": 21}
+{"id": "WebQTest-481", "hit": 1, "base_hit": 1, "pred": "Euro", "base_top1": "Euro", "n_cand": 8}
+{"id": "WebQTest-482", "hit": 0, "base_hit": 0, "pred": "Tim Burton", "base_top1": "Michael Uslan", "n_cand": 200}
+{"id": "WebQTest-484", "hit": 1, "base_hit": 1, "pred": "English Language", "base_top1": "English Language", "n_cand": 43}
+{"id": "WebQTest-487", "hit": 1, "base_hit": 0, "pred": "Robert Carleton-Munro", "base_top1": "Veronica Lake", "n_cand": 72}
+{"id": "WebQTest-488", "hit": 0, "base_hit": 0, "pred": "m.0k1nmzh", "base_top1": "Francis Drake", "n_cand": 111}
+{"id": "WebQTest-489", "hit": 0, "base_hit": 0, "pred": "Adam Paul", "base_top1": "Brenna Lee Roth", "n_cand": 200}
+{"id": "WebQTest-490", "hit": 1, "base_hit": 0, "pred": "Latin Language", "base_top1": "Greek Language", "n_cand": 168}
+{"id": "WebQTest-491", "hit": 0, "base_hit": 1, "pred": "Song", "base_top1": "Octopus's Garden", "n_cand": 73}
+{"id": "WebQTest-492", "hit": 1, "base_hit": 1, "pred": "Syracuse", "base_top1": "Syracuse", "n_cand": 200}
+{"id": "WebQTest-493", "hit": 1, "base_hit": 1, "pred": "Constitutional monarchy", "base_top1": "Federal monarchy", "n_cand": 22}
+{"id": "WebQTest-497", "hit": 0, "base_hit": 0, "pred": "Prince Edward, Earl of Wessex", "base_top1": "Mary of Teck", "n_cand": 200}
+{"id": "WebQTest-500", "hit": 1, "base_hit": 1, "pred": "08606", "base_top1": "08604", "n_cand": 200}
+{"id": "WebQTest-501", "hit": 1, "base_hit": 1, "pred": "The Twilight Saga: Breaking Dawn - Part 2", "base_top1": "Butter", "n_cand": 55}
+{"id": "WebQTest-502", "hit": 0, "base_hit": 0, "pred": "Battle of Mogadishu", "base_top1": "Al-Qaeda", "n_cand": 200}
+{"id": "WebQTest-503", "hit": 1, "base_hit": 1, "pred": "French", "base_top1": "Romansh language", "n_cand": 23}
+{"id": "WebQTest-504", "hit": 0, "base_hit": 0, "pred": "Philip the Apostle", "base_top1": "Paul the Apostle", "n_cand": 59}
+{"id": "WebQTest-506", "hit": 1, "base_hit": 1, "pred": "Greenwich Mean Time Zone", "base_top1": "Greenwich Mean Time Zone", "n_cand": 58}
+{"id": "WebQTest-508", "hit": 1, "base_hit": 0, "pred": "Turkish lira", "base_top1": "Revaluation of the Turkish Lira", "n_cand": 6}
+{"id": "WebQTest-509", "hit": 1, "base_hit": 1, "pred": "Federal republic", "base_top1": "Presidential system", "n_cand": 10}
+{"id": "WebQTest-512", "hit": 0, "base_hit": 1, "pred": "Mary Wollstonecraft", "base_top1": "Playwright", "n_cand": 200}
+{"id": "WebQTest-513", "hit": 1, "base_hit": 1, "pred": "English Language", "base_top1": "English Language", "n_cand": 43}
+{"id": "WebQTest-514", "hit": 0, "base_hit": 0, "pred": "North Denmark Region", "base_top1": "Aalborg", "n_cand": 173}
+{"id": "WebQTest-515", "hit": 0, "base_hit": 1, "pred": "West Wing", "base_top1": "New York City", "n_cand": 200}
+{"id": "WebQTest-516", "hit": 1, "base_hit": 1, "pred": "Parliamentary system", "base_top1": "Elective monarchy", "n_cand": 12}
+{"id": "WebQTest-517", "hit": 1, "base_hit": 1, "pred": "Upper Midwest American English", "base_top1": "Gujarati Language", "n_cand": 153}
+{"id": "WebQTest-518", "hit": 0, "base_hit": 1, "pred": "Presidential system", "base_top1": "Costa Rican col\u00f3n", "n_cand": 15}
+{"id": "WebQTest-519", "hit": 1, "base_hit": 1, "pred": "Central Time Zone", "base_top1": "Central Time Zone", "n_cand": 50}
+{"id": "WebQTest-522", "hit": 1, "base_hit": 1, "pred": "Berlin", "base_top1": "Berlin", "n_cand": 22}
+{"id": "WebQTest-523", "hit": 0, "base_hit": 0, "pred": "Germany", "base_top1": "Globe Theatre, London", "n_cand": 200}
+{"id": "WebQTest-524", "hit": 1, "base_hit": 1, "pred": "Arabian Peninsula", "base_top1": "Arabian Peninsula", "n_cand": 200}
+{"id": "WebQTest-525", "hit": 1, "base_hit": 0, "pred": "Tim Kaine", "base_top1": "William Cabell Rives", "n_cand": 48}
+{"id": "WebQTest-526", "hit": 0, "base_hit": 0, "pred": "Red Hot Chili Peppers", "base_top1": "George Clinton", "n_cand": 200}
+{"id": "WebQTest-527", "hit": 1, "base_hit": 1, "pred": "Austria", "base_top1": "Poland", "n_cand": 200}
+{"id": "WebQTest-528", "hit": 0, "base_hit": 0, "pred": "Lawyer", "base_top1": "Politician", "n_cand": 200}
+{"id": "WebQTest-529", "hit": 1, "base_hit": 1, "pred": "Albany High School", "base_top1": "Albany High School", "n_cand": 200}
+{"id": "WebQTest-530", "hit": 1, "base_hit": 1, "pred": "Salisbury", "base_top1": "Salisbury", "n_cand": 161}
+{"id": "WebQTest-531", "hit": 1, "base_hit": 1, "pred": "Dance music", "base_top1": "Funk", "n_cand": 200}
+{"id": "WebQTest-532", "hit": 0, "base_hit": 0, "pred": "Manchester United F.C.", "base_top1": "LA Galaxy", "n_cand": 32}
+{"id": "WebQTest-533", "hit": 1, "base_hit": 1, "pred": "Writer", "base_top1": "Guitarist", "n_cand": 200}
+{"id": "WebQTest-534", "hit": 1, "base_hit": 1, "pred": "Hank", "base_top1": "Hank", "n_cand": 4}
+{"id": "WebQTest-535", "hit": 0, "base_hit": 0, "pred": "Minnesota", "base_top1": "New Jersey", "n_cand": 120}
+{"id": "WebQTest-537", "hit": 1, "base_hit": 1, "pred": "Children of Men", "base_top1": "Nicholas Nickleby", "n_cand": 21}
+{"id": "WebQTest-538", "hit": 0, "base_hit": 0, "pred": "The Hunger Games", "base_top1": "Fearless", "n_cand": 200}
+{"id": "WebQTest-540", "hit": 1, "base_hit": 1, "pred": "University of Southern Mississippi", "base_top1": "University of Southern Mississippi", "n_cand": 158}
+{"id": "WebQTest-542", "hit": 1, "base_hit": 1, "pred": "New Orleans", "base_top1": "New Orleans", "n_cand": 6}
+{"id": "WebQTest-543", "hit": 1, "base_hit": 1, "pred": "Crozer Theological Seminary", "base_top1": "Crozer Theological Seminary", "n_cand": 112}
+{"id": "WebQTest-545", "hit": 1, "base_hit": 1, "pred": "Anal cancer", "base_top1": "Anal cancer", "n_cand": 5}
+{"id": "WebQTest-546", "hit": 0, "base_hit": 0, "pred": "Margot Kidder", "base_top1": "Justin Theroux", "n_cand": 200}
+{"id": "WebQTest-547", "hit": 1, "base_hit": 1, "pred": "Costa Rican col\u00f3n", "base_top1": "Costa Rican col\u00f3n", "n_cand": 15}
+{"id": "WebQTest-548", "hit": 0, "base_hit": 0, "pred": "Bass guitar", "base_top1": "Mandolin", "n_cand": 200}
+{"id": "WebQTest-549", "hit": 1, "base_hit": 0, "pred": "French", "base_top1": "Belgium", "n_cand": 19}
+{"id": "WebQTest-550", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-552", "hit": 1, "base_hit": 0, "pred": "Italian Language", "base_top1": "Esperanto Language", "n_cand": 41}
+{"id": "WebQTest-554", "hit": 1, "base_hit": 1, "pred": "Euro", "base_top1": "Euro", "n_cand": 39}
+{"id": "WebQTest-555", "hit": 0, "base_hit": 0, "pred": "Model", "base_top1": "Actor", "n_cand": 113}
+{"id": "WebQTest-556", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-557", "hit": 1, "base_hit": 1, "pred": "Autocracy", "base_top1": "Autocracy", "n_cand": 9}
+{"id": "WebQTest-559", "hit": 1, "base_hit": 1, "pred": "Violin", "base_top1": "Violin", "n_cand": 81}
+{"id": "WebQTest-560", "hit": 0, "base_hit": 0, "pred": "Hayden Christensen", "base_top1": "James Earl Jones", "n_cand": 200}
+{"id": "WebQTest-561", "hit": 1, "base_hit": 0, "pred": "Abraham Lincoln 1861 presidential inauguration", "base_top1": "Abraham Lincoln", "n_cand": 200}
+{"id": "WebQTest-562", "hit": 1, "base_hit": 1, "pred": "Rangers Ballpark in Arlington", "base_top1": "Rangers Ballpark in Arlington", "n_cand": 169}
+{"id": "WebQTest-564", "hit": 1, "base_hit": 0, "pred": "Little Rock", "base_top1": "Arkansas", "n_cand": 200}
+{"id": "WebQTest-567", "hit": 1, "base_hit": 1, "pred": "85621", "base_top1": "85662", "n_cand": 200}
+{"id": "WebQTest-568", "hit": 0, "base_hit": 0, "pred": "2009 NFL season", "base_top1": "2009 NFL season", "n_cand": 49}
+{"id": "WebQTest-570", "hit": 1, "base_hit": 1, "pred": "Lawyer", "base_top1": "Lawyer", "n_cand": 57}
+{"id": "WebQTest-572", "hit": 1, "base_hit": 1, "pred": "Inverness", "base_top1": "Inverness", "n_cand": 55}
+{"id": "WebQTest-573", "hit": 0, "base_hit": 0, "pred": "Little Rock", "base_top1": "Little Rock", "n_cand": 172}
+{"id": "WebQTest-575", "hit": 1, "base_hit": 1, "pred": "Huey Long", "base_top1": "Pierre Soul\u00e9", "n_cand": 36}
+{"id": "WebQTest-576", "hit": 1, "base_hit": 1, "pred": "Honduras", "base_top1": "Costa Rica", "n_cand": 185}
+{"id": "WebQTest-577", "hit": 1, "base_hit": 1, "pred": "University of Arkansas at Little Rock", "base_top1": "University of Arkansas", "n_cand": 38}
+{"id": "WebQTest-578", "hit": 1, "base_hit": 1, "pred": "Charlotte Hornets", "base_top1": "Charlotte Hornets", "n_cand": 2}
+{"id": "WebQTest-579", "hit": 1, "base_hit": 1, "pred": "Charlotte", "base_top1": "Charlotte", "n_cand": 200}
+{"id": "WebQTest-580", "hit": 1, "base_hit": 1, "pred": "Arabic Language", "base_top1": "Northern Berber languages", "n_cand": 29}
+{"id": "WebQTest-581", "hit": 1, "base_hit": 1, "pred": "Tower of London", "base_top1": "Tower of London", "n_cand": 92}
+{"id": "WebQTest-582", "hit": 1, "base_hit": 1, "pred": "Astronomer", "base_top1": "Scientist", "n_cand": 200}
+{"id": "WebQTest-583", "hit": 0, "base_hit": 0, "pred": "Washington High School", "base_top1": "Crozer Theological Seminary", "n_cand": 112}
+{"id": "WebQTest-584", "hit": 1, "base_hit": 1, "pred": "Kapilavastu", "base_top1": "Kapilavastu", "n_cand": 17}
+{"id": "WebQTest-585", "hit": 1, "base_hit": 1, "pred": "England", "base_top1": "England", "n_cand": 154}
+{"id": "WebQTest-586", "hit": 1, "base_hit": 1, "pred": "Leukemia", "base_top1": "Leukemia", "n_cand": 116}
+{"id": "WebQTest-588", "hit": 1, "base_hit": 1, "pred": "Mexican\u2013American War", "base_top1": "American Civil War", "n_cand": 200}
+{"id": "WebQTest-589", "hit": 0, "base_hit": 0, "pred": "Azerbaijani language", "base_top1": "Tabassaran Language", "n_cand": 69}
+{"id": "WebQTest-590", "hit": 0, "base_hit": 0, "pred": "Muammar Gaddafi", "base_top1": "Baghdadi Mahmudi", "n_cand": 118}
+{"id": "WebQTest-592", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-593", "hit": 1, "base_hit": 1, "pred": "Multiple sclerosis", "base_top1": "Multiple sclerosis", "n_cand": 200}
+{"id": "WebQTest-595", "hit": 1, "base_hit": 0, "pred": "Super Bowl XLVII", "base_top1": "2013 AFC Championship Game", "n_cand": 19}
+{"id": "WebQTest-596", "hit": 1, "base_hit": 1, "pred": "Kansas City", "base_top1": "Kansas City", "n_cand": 8}
+{"id": "WebQTest-597", "hit": 1, "base_hit": 1, "pred": "Rock music", "base_top1": "Rock music", "n_cand": 135}
+{"id": "WebQTest-599", "hit": 1, "base_hit": 1, "pred": "Phonograph cylinder", "base_top1": "Quadruplex telegraph", "n_cand": 44}
+{"id": "WebQTest-600", "hit": 0, "base_hit": 0, "pred": "Belgrade", "base_top1": "Belgrade", "n_cand": 24}
+{"id": "WebQTest-602", "hit": 0, "base_hit": 0, "pred": "Northern New England", "base_top1": "Southern New England", "n_cand": 200}
+{"id": "WebQTest-603", "hit": 0, "base_hit": 0, "pred": "Revaluation of the Turkish Lira", "base_top1": "Revaluation of the Turkish Lira", "n_cand": 3}
+{"id": "WebQTest-604", "hit": 1, "base_hit": 1, "pred": "Rock music", "base_top1": "Rock music", "n_cand": 94}
+{"id": "WebQTest-605", "hit": 1, "base_hit": 1, "pred": "Bachelor of Arts", "base_top1": "Juris Doctor", "n_cand": 90}
+{"id": "WebQTest-606", "hit": 0, "base_hit": 1, "pred": "Mabel H. Grosvenor", "base_top1": "Melville James Bell", "n_cand": 135}
+{"id": "WebQTest-608", "hit": 0, "base_hit": 0, "pred": "2005 UEFA Champions League Final", "base_top1": "2000\u201301 Football League Cup", "n_cand": 116}
+{"id": "WebQTest-609", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-611", "hit": 1, "base_hit": 1, "pred": "Rome", "base_top1": "Rome", "n_cand": 20}
+{"id": "WebQTest-612", "hit": 0, "base_hit": 0, "pred": "Miami Hurricanes football", "base_top1": "Miami Hurricanes football", "n_cand": 47}
+{"id": "WebQTest-613", "hit": 0, "base_hit": 1, "pred": "Florida Gulf Coast University", "base_top1": "Florida State University", "n_cand": 200}
+{"id": "WebQTest-614", "hit": 0, "base_hit": 0, "pred": "1997 NCAA Men's Division I Basketball Tournament", "base_top1": "San Antonio", "n_cand": 200}
+{"id": "WebQTest-615", "hit": 0, "base_hit": 1, "pred": "Henry VII of England", "base_top1": "Edward VI of England", "n_cand": 200}
+{"id": "WebQTest-616", "hit": 0, "base_hit": 0, "pred": "George VI", "base_top1": "Queen Elizabeth The Queen Mother", "n_cand": 200}
+{"id": "WebQTest-617", "hit": 1, "base_hit": 1, "pred": "Makati", "base_top1": "Makati", "n_cand": 146}
+{"id": "WebQTest-618", "hit": 1, "base_hit": 1, "pred": "Anne Arundel County", "base_top1": "Anne Arundel County", "n_cand": 200}
+{"id": "WebQTest-619", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-620", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-621", "hit": 1, "base_hit": 1, "pred": "Luxembourg", "base_top1": "Germany", "n_cand": 200}
+{"id": "WebQTest-622", "hit": 1, "base_hit": 0, "pred": "Afghanistan", "base_top1": "Mohammed Omar", "n_cand": 40}
+{"id": "WebQTest-624", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-626", "hit": 0, "base_hit": 1, "pred": "North America", "base_top1": "North Dakota", "n_cand": 200}
+{"id": "WebQTest-627", "hit": 1, "base_hit": 1, "pred": "United States of America", "base_top1": "United States of America", "n_cand": 54}
+{"id": "WebQTest-628", "hit": 0, "base_hit": 0, "pred": "California quail", "base_top1": "Gray whale", "n_cand": 23}
+{"id": "WebQTest-629", "hit": 0, "base_hit": 0, "pred": "Herm\u00e8s", "base_top1": "English Language", "n_cand": 200}
+{"id": "WebQTest-630", "hit": 1, "base_hit": 1, "pred": "Spanish Language", "base_top1": "Nukak language", "n_cand": 146}
+{"id": "WebQTest-631", "hit": 0, "base_hit": 0, "pred": "1997\u201398 NBA season", "base_top1": "2002\u201303 NBA season", "n_cand": 25}
+{"id": "WebQTest-633", "hit": 1, "base_hit": 1, "pred": "Actor", "base_top1": "Voice Actor", "n_cand": 110}
+{"id": "WebQTest-634", "hit": 1, "base_hit": 1, "pred": "Bexar County", "base_top1": "Bexar County", "n_cand": 200}
+{"id": "WebQTest-635", "hit": 0, "base_hit": 1, "pred": "Peter Griffin", "base_top1": "Kenny McCormick", "n_cand": 97}
+{"id": "WebQTest-636", "hit": 1, "base_hit": 1, "pred": "Eastern Time Zone", "base_top1": "Central Time Zone", "n_cand": 153}
+{"id": "WebQTest-637", "hit": 1, "base_hit": 1, "pred": "Communist state", "base_top1": "Parliamentary republic", "n_cand": 120}
+{"id": "WebQTest-638", "hit": 1, "base_hit": 1, "pred": "Korean Language", "base_top1": "Esperanto Language", "n_cand": 39}
+{"id": "WebQTest-639", "hit": 0, "base_hit": 0, "pred": "1996\u201397 NBA season", "base_top1": "1998\u201399 NBA season", "n_cand": 8}
+{"id": "WebQTest-640", "hit": 0, "base_hit": 1, "pred": "Paul the Apostle", "base_top1": "Prophet", "n_cand": 200}
+{"id": "WebQTest-642", "hit": 0, "base_hit": 1, "pred": "Fordham Preparatory School", "base_top1": "Fordham University", "n_cand": 78}
+{"id": "WebQTest-643", "hit": 1, "base_hit": 1, "pred": "Alderaan", "base_top1": "Alderaan", "n_cand": 8}
+{"id": "WebQTest-644", "hit": 0, "base_hit": 0, "pred": "Julio Cesar Salamanca Pineda", "base_top1": "Jos\u00e9 Belarmino Jaime", "n_cand": 45}
+{"id": "WebQTest-645", "hit": 1, "base_hit": 1, "pred": "Painting", "base_top1": "Drawing", "n_cand": 84}
+{"id": "WebQTest-646", "hit": 1, "base_hit": 1, "pred": "Newcastle upon Tyne", "base_top1": "Newcastle upon Tyne", "n_cand": 125}
+{"id": "WebQTest-648", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-649", "hit": 0, "base_hit": 1, "pred": "Thriller", "base_top1": "The Notebook", "n_cand": 200}
+{"id": "WebQTest-650", "hit": 1, "base_hit": 1, "pred": "Australian Labor Party", "base_top1": "Australian Labor Party", "n_cand": 5}
+{"id": "WebQTest-651", "hit": 1, "base_hit": 1, "pred": "Euro", "base_top1": "Euro", "n_cand": 5}
+{"id": "WebQTest-652", "hit": 1, "base_hit": 1, "pred": "Italian American", "base_top1": "Mexicans", "n_cand": 14}
+{"id": "WebQTest-653", "hit": 0, "base_hit": 0, "pred": "Betsy Mead", "base_top1": "Denise van Outen", "n_cand": 141}
+{"id": "WebQTest-654", "hit": 1, "base_hit": 1, "pred": "Egyptian pound", "base_top1": "Egyptian pound", "n_cand": 2}
+{"id": "WebQTest-655", "hit": 1, "base_hit": 1, "pred": "49509", "base_top1": "49509", "n_cand": 184}
+{"id": "WebQTest-656", "hit": 0, "base_hit": 0, "pred": "Mario Montoya", "base_top1": "Luis Alberto Monge", "n_cand": 67}
+{"id": "WebQTest-657", "hit": 1, "base_hit": 1, "pred": "Memphis", "base_top1": "Memphis", "n_cand": 200}
+{"id": "WebQTest-658", "hit": 1, "base_hit": 0, "pred": "John the Evangelist", "base_top1": "Commentariorum in euangelistam Ioannem", "n_cand": 200}
+{"id": "WebQTest-659", "hit": 1, "base_hit": 1, "pred": "Parliamentary system", "base_top1": "Parliamentary system", "n_cand": 27}
+{"id": "WebQTest-661", "hit": 1, "base_hit": 1, "pred": "Olympique de Marseille", "base_top1": "Olympique de Marseille", "n_cand": 18}
+{"id": "WebQTest-662", "hit": 0, "base_hit": 1, "pred": "Czechoslovak koruna", "base_top1": "Czech koruna", "n_cand": 5}
+{"id": "WebQTest-663", "hit": 0, "base_hit": 0, "pred": "Hannah Callowhill Penn", "base_top1": "Hannah Callowhill Penn", "n_cand": 166}
+{"id": "WebQTest-664", "hit": 0, "base_hit": 0, "pred": "Firefox", "base_top1": "Mozilla Corporation", "n_cand": 84}
+{"id": "WebQTest-665", "hit": 1, "base_hit": 1, "pred": "Constitutional monarchy", "base_top1": "Unitary state", "n_cand": 19}
+{"id": "WebQTest-666", "hit": 1, "base_hit": 1, "pred": "South America", "base_top1": "South America", "n_cand": 157}
+{"id": "WebQTest-667", "hit": 1, "base_hit": 0, "pred": "Dublin", "base_top1": "Mid-East Region, Ireland", "n_cand": 93}
+{"id": "WebQTest-668", "hit": 1, "base_hit": 1, "pred": "What Just Happened", "base_top1": "The Twilight Saga: Breaking Dawn - Part 1", "n_cand": 164}
+{"id": "WebQTest-669", "hit": 1, "base_hit": 1, "pred": "Physician", "base_top1": "Physician", "n_cand": 170}
+{"id": "WebQTest-670", "hit": 0, "base_hit": 0, "pred": "Arabic, Sudanese Spoken Language", "base_top1": "Domari Language", "n_cand": 28}
+{"id": "WebQTest-671", "hit": 0, "base_hit": 0, "pred": "Daniel Inouye", "base_top1": "Hiram Fong", "n_cand": 28}
+{"id": "WebQTest-672", "hit": 1, "base_hit": 1, "pred": "Socialist state", "base_top1": "Single-party state", "n_cand": 43}
+{"id": "WebQTest-673", "hit": 1, "base_hit": 1, "pred": "University of Southern California", "base_top1": "University of Southern California", "n_cand": 74}
+{"id": "WebQTest-675", "hit": 1, "base_hit": 1, "pred": "Lee County", "base_top1": "Lee County", "n_cand": 200}
+{"id": "WebQTest-676", "hit": 0, "base_hit": 0, "pred": "Iraq", "base_top1": "Iraq", "n_cand": 200}
+{"id": "WebQTest-677", "hit": 1, "base_hit": 1, "pred": "Quadrennial", "base_top1": "Quadrennial", "n_cand": 4}
+{"id": "WebQTest-678", "hit": 1, "base_hit": 1, "pred": "Semi-presidential system", "base_top1": "Semi-presidential system", "n_cand": 146}
+{"id": "WebQTest-680", "hit": 1, "base_hit": 1, "pred": "Argentina national football team", "base_top1": "Argentina national football team", "n_cand": 28}
+{"id": "WebQTest-681", "hit": 1, "base_hit": 1, "pred": "Jerzy Buzek", "base_top1": "Jerzy Buzek", "n_cand": 87}
+{"id": "WebQTest-683", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-684", "hit": 1, "base_hit": 1, "pred": "Federal republic", "base_top1": "Presidential system", "n_cand": 10}
+{"id": "WebQTest-685", "hit": 1, "base_hit": 0, "pred": "Brooklyn", "base_top1": "New York-White Plains-Wayne, NY-NJ Metropolitan Division", "n_cand": 200}
+{"id": "WebQTest-686", "hit": 1, "base_hit": 1, "pred": "1995 World Series", "base_top1": "1995 World Series", "n_cand": 9}
+{"id": "WebQTest-688", "hit": 1, "base_hit": 1, "pred": "Persian Language", "base_top1": "Qashqa'i Language", "n_cand": 27}
+{"id": "WebQTest-689", "hit": 1, "base_hit": 0, "pred": "Spanish Language", "base_top1": "Catalan language", "n_cand": 35}
+{"id": "WebQTest-690", "hit": 1, "base_hit": 1, "pred": "Piano", "base_top1": "Jazz piano", "n_cand": 200}
+{"id": "WebQTest-691", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-693", "hit": 1, "base_hit": 1, "pred": "Farsi, Eastern Language", "base_top1": "Pashto language", "n_cand": 16}
+{"id": "WebQTest-694", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-695", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-696", "hit": 1, "base_hit": 0, "pred": "1996 UEFA Champions League Final", "base_top1": "1985 Intercontinental Cup", "n_cand": 31}
+{"id": "WebQTest-698", "hit": 1, "base_hit": 0, "pred": "Lawrence E. Roberts", "base_top1": "Lucimarian Tolliver", "n_cand": 200}
+{"id": "WebQTest-699", "hit": 1, "base_hit": 0, "pred": "Melbourne", "base_top1": "Discovery Bay Coastal Park", "n_cand": 200}
+{"id": "WebQTest-700", "hit": 0, "base_hit": 0, "pred": "French Polynesia", "base_top1": "French Polynesia", "n_cand": 200}
+{"id": "WebQTest-701", "hit": 1, "base_hit": 1, "pred": "New Orleans Saints", "base_top1": "New Orleans Saints", "n_cand": 57}
+{"id": "WebQTest-702", "hit": 1, "base_hit": 1, "pred": "Flintridge Preparatory School", "base_top1": "Flintridge Preparatory School", "n_cand": 2}
+{"id": "WebQTest-703", "hit": 1, "base_hit": 1, "pred": "Mexican peso", "base_top1": "Mexican peso", "n_cand": 35}
+{"id": "WebQTest-704", "hit": 1, "base_hit": 1, "pred": "Scientist", "base_top1": "Cinematographer", "n_cand": 200}
+{"id": "WebQTest-706", "hit": 1, "base_hit": 1, "pred": "Dallas Cowboys", "base_top1": "Dallas Cowboys", "n_cand": 3}
+{"id": "WebQTest-707", "hit": 1, "base_hit": 0, "pred": "Jack Polick", "base_top1": "Rick Hurst", "n_cand": 5}
+{"id": "WebQTest-708", "hit": 0, "base_hit": 0, "pred": "Manchester United F.C.", "base_top1": "Manchester United F.C.", "n_cand": 95}
+{"id": "WebQTest-709", "hit": 1, "base_hit": 1, "pred": "Pneumonia", "base_top1": "Pneumonia", "n_cand": 5}
+{"id": "WebQTest-710", "hit": 0, "base_hit": 1, "pred": "Painting", "base_top1": "Impressionism", "n_cand": 200}
+{"id": "WebQTest-711", "hit": 0, "base_hit": 0, "pred": "Blake Lively", "base_top1": "Blake Lively", "n_cand": 200}
+{"id": "WebQTest-712", "hit": 0, "base_hit": 0, "pred": "Jarvis Island", "base_top1": "Desventuradas Islands", "n_cand": 200}
+{"id": "WebQTest-713", "hit": 0, "base_hit": 0, "pred": "Minnesota", "base_top1": "University of Phoenix-Minneapolis/St Paul Campus", "n_cand": 132}
+{"id": "WebQTest-714", "hit": 1, "base_hit": 1, "pred": "Constitutional republic", "base_top1": "Parliamentary republic", "n_cand": 40}
+{"id": "WebQTest-716", "hit": 0, "base_hit": 0, "pred": "Belgium", "base_top1": "Austria", "n_cand": 200}
+{"id": "WebQTest-717", "hit": 1, "base_hit": 1, "pred": "Mountain Time Zone", "base_top1": "Mountain Time Zone", "n_cand": 44}
+{"id": "WebQTest-718", "hit": 0, "base_hit": 0, "pred": "Matt Coutts", "base_top1": "University of Auckland", "n_cand": 8}
+{"id": "WebQTest-719", "hit": 1, "base_hit": 1, "pred": "Democratic Party", "base_top1": "Democratic Party", "n_cand": 22}
+{"id": "WebQTest-721", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-723", "hit": 1, "base_hit": 1, "pred": "Kamay Botany Bay National Park", "base_top1": "Sydney Markets", "n_cand": 200}
+{"id": "WebQTest-724", "hit": 1, "base_hit": 1, "pred": "Brentwood", "base_top1": "Brentwood", "n_cand": 29}
+{"id": "WebQTest-725", "hit": 1, "base_hit": 1, "pred": "Nevada", "base_top1": "Nevada", "n_cand": 200}
+{"id": "WebQTest-726", "hit": 1, "base_hit": 1, "pred": "Greek Language", "base_top1": "Albanian language", "n_cand": 57}
+{"id": "WebQTest-728", "hit": 0, "base_hit": 0, "pred": "Speaker of the United States House of Representatives", "base_top1": "Speaker of the United States House of Representatives", "n_cand": 110}
+{"id": "WebQTest-729", "hit": 0, "base_hit": 0, "pred": "Greg Daniels", "base_top1": "Greg Daniels", "n_cand": 143}
+{"id": "WebQTest-730", "hit": 1, "base_hit": 1, "pred": "RCA Records", "base_top1": "Sony BMG", "n_cand": 200}
+{"id": "WebQTest-731", "hit": 1, "base_hit": 1, "pred": "Dulwich", "base_top1": "Dulwich", "n_cand": 95}
+{"id": "WebQTest-733", "hit": 0, "base_hit": 0, "pred": "2008 Summer Olympics", "base_top1": "Cambodia", "n_cand": 73}
+{"id": "WebQTest-734", "hit": 0, "base_hit": 0, "pred": "Lynette Federer", "base_top1": "Roger Federer", "n_cand": 200}
+{"id": "WebQTest-735", "hit": 0, "base_hit": 1, "pred": "Presidential system", "base_top1": "Costa Rican col\u00f3n", "n_cand": 15}
+{"id": "WebQTest-737", "hit": 1, "base_hit": 1, "pred": "City of Brussels", "base_top1": "City of Brussels", "n_cand": 85}
+{"id": "WebQTest-738", "hit": 1, "base_hit": 1, "pred": "Parliamentary system", "base_top1": "Constitutional monarchy", "n_cand": 39}
+{"id": "WebQTest-739", "hit": 1, "base_hit": 1, "pred": "String Quartet", "base_top1": "Premi\u00e8re rhapsodie", "n_cand": 148}
+{"id": "WebQTest-740", "hit": 0, "base_hit": 0, "pred": "Beezus Quimby", "base_top1": "Beezus Quimby", "n_cand": 24}
+{"id": "WebQTest-741", "hit": 0, "base_hit": 0, "pred": "Peeta Mellark", "base_top1": "Josh Hutchersonm", "n_cand": 123}
+{"id": "WebQTest-742", "hit": 0, "base_hit": 0, "pred": "Lincoln at Gettysburg", "base_top1": "Lincoln at Gettysburg", "n_cand": 15}
+{"id": "WebQTest-743", "hit": 1, "base_hit": 0, "pred": "Joseph P. Kennedy, Jr.", "base_top1": "John F. Kennedy", "n_cand": 200}
+{"id": "WebQTest-744", "hit": 1, "base_hit": 1, "pred": "Interscope Records", "base_top1": "Death Row Records", "n_cand": 200}
+{"id": "WebQTest-745", "hit": 1, "base_hit": 1, "pred": "Politician", "base_top1": "Politician", "n_cand": 166}
+{"id": "WebQTest-747", "hit": 1, "base_hit": 1, "pred": "Spanish Language", "base_top1": "Nukak language", "n_cand": 146}
+{"id": "WebQTest-748", "hit": 1, "base_hit": 1, "pred": "12345", "base_top1": "12302", "n_cand": 200}
+{"id": "WebQTest-749", "hit": 0, "base_hit": 0, "pred": "Richard Nixon", "base_top1": "Ulysses S. Grant", "n_cand": 159}
+{"id": "WebQTest-751", "hit": 0, "base_hit": 0, "pred": "Sergey Brin", "base_top1": "Sergey Brin", "n_cand": 31}
+{"id": "WebQTest-752", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-753", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-755", "hit": 0, "base_hit": 1, "pred": "United Kingdom", "base_top1": "Charles Edward Stuart", "n_cand": 103}
+{"id": "WebQTest-756", "hit": 1, "base_hit": 1, "pred": "Seth MacFarlane", "base_top1": "Seth MacFarlane", "n_cand": 200}
+{"id": "WebQTest-757", "hit": 1, "base_hit": 0, "pred": "Jon Voight", "base_top1": "Angelina Jolie", "n_cand": 200}
+{"id": "WebQTest-758", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-759", "hit": 0, "base_hit": 0, "pred": "Jennifer Aniston", "base_top1": "Brad Pitt", "n_cand": 200}
+{"id": "WebQTest-760", "hit": 1, "base_hit": 1, "pred": "Democratic Party", "base_top1": "Democratic Party", "n_cand": 22}
+{"id": "WebQTest-761", "hit": 1, "base_hit": 1, "pred": "94141", "base_top1": "94127", "n_cand": 200}
+{"id": "WebQTest-762", "hit": 1, "base_hit": 1, "pred": "Manchester City F.C.", "base_top1": "Manchester City F.C.", "n_cand": 11}
+{"id": "WebQTest-764", "hit": 0, "base_hit": 1, "pred": "Fairfield Warde High School", "base_top1": "Berklee College of Music", "n_cand": 51}
+{"id": "WebQTest-765", "hit": 1, "base_hit": 1, "pred": "Paris Hilton", "base_top1": "Paris Hilton", "n_cand": 200}
+{"id": "WebQTest-766", "hit": 1, "base_hit": 1, "pred": "Malaysian ringgit", "base_top1": "Malaysian ringgit", "n_cand": 9}
+{"id": "WebQTest-768", "hit": 1, "base_hit": 0, "pred": "Volkswagen Group", "base_top1": "German Labour Front", "n_cand": 5}
+{"id": "WebQTest-769", "hit": 1, "base_hit": 0, "pred": "Roma Termini railway station", "base_top1": "Palatine Hill", "n_cand": 200}
+{"id": "WebQTest-770", "hit": 1, "base_hit": 1, "pred": "Ballistic trauma", "base_top1": "Ballistic trauma", "n_cand": 7}
+{"id": "WebQTest-771", "hit": 0, "base_hit": 0, "pred": "Jerry Brown", "base_top1": "Jerry Brown", "n_cand": 25}
+{"id": "WebQTest-772", "hit": 0, "base_hit": 0, "pred": "Charlie Garber", "base_top1": "Matt Norman", "n_cand": 200}
+{"id": "WebQTest-773", "hit": 1, "base_hit": 1, "pred": "Minato", "base_top1": "Minato", "n_cand": 22}
+{"id": "WebQTest-774", "hit": 1, "base_hit": 1, "pred": "Dominican peso", "base_top1": "Dominican peso", "n_cand": 15}
+{"id": "WebQTest-775", "hit": 1, "base_hit": 1, "pred": "Manchester Jewish Museum", "base_top1": "Wheel of Manchester", "n_cand": 200}
+{"id": "WebQTest-776", "hit": 1, "base_hit": 1, "pred": "Italy men's national volleyball team", "base_top1": "S.S. Felice Scandone", "n_cand": 54}
+{"id": "WebQTest-777", "hit": 0, "base_hit": 1, "pred": "Menlo Park", "base_top1": "Mountain View", "n_cand": 13}
+{"id": "WebQTest-778", "hit": 1, "base_hit": 1, "pred": "Ohio State University", "base_top1": "Ohio State University", "n_cand": 200}
+{"id": "WebQTest-779", "hit": 1, "base_hit": 1, "pred": "San Francisco", "base_top1": "Tijuana", "n_cand": 14}
+{"id": "WebQTest-780", "hit": 0, "base_hit": 0, "pred": "Tarzan of the Apes", "base_top1": "Edgar Rice Burroughs", "n_cand": 170}
+{"id": "WebQTest-782", "hit": 1, "base_hit": 1, "pred": "Canada", "base_top1": "Canada", "n_cand": 35}
+{"id": "WebQTest-783", "hit": 1, "base_hit": 0, "pred": "Montgomery County", "base_top1": "Harris County", "n_cand": 200}
+{"id": "WebQTest-784", "hit": 1, "base_hit": 1, "pred": "CenturyLink Field", "base_top1": "CenturyLink Field", "n_cand": 19}
+{"id": "WebQTest-785", "hit": 0, "base_hit": 0, "pred": "Michael Schumacher Ferrari", "base_top1": "Bruce Wayne", "n_cand": 68}
+{"id": "WebQTest-787", "hit": 1, "base_hit": 1, "pred": "Las Vegas", "base_top1": "Las Vegas", "n_cand": 200}
+{"id": "WebQTest-788", "hit": 1, "base_hit": 0, "pred": "Tibetan Buddhist canon", "base_top1": "Buddhism", "n_cand": 200}
+{"id": "WebQTest-789", "hit": 1, "base_hit": 0, "pred": "John Tyler", "base_top1": "William Henry Harrison", "n_cand": 135}
+{"id": "WebQTest-790", "hit": 1, "base_hit": 1, "pred": "Preston, Lancashire", "base_top1": "Preston, Lancashire", "n_cand": 200}
+{"id": "WebQTest-791", "hit": 1, "base_hit": 1, "pred": "Holes (World Book Day 2001)", "base_top1": "Holes", "n_cand": 200}
+{"id": "WebQTest-792", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-794", "hit": 0, "base_hit": 1, "pred": "Hayden Christensen", "base_top1": "James Earl Jones", "n_cand": 200}
+{"id": "WebQTest-796", "hit": 1, "base_hit": 1, "pred": "Economist", "base_top1": "Demographer", "n_cand": 184}
+{"id": "WebQTest-797", "hit": 1, "base_hit": 1, "pred": "94560", "base_top1": "94560", "n_cand": 200}
+{"id": "WebQTest-798", "hit": 0, "base_hit": 0, "pred": "Maryland", "base_top1": "Tennessee", "n_cand": 200}
+{"id": "WebQTest-800", "hit": 0, "base_hit": 0, "pred": "Mexican\u2013American War", "base_top1": "Mexican\u2013American War", "n_cand": 44}
+{"id": "WebQTest-801", "hit": 1, "base_hit": 1, "pred": "Semi-presidential system", "base_top1": "Semi-presidential system", "n_cand": 7}
+{"id": "WebQTest-802", "hit": 1, "base_hit": 1, "pred": "Vocals", "base_top1": "Vocals", "n_cand": 5}
+{"id": "WebQTest-805", "hit": 1, "base_hit": 1, "pred": "New York City", "base_top1": "New York City", "n_cand": 23}
+{"id": "WebQTest-809", "hit": 1, "base_hit": 1, "pred": "India Time Zone", "base_top1": "India Time Zone", "n_cand": 27}
+{"id": "WebQTest-810", "hit": 1, "base_hit": 1, "pred": "Greek Language", "base_top1": "Albanian language", "n_cand": 57}
+{"id": "WebQTest-811", "hit": 1, "base_hit": 0, "pred": "Bright House Field", "base_top1": "Baker Bowl", "n_cand": 34}
+{"id": "WebQTest-812", "hit": 1, "base_hit": 1, "pred": "Wyatt Earp's Revenge", "base_top1": "In Between Days", "n_cand": 55}
+{"id": "WebQTest-813", "hit": 0, "base_hit": 0, "pred": "Kennedy family", "base_top1": "John F. Kennedy", "n_cand": 200}
+{"id": "WebQTest-814", "hit": 1, "base_hit": 0, "pred": "Milwaukee", "base_top1": "Wisconsin", "n_cand": 37}
+{"id": "WebQTest-818", "hit": 1, "base_hit": 0, "pred": "Near East", "base_top1": "Sanjak of Nak\u015fa Berre", "n_cand": 200}
+{"id": "WebQTest-819", "hit": 1, "base_hit": 0, "pred": "Abbottabad", "base_top1": "Afghanistan", "n_cand": 127}
+{"id": "WebQTest-820", "hit": 1, "base_hit": 1, "pred": "Harry Potter and the Half-Blood Prince", "base_top1": "Harry Potter and the Philosopher's Stone", "n_cand": 200}
+{"id": "WebQTest-821", "hit": 1, "base_hit": 1, "pred": "Drug overdose", "base_top1": "Drug overdose", "n_cand": 104}
+{"id": "WebQTest-822", "hit": 0, "base_hit": 0, "pred": "Author", "base_top1": "Author", "n_cand": 200}
+{"id": "WebQTest-823", "hit": 0, "base_hit": 0, "pred": "Uruguay", "base_top1": "Bolivia", "n_cand": 200}
+{"id": "WebQTest-825", "hit": 1, "base_hit": 1, "pred": "Houston Astros", "base_top1": "Houston Astros", "n_cand": 36}
+{"id": "WebQTest-827", "hit": 1, "base_hit": 1, "pred": "Canada", "base_top1": "Canada", "n_cand": 27}
+{"id": "WebQTest-828", "hit": 0, "base_hit": 0, "pred": "Stephen Breyer", "base_top1": "Pamela S. Karlan", "n_cand": 60}
+{"id": "WebQTest-829", "hit": 0, "base_hit": 0, "pred": "Mark Ryden", "base_top1": "Arturo Estrada Hern\u00e1ndez", "n_cand": 200}
+{"id": "WebQTest-830", "hit": 0, "base_hit": 0, "pred": "Wyomissing", "base_top1": "Wyomissing", "n_cand": 7}
+{"id": "WebQTest-831", "hit": 1, "base_hit": 1, "pred": "Protestantism", "base_top1": "Catholicism", "n_cand": 8}
+{"id": "WebQTest-832", "hit": 0, "base_hit": 1, "pred": "2010 World Series", "base_top1": "2014 World Series", "n_cand": 13}
+{"id": "WebQTest-833", "hit": 1, "base_hit": 1, "pred": "Standard Chinese", "base_top1": "Standard Chinese", "n_cand": 18}
+{"id": "WebQTest-834", "hit": 1, "base_hit": 1, "pred": "Waterloo", "base_top1": "Waterloo", "n_cand": 200}
+{"id": "WebQTest-836", "hit": 0, "base_hit": 0, "pred": "Anna Ilichina Ulianova", "base_top1": "Vladimir Lenin", "n_cand": 200}
+{"id": "WebQTest-837", "hit": 1, "base_hit": 1, "pred": "Super Bowl XXXV", "base_top1": "Super Bowl XLVII", "n_cand": 19}
+{"id": "WebQTest-838", "hit": 1, "base_hit": 1, "pred": "Portugal national football team", "base_top1": "Portugal national football team", "n_cand": 29}
+{"id": "WebQTest-841", "hit": 1, "base_hit": 1, "pred": "Euro", "base_top1": "Euro", "n_cand": 16}
+{"id": "WebQTest-843", "hit": 1, "base_hit": 1, "pred": "University of W\u00fcrzburg", "base_top1": "University of Bonn", "n_cand": 200}
+{"id": "WebQTest-845", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-846", "hit": 0, "base_hit": 0, "pred": "Yertle the Turtle", "base_top1": "Yertle the Turtle and Other Stories", "n_cand": 32}
+{"id": "WebQTest-847", "hit": 1, "base_hit": 1, "pred": "Burkina Faso", "base_top1": "China", "n_cand": 53}
+{"id": "WebQTest-848", "hit": 0, "base_hit": 1, "pred": "Scandinavia", "base_top1": "Greenland", "n_cand": 200}
+{"id": "WebQTest-849", "hit": 1, "base_hit": 1, "pred": "Kingdom of Portugal", "base_top1": "Kingdom of Portugal", "n_cand": 200}
+{"id": "WebQTest-850", "hit": 1, "base_hit": 1, "pred": "Cancer", "base_top1": "Cancer", "n_cand": 189}
+{"id": "WebQTest-851", "hit": 1, "base_hit": 0, "pred": "Cairo", "base_top1": "Asyut Governorate", "n_cand": 50}
+{"id": "WebQTest-852", "hit": 1, "base_hit": 1, "pred": "Ontario", "base_top1": "Ontario", "n_cand": 128}
+{"id": "WebQTest-855", "hit": 1, "base_hit": 1, "pred": "Brazilian real", "base_top1": "Brazilian real", "n_cand": 3}
+{"id": "WebQTest-856", "hit": 0, "base_hit": 1, "pred": "Printmaking", "base_top1": "Pop art", "n_cand": 36}
+{"id": "WebQTest-857", "hit": 0, "base_hit": 0, "pred": "Kentucky", "base_top1": "Florida", "n_cand": 200}
+{"id": "WebQTest-859", "hit": 1, "base_hit": 1, "pred": "Russian Orthodox Church", "base_top1": "Russian Orthodox Church", "n_cand": 67}
+{"id": "WebQTest-861", "hit": 0, "base_hit": 0, "pred": "John Fox", "base_top1": "John Fox", "n_cand": 11}
+{"id": "WebQTest-862", "hit": 0, "base_hit": 1, "pred": "Adam Busch", "base_top1": "East Meadow", "n_cand": 43}
+{"id": "WebQTest-865", "hit": 1, "base_hit": 1, "pred": "Houston Arboretum and Nature Center", "base_top1": "Sam Houston Race Park", "n_cand": 200}
+{"id": "WebQTest-866", "hit": 0, "base_hit": 0, "pred": "Frankfurt", "base_top1": "Europe", "n_cand": 55}
+{"id": "WebQTest-867", "hit": 1, "base_hit": 1, "pred": "Silver Linings Playbook", "base_top1": "Silver Linings Playbook", "n_cand": 141}
+{"id": "WebQTest-868", "hit": 0, "base_hit": 0, "pred": "Gifford Pinchot", "base_top1": "Robert E. Pattison", "n_cand": 126}
+{"id": "WebQTest-869", "hit": 1, "base_hit": 1, "pred": "Lebanon", "base_top1": "Lebanon", "n_cand": 200}
+{"id": "WebQTest-870", "hit": 1, "base_hit": 1, "pred": "TD Garden", "base_top1": "TD Garden", "n_cand": 88}
+{"id": "WebQTest-872", "hit": 1, "base_hit": 0, "pred": "Abbottabad", "base_top1": "Afghanistan", "n_cand": 127}
+{"id": "WebQTest-873", "hit": 0, "base_hit": 0, "pred": "Toronto Harbour", "base_top1": "University of Toronto", "n_cand": 200}
+{"id": "WebQTest-874", "hit": 1, "base_hit": 1, "pred": "Bosnian language", "base_top1": "Serbo-Croatian Language", "n_cand": 77}
+{"id": "WebQTest-875", "hit": 1, "base_hit": 0, "pred": "Bolivarian Military University of Venezuela", "base_top1": "Residencias San Martin", "n_cand": 58}
+{"id": "WebQTest-876", "hit": 0, "base_hit": 0, "pred": "China", "base_top1": "Japan", "n_cand": 200}
+{"id": "WebQTest-877", "hit": 1, "base_hit": 0, "pred": "Priyanka Gandhi", "base_top1": "Stefano Maino", "n_cand": 162}
+{"id": "WebQTest-878", "hit": 1, "base_hit": 1, "pred": "God", "base_top1": "Ramdev Pir", "n_cand": 66}
+{"id": "WebQTest-879", "hit": 1, "base_hit": 1, "pred": "Lexington", "base_top1": "Lexington", "n_cand": 200}
+{"id": "WebQTest-880", "hit": 1, "base_hit": 0, "pred": "Down House", "base_top1": "Cambridge", "n_cand": 89}
+{"id": "WebQTest-881", "hit": 1, "base_hit": 1, "pred": "Garfield: The Movie", "base_top1": "Love Don't Cost a Thing", "n_cand": 103}
+{"id": "WebQTest-882", "hit": 0, "base_hit": 0, "pred": "1906 San Francisco earthquake", "base_top1": "San Francisco", "n_cand": 200}
+{"id": "WebQTest-883", "hit": 0, "base_hit": 0, "pred": "Zara Phillips", "base_top1": "George VI", "n_cand": 87}
+{"id": "WebQTest-884", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-885", "hit": 1, "base_hit": 1, "pred": "Inventor", "base_top1": "Designer", "n_cand": 200}
+{"id": "WebQTest-886", "hit": 0, "base_hit": 1, "pred": "Hayden Christensen", "base_top1": "James Earl Jones", "n_cand": 32}
+{"id": "WebQTest-887", "hit": 1, "base_hit": 1, "pred": "George Washington High School", "base_top1": "George Washington High School", "n_cand": 2}
+{"id": "WebQTest-888", "hit": 0, "base_hit": 0, "pred": "Norway", "base_top1": "Switzerland", "n_cand": 200}
+{"id": "WebQTest-889", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-891", "hit": 1, "base_hit": 1, "pred": "Zhou Enlai", "base_top1": "Chen Duxiu", "n_cand": 200}
+{"id": "WebQTest-892", "hit": 1, "base_hit": 1, "pred": "Pneumonia", "base_top1": "Respiratory failure", "n_cand": 21}
+{"id": "WebQTest-893", "hit": 1, "base_hit": 1, "pred": "76020", "base_top1": "76098", "n_cand": 200}
+{"id": "WebQTest-894", "hit": 0, "base_hit": 0, "pred": "2008 Summer Olympics", "base_top1": "Profession", "n_cand": 13}
+{"id": "WebQTest-895", "hit": 0, "base_hit": 1, "pred": "1989 NBA Finals", "base_top1": "2004 NBA Finals", "n_cand": 10}
+{"id": "WebQTest-896", "hit": 1, "base_hit": 1, "pred": "1975 Stanley Cup Finals", "base_top1": "1975 Stanley Cup Finals", "n_cand": 8}
+{"id": "WebQTest-898", "hit": 1, "base_hit": 1, "pred": "Robeson County", "base_top1": "Robeson County", "n_cand": 147}
+{"id": "WebQTest-899", "hit": 0, "base_hit": 0, "pred": "Olympic Wilderness", "base_top1": "Olympic Wilderness", "n_cand": 200}
+{"id": "WebQTest-900", "hit": 1, "base_hit": 1, "pred": "Southampton County", "base_top1": "Southampton County", "n_cand": 190}
+{"id": "WebQTest-901", "hit": 0, "base_hit": 1, "pred": "Frank Herbert", "base_top1": "Mark Hamill", "n_cand": 200}
+{"id": "WebQTest-903", "hit": 1, "base_hit": 0, "pred": "Kazakhstan", "base_top1": "Turkish people", "n_cand": 200}
+{"id": "WebQTest-904", "hit": 1, "base_hit": 1, "pred": "Hawaii", "base_top1": "Hawaii", "n_cand": 8}
+{"id": "WebQTest-905", "hit": 0, "base_hit": 0, "pred": "Kansas City Chiefs", "base_top1": "Notre Dame Fighting Irish football", "n_cand": 7}
+{"id": "WebQTest-908", "hit": 1, "base_hit": 1, "pred": "John Newbery Medal", "base_top1": "John Newbery Medal", "n_cand": 12}
+{"id": "WebQTest-910", "hit": 1, "base_hit": 1, "pred": "Beinn Bhreagh, Nova Scotia", "base_top1": "Beinn Bhreagh, Nova Scotia", "n_cand": 4}
+{"id": "WebQTest-911", "hit": 1, "base_hit": 1, "pred": "1975 NBA Finals", "base_top1": "1975 NBA Finals", "n_cand": 5}
+{"id": "WebQTest-912", "hit": 1, "base_hit": 0, "pred": "Turkish lira", "base_top1": "Revaluation of the Turkish Lira", "n_cand": 6}
+{"id": "WebQTest-914", "hit": 0, "base_hit": 0, "pred": "Canada", "base_top1": "Sovereign state", "n_cand": 121}
+{"id": "WebQTest-915", "hit": 1, "base_hit": 1, "pred": "Super Bowl XLVII", "base_top1": "2013 AFC Championship Game", "n_cand": 19}
+{"id": "WebQTest-916", "hit": 1, "base_hit": 1, "pred": "Azerbaijani language", "base_top1": "Tsakhur Language", "n_cand": 69}
+{"id": "WebQTest-918", "hit": 0, "base_hit": 0, "pred": "Norodom Sihanouk", "base_top1": "Norodom Sihanouk", "n_cand": 162}
+{"id": "WebQTest-919", "hit": 1, "base_hit": 1, "pred": "Oracene Price", "base_top1": "Oracene Price", "n_cand": 90}
+{"id": "WebQTest-920", "hit": 1, "base_hit": 1, "pred": "Trinity College, Cambridge", "base_top1": "Trinity College, Cambridge", "n_cand": 110}
+{"id": "WebQTest-921", "hit": 1, "base_hit": 1, "pred": "Prostate cancer", "base_top1": "Prostate cancer", "n_cand": 86}
+{"id": "WebQTest-922", "hit": 1, "base_hit": 1, "pred": "The Underland Chronicles Book Three", "base_top1": "Gregor the Overlander (Underland Chronicles)", "n_cand": 200}
+{"id": "WebQTest-923", "hit": 0, "base_hit": 0, "pred": "Belgium", "base_top1": "England", "n_cand": 200}
+{"id": "WebQTest-924", "hit": 1, "base_hit": 1, "pred": "Argentina national football team", "base_top1": "Argentina national football team", "n_cand": 33}
+{"id": "WebQTest-925", "hit": 1, "base_hit": 1, "pred": "Eastern Time Zone", "base_top1": "Eastern Time Zone", "n_cand": 200}
+{"id": "WebQTest-927", "hit": 1, "base_hit": 1, "pred": "Richard Bremmer", "base_top1": "Ralph Fiennes", "n_cand": 57}
+{"id": "WebQTest-928", "hit": 1, "base_hit": 1, "pred": "University of Oxford", "base_top1": "University of Alabama", "n_cand": 105}
+{"id": "WebQTest-929", "hit": 1, "base_hit": 1, "pred": "John C. Lester", "base_top1": "John B. Kennedy", "n_cand": 9}
+{"id": "WebQTest-931", "hit": 0, "base_hit": 1, "pred": "John Quincy Adams", "base_top1": "United States Ambassador to the United Kingdom", "n_cand": 15}
+{"id": "WebQTest-932", "hit": 0, "base_hit": 0, "pred": "Initial release date", "base_top1": "Video Game Version", "n_cand": 66}
+{"id": "WebQTest-933", "hit": 1, "base_hit": 1, "pred": "Democratic Party", "base_top1": "Republican Party", "n_cand": 26}
+{"id": "WebQTest-935", "hit": 1, "base_hit": 0, "pred": "Abbottabad", "base_top1": "Afghanistan", "n_cand": 127}
+{"id": "WebQTest-936", "hit": 0, "base_hit": 0, "pred": "Temple of Zeus, Olympia", "base_top1": "Temple of Apollo at Bassae", "n_cand": 39}
+{"id": "WebQTest-937", "hit": 1, "base_hit": 1, "pred": "Djibouti", "base_top1": "Oman", "n_cand": 200}
+{"id": "WebQTest-938", "hit": 0, "base_hit": 0, "pred": "Prince Edward, Earl of Wessex", "base_top1": "Prince Edward, Earl of Wessex", "n_cand": 200}
+{"id": "WebQTest-939", "hit": 0, "base_hit": 1, "pred": "Painting", "base_top1": "Picasso's Blue Period", "n_cand": 200}
+{"id": "WebQTest-941", "hit": 1, "base_hit": 1, "pred": "William Fitzgerald", "base_top1": "William Fitzgerald", "n_cand": 21}
+{"id": "WebQTest-942", "hit": 1, "base_hit": 1, "pred": "Kate McCauley Hathaway", "base_top1": "Kate McCauley Hathaway", "n_cand": 13}
+{"id": "WebQTest-943", "hit": 1, "base_hit": 0, "pred": "Betty Draper", "base_top1": "Don Draper", "n_cand": 10}
+{"id": "WebQTest-944", "hit": 0, "base_hit": 0, "pred": "1984", "base_top1": "Best of Both Worlds", "n_cand": 164}
+{"id": "WebQTest-945", "hit": 1, "base_hit": 1, "pred": "Constitutional monarchy", "base_top1": "Unitary state", "n_cand": 25}
+{"id": "WebQTest-948", "hit": 0, "base_hit": 0, "pred": "United States Court of Appeals for the Federal Circuit", "base_top1": "Colorado", "n_cand": 62}
+{"id": "WebQTest-949", "hit": 0, "base_hit": 0, "pred": "William Paterson University", "base_top1": "United States of America", "n_cand": 200}
+{"id": "WebQTest-952", "hit": 0, "base_hit": 0, "pred": "Western United States", "base_top1": "Cordova", "n_cand": 200}
+{"id": "WebQTest-953", "hit": 0, "base_hit": 0, "pred": "Kansas", "base_top1": "Country Club Plaza", "n_cand": 200}
+{"id": "WebQTest-954", "hit": 0, "base_hit": 0, "pred": "Pulse (disc 1)", "base_top1": "The Dark Side of the Moon", "n_cand": 138}
+{"id": "WebQTest-955", "hit": 0, "base_hit": 0, "pred": "Martha J. Brown", "base_top1": "Granville Woods", "n_cand": 22}
+{"id": "WebQTest-957", "hit": 1, "base_hit": 1, "pred": "English Language", "base_top1": "English Language", "n_cand": 133}
+{"id": "WebQTest-958", "hit": 0, "base_hit": 0, "pred": "Julio Cesar Salamanca Pineda", "base_top1": "Jos\u00e9 Belarmino Jaime", "n_cand": 45}
+{"id": "WebQTest-959", "hit": 1, "base_hit": 1, "pred": "New York Yankees", "base_top1": "New York Yankees", "n_cand": 6}
+{"id": "WebQTest-960", "hit": 0, "base_hit": 0, "pred": "James Spader", "base_top1": "David Denman", "n_cand": 200}
+{"id": "WebQTest-962", "hit": 0, "base_hit": 0, "pred": "Los Angeles County", "base_top1": "Lyceum Theatre", "n_cand": 200}
+{"id": "WebQTest-963", "hit": 0, "base_hit": 0, "pred": "Joe Philbin", "base_top1": "Ronnie Brown", "n_cand": 116}
+{"id": "WebQTest-965", "hit": 1, "base_hit": 1, "pred": "Montessori Lyceum Amsterdam", "base_top1": "Montessori Lyceum Amsterdam", "n_cand": 7}
+{"id": "WebQTest-966", "hit": 0, "base_hit": 0, "pred": "Justin Timberlake", "base_top1": "Stephen Melton", "n_cand": 200}
+{"id": "WebQTest-967", "hit": 1, "base_hit": 0, "pred": "Suicide", "base_top1": "Hermann G\u00f6ring", "n_cand": 200}
+{"id": "WebQTest-968", "hit": 1, "base_hit": 1, "pred": "Low German", "base_top1": "Frisian, Northern Language", "n_cand": 9}
+{"id": "WebQTest-969", "hit": 1, "base_hit": 0, "pred": "Super Bowl XXXIII", "base_top1": "1998 AFC Championship Game", "n_cand": 27}
+{"id": "WebQTest-970", "hit": 0, "base_hit": 1, "pred": "Rome", "base_top1": "Theatre of Pompey", "n_cand": 35}
+{"id": "WebQTest-971", "hit": 1, "base_hit": 1, "pred": "Jazz", "base_top1": "Jazz", "n_cand": 35}
+{"id": "WebQTest-972", "hit": 1, "base_hit": 1, "pred": "UCLA Bruins football", "base_top1": "Brooklyn Dodgers", "n_cand": 19}
+{"id": "WebQTest-973", "hit": 1, "base_hit": 1, "pred": "Central Time Zone", "base_top1": "Central Time Zone", "n_cand": 103}
+{"id": "WebQTest-975", "hit": 1, "base_hit": 0, "pred": "George H. W. Bush", "base_top1": "Ronald Reagan", "n_cand": 200}
+{"id": "WebQTest-976", "hit": 1, "base_hit": 1, "pred": "U.S. Cellular Field", "base_top1": "U.S. Cellular Field", "n_cand": 38}
+{"id": "WebQTest-977", "hit": 0, "base_hit": 0, "pred": "Grease", "base_top1": "Zack Allan", "n_cand": 30}
+{"id": "WebQTest-978", "hit": 0, "base_hit": 1, "pred": "Poor Richard's Almanac of 1740", "base_top1": "The sayings of Benjamin Franklin", "n_cand": 143}
+{"id": "WebQTest-979", "hit": 1, "base_hit": 1, "pred": "Barbadian dollar", "base_top1": "Barbadian dollar", "n_cand": 47}
+{"id": "WebQTest-980", "hit": 0, "base_hit": 1, "pred": "Madison Square Garden", "base_top1": "Frederick Stanley, 16th Earl of Derby", "n_cand": 140}
+{"id": "WebQTest-982", "hit": 1, "base_hit": 1, "pred": "13201", "base_top1": "13244", "n_cand": 141}
+{"id": "WebQTest-983", "hit": 1, "base_hit": 1, "pred": "University of Iowa", "base_top1": "The New School", "n_cand": 73}
+{"id": "WebQTest-984", "hit": 0, "base_hit": 0, "pred": "LaGuardia Airport", "base_top1": "East 34th Street Heliport", "n_cand": 200}
+{"id": "WebQTest-985", "hit": 0, "base_hit": 0, "pred": "Prince Edward, Duke of Kent and Strathearn", "base_top1": "Queen Victoria", "n_cand": 200}
+{"id": "WebQTest-986", "hit": 0, "base_hit": 0, "pred": "University of Pennsylvania", "base_top1": "West Hartford", "n_cand": 134}
+{"id": "WebQTest-987", "hit": 0, "base_hit": 0, "pred": "Homemaking", "base_top1": "Homemaking", "n_cand": 107}
+{"id": "WebQTest-988", "hit": 1, "base_hit": 1, "pred": "Actor", "base_top1": "Dancer", "n_cand": 200}
+{"id": "WebQTest-989", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-990", "hit": 0, "base_hit": 0, "pred": "Small forward", "base_top1": "Scottie Pippen", "n_cand": 63}
+{"id": "WebQTest-991", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-993", "hit": 0, "base_hit": 0, "pred": "Mila Kunis", "base_top1": "Mila Kunis", "n_cand": 18}
+{"id": "WebQTest-994", "hit": 1, "base_hit": 1, "pred": "Super Bowl XXX", "base_top1": "Super Bowl XXX", "n_cand": 24}
+{"id": "WebQTest-996", "hit": 0, "base_hit": 1, "pred": "Leinster Rugby", "base_top1": "Aviva Stadium", "n_cand": 21}
+{"id": "WebQTest-997", "hit": 0, "base_hit": 0, "pred": "Murder", "base_top1": "Lee Harvey Oswald", "n_cand": 163}
+{"id": "WebQTest-998", "hit": 1, "base_hit": 1, "pred": "1973 NBA Finals", "base_top1": "1973 NBA Finals", "n_cand": 7}
+{"id": "WebQTest-999", "hit": 1, "base_hit": 1, "pred": "1966 NBA Finals", "base_top1": "1960 NBA Finals", "n_cand": 42}
+{"id": "WebQTest-1000", "hit": 0, "base_hit": 0, "pred": "Jarvis Island", "base_top1": "Desventuradas Islands", "n_cand": 200}
+{"id": "WebQTest-1001", "hit": 1, "base_hit": 1, "pred": "United States of America", "base_top1": "United States of America", "n_cand": 200}
+{"id": "WebQTest-1002", "hit": 1, "base_hit": 1, "pred": "Richard Harris", "base_top1": "Michael Gambon", "n_cand": 56}
+{"id": "WebQTest-1003", "hit": 1, "base_hit": 1, "pred": "Nawaz Sharif", "base_top1": "Nawaz Sharif", "n_cand": 56}
+{"id": "WebQTest-1004", "hit": 1, "base_hit": 0, "pred": "The Tempest", "base_top1": "Nuremberg", "n_cand": 96}
+{"id": "WebQTest-1005", "hit": 1, "base_hit": 0, "pred": "Rabat", "base_top1": "Oued Ed-Dahab-Lagouira", "n_cand": 46}
+{"id": "WebQTest-1006", "hit": 1, "base_hit": 1, "pred": "Scream 2", "base_top1": "Big Trouble", "n_cand": 101}
+{"id": "WebQTest-1007", "hit": 1, "base_hit": 1, "pred": "California\u2019s 8th congressional district", "base_top1": "California\u2019s 5th congressional district", "n_cand": 13}
+{"id": "WebQTest-1008", "hit": 1, "base_hit": 1, "pred": "Indiana", "base_top1": "United States of America", "n_cand": 200}
+{"id": "WebQTest-1009", "hit": 0, "base_hit": 1, "pred": "Phillips Academy", "base_top1": "University Yale", "n_cand": 190}
+{"id": "WebQTest-1010", "hit": 0, "base_hit": 1, "pred": "1976 Summer Olympics", "base_top1": "Athletics at the 1976 Summer Olympics - Men's Decathlon", "n_cand": 3}
+{"id": "WebQTest-1011", "hit": 1, "base_hit": 1, "pred": "Tibet", "base_top1": "China", "n_cand": 200}
+{"id": "WebQTest-1012", "hit": 1, "base_hit": 1, "pred": "Griffith Observatory", "base_top1": "Grauman's Egyptian Theatre", "n_cand": 200}
+{"id": "WebQTest-1014", "hit": 1, "base_hit": 1, "pred": "Los Angeles", "base_top1": "Los Angeles", "n_cand": 172}
+{"id": "WebQTest-1015", "hit": 1, "base_hit": 0, "pred": "Stratford", "base_top1": "London", "n_cand": 10}
+{"id": "WebQTest-1017", "hit": 0, "base_hit": 0, "pred": "David Finfer", "base_top1": "Frank Welker", "n_cand": 200}
+{"id": "WebQTest-1020", "hit": 1, "base_hit": 1, "pred": "Kenwood Academy", "base_top1": "Kenwood Academy", "n_cand": 2}
+{"id": "WebQTest-1021", "hit": 1, "base_hit": 1, "pred": "2012 Benghazi attack", "base_top1": "2013 Benghazi conflict", "n_cand": 41}
+{"id": "WebQTest-1022", "hit": 1, "base_hit": 1, "pred": "United States of America", "base_top1": "United States of America", "n_cand": 60}
+{"id": "WebQTest-1024", "hit": 1, "base_hit": 1, "pred": "Mexican peso", "base_top1": "Mexican peso", "n_cand": 35}
+{"id": "WebQTest-1025", "hit": 0, "base_hit": 0, "pred": "Florida Gators football", "base_top1": "Florida Gators football", "n_cand": 44}
+{"id": "WebQTest-1027", "hit": 1, "base_hit": 0, "pred": "United Center", "base_top1": "Chicago Stadium", "n_cand": 78}
+{"id": "WebQTest-1028", "hit": 1, "base_hit": 1, "pred": "Christian Bale", "base_top1": "Edward Furlong", "n_cand": 200}
+{"id": "WebQTest-1029", "hit": 1, "base_hit": 1, "pred": "Cochimi Language", "base_top1": "K'iche' language", "n_cand": 103}
+{"id": "WebQTest-1030", "hit": 1, "base_hit": 1, "pred": "Europeans", "base_top1": "Latin European peoples", "n_cand": 51}
+{"id": "WebQTest-1031", "hit": 1, "base_hit": 0, "pred": "Model", "base_top1": "Razzie Award for Worst Actress", "n_cand": 200}
+{"id": "WebQTest-1032", "hit": 0, "base_hit": 1, "pred": "Chris Pine", "base_top1": "William Shatner", "n_cand": 200}
+{"id": "WebQTest-1033", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1035", "hit": 0, "base_hit": 1, "pred": "Author", "base_top1": "Poet", "n_cand": 171}
+{"id": "WebQTest-1036", "hit": 0, "base_hit": 1, "pred": "Jamaican Creole English Language", "base_top1": "Jamaican English", "n_cand": 6}
+{"id": "WebQTest-1037", "hit": 1, "base_hit": 1, "pred": "Derek Fisher", "base_top1": "Derek Fisher", "n_cand": 65}
+{"id": "WebQTest-1038", "hit": 1, "base_hit": 1, "pred": "Actor", "base_top1": "Actor", "n_cand": 153}
+{"id": "WebQTest-1039", "hit": 1, "base_hit": 1, "pred": "Mansfield", "base_top1": "Mansfield", "n_cand": 190}
+{"id": "WebQTest-1040", "hit": 1, "base_hit": 1, "pred": "Spanish Language", "base_top1": "Nukak language", "n_cand": 146}
+{"id": "WebQTest-1041", "hit": 1, "base_hit": 1, "pred": "Pound sterling", "base_top1": "Pound sterling", "n_cand": 7}
+{"id": "WebQTest-1042", "hit": 0, "base_hit": 0, "pred": "Mila Kunis", "base_top1": "Mila Kunis", "n_cand": 18}
+{"id": "WebQTest-1043", "hit": 1, "base_hit": 1, "pred": "Semi-presidential system", "base_top1": "Unitary state", "n_cand": 46}
+{"id": "WebQTest-1044", "hit": 1, "base_hit": 1, "pred": "Real Madrid C.F.", "base_top1": "Portugal national football team", "n_cand": 29}
+{"id": "WebQTest-1045", "hit": 1, "base_hit": 1, "pred": "26501", "base_top1": "26502", "n_cand": 200}
+{"id": "WebQTest-1046", "hit": 1, "base_hit": 1, "pred": "Eastern Time Zone", "base_top1": "Eastern Time Zone", "n_cand": 44}
+{"id": "WebQTest-1047", "hit": 0, "base_hit": 0, "pred": "Tawni Hart", "base_top1": "Marcy", "n_cand": 24}
+{"id": "WebQTest-1048", "hit": 1, "base_hit": 1, "pred": "Arthur, Prince of Wales", "base_top1": "Henry VIII of England", "n_cand": 179}
+{"id": "WebQTest-1050", "hit": 0, "base_hit": 0, "pred": "Seth MacFarlane", "base_top1": "Dr. Elmer Hartman", "n_cand": 142}
+{"id": "WebQTest-1051", "hit": 0, "base_hit": 0, "pred": "1906 San Francisco earthquake", "base_top1": "San Francisco", "n_cand": 200}
+{"id": "WebQTest-1052", "hit": 0, "base_hit": 0, "pred": "Jerry Goldsmith", "base_top1": "Nikki Amuka-Bird", "n_cand": 200}
+{"id": "WebQTest-1054", "hit": 0, "base_hit": 0, "pred": "Jeffrey L. Kimball", "base_top1": "Carol Kane", "n_cand": 200}
+{"id": "WebQTest-1055", "hit": 1, "base_hit": 1, "pred": "Green Island Gardens", "base_top1": "RHS Garden, Hyde Hall", "n_cand": 200}
+{"id": "WebQTest-1056", "hit": 1, "base_hit": 1, "pred": "Andrew Wiggins", "base_top1": "Andrew Wiggins", "n_cand": 22}
+{"id": "WebQTest-1057", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1059", "hit": 1, "base_hit": 1, "pred": "Tetun Language", "base_top1": "Portuguese Language", "n_cand": 159}
+{"id": "WebQTest-1060", "hit": 1, "base_hit": 1, "pred": "Euro", "base_top1": "Euro", "n_cand": 16}
+{"id": "WebQTest-1061", "hit": 0, "base_hit": 0, "pred": "Indo-European languages", "base_top1": "Indo-European languages", "n_cand": 53}
+{"id": "WebQTest-1062", "hit": 1, "base_hit": 1, "pred": "Euro", "base_top1": "Euro", "n_cand": 19}
+{"id": "WebQTest-1063", "hit": 0, "base_hit": 1, "pred": "Brussels", "base_top1": "Ixelles", "n_cand": 71}
+{"id": "WebQTest-1065", "hit": 0, "base_hit": 1, "pred": "Hayden Christensen", "base_top1": "James Earl Jones", "n_cand": 200}
+{"id": "WebQTest-1067", "hit": 1, "base_hit": 1, "pred": "United States Military Academy", "base_top1": "United States Military Academy", "n_cand": 23}
+{"id": "WebQTest-1068", "hit": 1, "base_hit": 0, "pred": "Tom Adams", "base_top1": "David Thompson", "n_cand": 46}
+{"id": "WebQTest-1069", "hit": 1, "base_hit": 1, "pred": "Renminbi", "base_top1": "Renminbi", "n_cand": 3}
+{"id": "WebQTest-1070", "hit": 1, "base_hit": 1, "pred": "Prince Michael Jackson II", "base_top1": "Michael Joseph Jackson, Jr.", "n_cand": 35}
+{"id": "WebQTest-1072", "hit": 0, "base_hit": 0, "pred": "Janet Napolitano", "base_top1": "Sandra Day O'Connor", "n_cand": 104}
+{"id": "WebQTest-1074", "hit": 1, "base_hit": 1, "pred": "New York Knicks", "base_top1": "Los Angeles Clippers", "n_cand": 23}
+{"id": "WebQTest-1075", "hit": 1, "base_hit": 1, "pred": "Giza Plateau", "base_top1": "Giza Plateau", "n_cand": 86}
+{"id": "WebQTest-1077", "hit": 1, "base_hit": 1, "pred": "Azerbaijani language", "base_top1": "Tsakhur Language", "n_cand": 69}
+{"id": "WebQTest-1078", "hit": 1, "base_hit": 1, "pred": "English Language", "base_top1": "English Language", "n_cand": 43}
+{"id": "WebQTest-1079", "hit": 0, "base_hit": 0, "pred": "United Kingdom", "base_top1": "Harry Burton", "n_cand": 20}
+{"id": "WebQTest-1080", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1081", "hit": 0, "base_hit": 1, "pred": "Tuskegee University", "base_top1": "Iowa State University", "n_cand": 200}
+{"id": "WebQTest-1082", "hit": 1, "base_hit": 1, "pred": "Spain women's national volleyball team", "base_top1": "Obradoiro CAB", "n_cand": 40}
+{"id": "WebQTest-1083", "hit": 1, "base_hit": 1, "pred": "Honolulu", "base_top1": "Honolulu", "n_cand": 27}
+{"id": "WebQTest-1084", "hit": 1, "base_hit": 1, "pred": "Poland men's national volleyball team", "base_top1": "Stal Gorz\u00f3w Wielkopolski", "n_cand": 19}
+{"id": "WebQTest-1085", "hit": 0, "base_hit": 0, "pred": "Kevin Jonas", "base_top1": "Demi Lovato", "n_cand": 200}
+{"id": "WebQTest-1087", "hit": 1, "base_hit": 1, "pred": "The SpongeBob SquarePants Movie", "base_top1": "Lost in Translation", "n_cand": 141}
+{"id": "WebQTest-1088", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1089", "hit": 0, "base_hit": 0, "pred": "Lindsay McGrail", "base_top1": "Paul Feig", "n_cand": 200}
+{"id": "WebQTest-1090", "hit": 1, "base_hit": 1, "pred": "Chicago", "base_top1": "Chicago", "n_cand": 7}
+{"id": "WebQTest-1091", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1092", "hit": 0, "base_hit": 0, "pred": "Gollum", "base_top1": "Dr. Sigmund Freud", "n_cand": 126}
+{"id": "WebQTest-1094", "hit": 1, "base_hit": 1, "pred": "Astronomer", "base_top1": "Physicist", "n_cand": 200}
+{"id": "WebQTest-1095", "hit": 1, "base_hit": 0, "pred": "Anne Hathaway", "base_top1": "Ovid", "n_cand": 200}
+{"id": "WebQTest-1096", "hit": 1, "base_hit": 1, "pred": "Scary Movie 3", "base_top1": "Hairspray", "n_cand": 200}
+{"id": "WebQTest-1097", "hit": 1, "base_hit": 1, "pred": "Princeton University", "base_top1": "Harvard Law School", "n_cand": 23}
+{"id": "WebQTest-1098", "hit": 1, "base_hit": 1, "pred": "Classical music", "base_top1": "Classical music", "n_cand": 200}
+{"id": "WebQTest-1099", "hit": 0, "base_hit": 0, "pred": "Esporte Clube Vit\u00f3ria", "base_top1": "Esporte Clube Vit\u00f3ria", "n_cand": 8}
+{"id": "WebQTest-1100", "hit": 1, "base_hit": 1, "pred": "Jefferson Bible", "base_top1": "The Papers of Thomas Jefferson, Volume 12: August 1787 to March 1788", "n_cand": 186}
+{"id": "WebQTest-1101", "hit": 1, "base_hit": 1, "pred": "Writer", "base_top1": "Pastor", "n_cand": 200}
+{"id": "WebQTest-1102", "hit": 0, "base_hit": 0, "pred": "James Bay, Victoria", "base_top1": "Oaklands, Victoria", "n_cand": 200}
+{"id": "WebQTest-1103", "hit": 0, "base_hit": 0, "pred": "Mary Magdalene", "base_top1": "Mary Mary", "n_cand": 200}
+{"id": "WebQTest-1104", "hit": 1, "base_hit": 1, "pred": "Euro", "base_top1": "CFP franc", "n_cand": 62}
+{"id": "WebQTest-1106", "hit": 0, "base_hit": 0, "pred": "Manchester United F.C.", "base_top1": "Paris Saint-Germain F.C.", "n_cand": 33}
+{"id": "WebQTest-1107", "hit": 1, "base_hit": 1, "pred": "Garfield: The Movie", "base_top1": "Love Don't Cost a Thing", "n_cand": 103}
+{"id": "WebQTest-1108", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1109", "hit": 1, "base_hit": 1, "pred": "New York Yankees", "base_top1": "Texas Longhorns football", "n_cand": 8}
+{"id": "WebQTest-1110", "hit": 1, "base_hit": 1, "pred": "New York City", "base_top1": "New York City", "n_cand": 101}
+{"id": "WebQTest-1111", "hit": 1, "base_hit": 1, "pred": "Ch\u016bbu region", "base_top1": "Asia", "n_cand": 200}
+{"id": "WebQTest-1113", "hit": 1, "base_hit": 1, "pred": "Saint-Domingue", "base_top1": "Saint-Domingue", "n_cand": 15}
+{"id": "WebQTest-1114", "hit": 1, "base_hit": 1, "pred": "England", "base_top1": "Scotland", "n_cand": 155}
+{"id": "WebQTest-1115", "hit": 1, "base_hit": 1, "pred": "73501", "base_top1": "73505", "n_cand": 200}
+{"id": "WebQTest-1116", "hit": 1, "base_hit": 0, "pred": "Madrid", "base_top1": "Navarre", "n_cand": 196}
+{"id": "WebQTest-1117", "hit": 1, "base_hit": 1, "pred": "Liechtenstein", "base_top1": "Austria", "n_cand": 200}
+{"id": "WebQTest-1118", "hit": 0, "base_hit": 0, "pred": "1994 Major League Baseball Season", "base_top1": "1997 Major League Baseball Season", "n_cand": 38}
+{"id": "WebQTest-1119", "hit": 0, "base_hit": 0, "pred": "Colorado Technical University", "base_top1": "Colorado Springs", "n_cand": 200}
+{"id": "WebQTest-1120", "hit": 1, "base_hit": 1, "pred": "French franc", "base_top1": "French franc", "n_cand": 9}
+{"id": "WebQTest-1121", "hit": 1, "base_hit": 1, "pred": "United we stand, divided we fall", "base_top1": "United we stand, divided we fall", "n_cand": 6}
+{"id": "WebQTest-1124", "hit": 0, "base_hit": 0, "pred": "Harry Ackerman", "base_top1": "Alice Pearce", "n_cand": 162}
+{"id": "WebQTest-1125", "hit": 0, "base_hit": 1, "pred": "Astronomy", "base_top1": "Physicist", "n_cand": 200}
+{"id": "WebQTest-1126", "hit": 1, "base_hit": 0, "pred": "San Diego County", "base_top1": "United States of America", "n_cand": 200}
+{"id": "WebQTest-1127", "hit": 0, "base_hit": 1, "pred": "Barbados", "base_top1": "Canada", "n_cand": 200}
+{"id": "WebQTest-1130", "hit": 0, "base_hit": 0, "pred": "Sinterklaas", "base_top1": "John Altman", "n_cand": 200}
+{"id": "WebQTest-1131", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1132", "hit": 1, "base_hit": 1, "pred": "Respiratory failure", "base_top1": "Respiratory failure", "n_cand": 10}
+{"id": "WebQTest-1133", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1135", "hit": 1, "base_hit": 0, "pred": "Spiro Agnew", "base_top1": "Richard Nixon", "n_cand": 200}
+{"id": "WebQTest-1136", "hit": 1, "base_hit": 1, "pred": "Christianity", "base_top1": "Christianity", "n_cand": 19}
+{"id": "WebQTest-1137", "hit": 1, "base_hit": 1, "pred": "North America", "base_top1": "Illinois", "n_cand": 200}
+{"id": "WebQTest-1138", "hit": 1, "base_hit": 1, "pred": "Central America", "base_top1": "Central America", "n_cand": 93}
+{"id": "WebQTest-1142", "hit": 0, "base_hit": 1, "pred": "Gr\u00eamio Foot-Ball Porto Alegrense", "base_top1": "Clube de Regatas do Flamengo", "n_cand": 22}
+{"id": "WebQTest-1143", "hit": 0, "base_hit": 0, "pred": "Astronomer", "base_top1": "Scientist", "n_cand": 200}
+{"id": "WebQTest-1144", "hit": 0, "base_hit": 0, "pred": "Poland", "base_top1": "Germany", "n_cand": 200}
+{"id": "WebQTest-1145", "hit": 0, "base_hit": 0, "pred": "Harvard University", "base_top1": "Harvard University", "n_cand": 52}
+{"id": "WebQTest-1146", "hit": 0, "base_hit": 1, "pred": "Jack Sparrow", "base_top1": "Victor Van Dort", "n_cand": 108}
+{"id": "WebQTest-1147", "hit": 1, "base_hit": 1, "pred": "72401", "base_top1": "72401", "n_cand": 200}
+{"id": "WebQTest-1148", "hit": 0, "base_hit": 1, "pred": "Will Rogers High School", "base_top1": "University of Tulsa", "n_cand": 7}
+{"id": "WebQTest-1149", "hit": 0, "base_hit": 0, "pred": "Taylor Swift Fearless 2009 Tour", "base_top1": "Taylor Swift", "n_cand": 200}
+{"id": "WebQTest-1151", "hit": 0, "base_hit": 1, "pred": "Philadelphia", "base_top1": "London", "n_cand": 157}
+{"id": "WebQTest-1152", "hit": 1, "base_hit": 0, "pred": "William Daniels", "base_top1": "Val Kilmer", "n_cand": 10}
+{"id": "WebQTest-1153", "hit": 0, "base_hit": 0, "pred": "Kendrick Lamar", "base_top1": "DJ Khalil", "n_cand": 200}
+{"id": "WebQTest-1154", "hit": 1, "base_hit": 0, "pred": "Gary Chapman", "base_top1": "Brown Bannister", "n_cand": 67}
+{"id": "WebQTest-1155", "hit": 1, "base_hit": 1, "pred": "Honduras", "base_top1": "Costa Rica", "n_cand": 185}
+{"id": "WebQTest-1156", "hit": 0, "base_hit": 0, "pred": "Lynne Spears", "base_top1": "Lynne Spears", "n_cand": 39}
+{"id": "WebQTest-1160", "hit": 1, "base_hit": 0, "pred": "Katherine Jackson", "base_top1": "Michael Joseph Jackson, Jr.", "n_cand": 137}
+{"id": "WebQTest-1161", "hit": 1, "base_hit": 1, "pred": "Clemson University The Tiger", "base_top1": "Clemson University The Tiger", "n_cand": 3}
+{"id": "WebQTest-1163", "hit": 0, "base_hit": 0, "pred": "Atacama Desert", "base_top1": "Atacama Desert", "n_cand": 200}
+{"id": "WebQTest-1164", "hit": 0, "base_hit": 1, "pred": "Painting", "base_top1": "Impressionism", "n_cand": 200}
+{"id": "WebQTest-1166", "hit": 0, "base_hit": 0, "pred": "Iraq", "base_top1": "Ayad Allawi", "n_cand": 200}
+{"id": "WebQTest-1168", "hit": 0, "base_hit": 0, "pred": "Electric guitar", "base_top1": "Electric guitar", "n_cand": 139}
+{"id": "WebQTest-1169", "hit": 0, "base_hit": 0, "pred": "Joy Mangano", "base_top1": "Katniss Everdeen", "n_cand": 25}
+{"id": "WebQTest-1170", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1171", "hit": 0, "base_hit": 1, "pred": "Hayden Christensen", "base_top1": "James Earl Jones", "n_cand": 200}
+{"id": "WebQTest-1173", "hit": 0, "base_hit": 0, "pred": "Windsor", "base_top1": "Mount Vernon", "n_cand": 200}
+{"id": "WebQTest-1174", "hit": 1, "base_hit": 1, "pred": "Lymphoma", "base_top1": "Lymphoma", "n_cand": 53}
+{"id": "WebQTest-1175", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1176", "hit": 1, "base_hit": 1, "pred": "Eastern Time Zone", "base_top1": "Eastern Time Zone", "n_cand": 147}
+{"id": "WebQTest-1177", "hit": 0, "base_hit": 0, "pred": "San Diego", "base_top1": "California", "n_cand": 6}
+{"id": "WebQTest-1178", "hit": 1, "base_hit": 1, "pred": "East Harlem", "base_top1": "East Harlem", "n_cand": 169}
+{"id": "WebQTest-1179", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1180", "hit": 0, "base_hit": 0, "pred": "Romance novel", "base_top1": "This Lullaby (Bite)", "n_cand": 109}
+{"id": "WebQTest-1181", "hit": 1, "base_hit": 1, "pred": "Hawaii-Aleutian Time Zone", "base_top1": "Hawaii-Aleutian Time Zone", "n_cand": 63}
+{"id": "WebQTest-1183", "hit": 1, "base_hit": 1, "pred": "Westwood Village Memorial Park Cemetery", "base_top1": "Westwood Village Memorial Park Cemetery", "n_cand": 5}
+{"id": "WebQTest-1185", "hit": 0, "base_hit": 0, "pred": "Ray Bradbury", "base_top1": "John Steinbeck", "n_cand": 200}
+{"id": "WebQTest-1186", "hit": 1, "base_hit": 1, "pred": "Semi-presidential system", "base_top1": "Unitary state", "n_cand": 27}
+{"id": "WebQTest-1187", "hit": 1, "base_hit": 1, "pred": "Kiribati", "base_top1": "Tuvalu", "n_cand": 200}
+{"id": "WebQTest-1189", "hit": 0, "base_hit": 0, "pred": "Bologna", "base_top1": "Milan", "n_cand": 119}
+{"id": "WebQTest-1191", "hit": 1, "base_hit": 1, "pred": "English Language", "base_top1": "English Language", "n_cand": 28}
+{"id": "WebQTest-1192", "hit": 0, "base_hit": 0, "pred": "Highgate", "base_top1": "England", "n_cand": 31}
+{"id": "WebQTest-1194", "hit": 1, "base_hit": 1, "pred": "Portugal national football team", "base_top1": "Portugal national football team", "n_cand": 29}
+{"id": "WebQTest-1195", "hit": 1, "base_hit": 1, "pred": "Eastern Time Zone", "base_top1": "Eastern Time Zone", "n_cand": 61}
+{"id": "WebQTest-1197", "hit": 1, "base_hit": 1, "pred": "Portuguese Language", "base_top1": "Italian Language", "n_cand": 95}
+{"id": "WebQTest-1198", "hit": 0, "base_hit": 1, "pred": "Ralph Waldo Emerson", "base_top1": "William Shakespeare", "n_cand": 200}
+{"id": "WebQTest-1199", "hit": 1, "base_hit": 1, "pred": "Entrepreneur", "base_top1": "Socialite", "n_cand": 200}
+{"id": "WebQTest-1200", "hit": 0, "base_hit": 0, "pred": "North America", "base_top1": "St. Francis River", "n_cand": 200}
+{"id": "WebQTest-1201", "hit": 0, "base_hit": 0, "pred": "Kirsten Nelson", "base_top1": "Kurt Fuller", "n_cand": 95}
+{"id": "WebQTest-1203", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1204", "hit": 1, "base_hit": 1, "pred": "Four Corners", "base_top1": "Four Corners", "n_cand": 5}
+{"id": "WebQTest-1205", "hit": 1, "base_hit": 0, "pred": "Arleen Sorkin", "base_top1": "Chrissy Kiehl", "n_cand": 18}
+{"id": "WebQTest-1206", "hit": 1, "base_hit": 1, "pred": "Author", "base_top1": "Author", "n_cand": 200}
+{"id": "WebQTest-1209", "hit": 0, "base_hit": 1, "pred": "NCIS - Season 1", "base_top1": "NCIS - Season 3", "n_cand": 200}
+{"id": "WebQTest-1210", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1212", "hit": 1, "base_hit": 1, "pred": "Psychology", "base_top1": "Computer Science", "n_cand": 43}
+{"id": "WebQTest-1213", "hit": 1, "base_hit": 0, "pred": "United States of America", "base_top1": "Gary", "n_cand": 14}
+{"id": "WebQTest-1215", "hit": 1, "base_hit": 1, "pred": "Consultant", "base_top1": "Professor", "n_cand": 200}
+{"id": "WebQTest-1216", "hit": 1, "base_hit": 1, "pred": "Soviet Union", "base_top1": "Soviet Union", "n_cand": 67}
+{"id": "WebQTest-1217", "hit": 0, "base_hit": 0, "pred": "2007\u201308 NBA season", "base_top1": "2006\u201307 NBA season", "n_cand": 7}
+{"id": "WebQTest-1219", "hit": 1, "base_hit": 0, "pred": "Barbados", "base_top1": "Afro-Guyanese", "n_cand": 22}
+{"id": "WebQTest-1220", "hit": 1, "base_hit": 1, "pred": "A Burning Passion: The Margaret Mitchell Story", "base_top1": "Night Shift", "n_cand": 65}
+{"id": "WebQTest-1221", "hit": 1, "base_hit": 1, "pred": "University of Florida", "base_top1": "University of Florida", "n_cand": 200}
+{"id": "WebQTest-1223", "hit": 0, "base_hit": 1, "pred": "Jamie Draven", "base_top1": "Jamie Bell", "n_cand": 200}
+{"id": "WebQTest-1225", "hit": 1, "base_hit": 0, "pred": "Scott Disick", "base_top1": "Kim Kardashian", "n_cand": 136}
+{"id": "WebQTest-1226", "hit": 1, "base_hit": 1, "pred": "Constitutional monarchy", "base_top1": "Federal monarchy", "n_cand": 18}
+{"id": "WebQTest-1227", "hit": 1, "base_hit": 1, "pred": "Villanova Wildcats football", "base_top1": "Oakland Raiders", "n_cand": 7}
+{"id": "WebQTest-1228", "hit": 0, "base_hit": 0, "pred": "Greek alphabet", "base_top1": "Gothic alphabet", "n_cand": 7}
+{"id": "WebQTest-1229", "hit": 1, "base_hit": 1, "pred": "Eastern Time Zone", "base_top1": "Eastern Time Zone", "n_cand": 24}
+{"id": "WebQTest-1230", "hit": 1, "base_hit": 1, "pred": "Canterbury Museum, Christchurch", "base_top1": "Willowbank Wildlife Reserve, Christchurch", "n_cand": 144}
+{"id": "WebQTest-1231", "hit": 0, "base_hit": 0, "pred": "Winston-Salem", "base_top1": "Winston-Salem", "n_cand": 146}
+{"id": "WebQTest-1232", "hit": 0, "base_hit": 0, "pred": "2007 Major League Baseball season", "base_top1": "2003 Major League Baseball season", "n_cand": 21}
+{"id": "WebQTest-1233", "hit": 1, "base_hit": 1, "pred": "Blue", "base_top1": "Blue", "n_cand": 104}
+{"id": "WebQTest-1234", "hit": 0, "base_hit": 0, "pred": "Entrepreneur", "base_top1": "Entrepreneur", "n_cand": 200}
+{"id": "WebQTest-1235", "hit": 1, "base_hit": 1, "pred": "Reflecting telescope", "base_top1": "Reflecting telescope", "n_cand": 32}
+{"id": "WebQTest-1237", "hit": 1, "base_hit": 0, "pred": "Orlando Magic", "base_top1": "Los Angeles Lakers", "n_cand": 35}
+{"id": "WebQTest-1238", "hit": 0, "base_hit": 1, "pred": "Jimmy MacDonald", "base_top1": "Walt Disney", "n_cand": 200}
+{"id": "WebQTest-1239", "hit": 1, "base_hit": 1, "pred": "94521", "base_top1": "94529", "n_cand": 200}
+{"id": "WebQTest-1240", "hit": 0, "base_hit": 0, "pred": "Virginia Tech Hokies football", "base_top1": "Philadelphia Eagles", "n_cand": 61}
+{"id": "WebQTest-1241", "hit": 1, "base_hit": 0, "pred": "Columbia Lake", "base_top1": "Lake Revelstoke", "n_cand": 200}
+{"id": "WebQTest-1242", "hit": 1, "base_hit": 1, "pred": "Harry Potter and the Philosopher's Stone", "base_top1": "Harry Potter and the Half-Blood Prince", "n_cand": 200}
+{"id": "WebQTest-1244", "hit": 1, "base_hit": 1, "pred": "Writer", "base_top1": "Poet", "n_cand": 200}
+{"id": "WebQTest-1245", "hit": 1, "base_hit": 1, "pred": "Cyprus", "base_top1": "Slovakia", "n_cand": 200}
+{"id": "WebQTest-1246", "hit": 1, "base_hit": 1, "pred": "Barbadian dollar", "base_top1": "Barbadian dollar", "n_cand": 2}
+{"id": "WebQTest-1247", "hit": 1, "base_hit": 1, "pred": "Actor", "base_top1": "Author", "n_cand": 200}
+{"id": "WebQTest-1248", "hit": 1, "base_hit": 1, "pred": "Iraq", "base_top1": "Iraq", "n_cand": 200}
+{"id": "WebQTest-1249", "hit": 1, "base_hit": 1, "pred": "Yucca flower", "base_top1": "Yucca flower", "n_cand": 17}
+{"id": "WebQTest-1250", "hit": 1, "base_hit": 1, "pred": "Alexandria", "base_top1": "Alexandria", "n_cand": 9}
+{"id": "WebQTest-1251", "hit": 1, "base_hit": 1, "pred": "Germany", "base_top1": "Austria", "n_cand": 200}
+{"id": "WebQTest-1252", "hit": 0, "base_hit": 0, "pred": "David Wenham", "base_top1": "Peter Jackson", "n_cand": 200}
+{"id": "WebQTest-1254", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1255", "hit": 1, "base_hit": 1, "pred": "Cancer", "base_top1": "Cancer", "n_cand": 200}
+{"id": "WebQTest-1256", "hit": 0, "base_hit": 1, "pred": "Dallas Cowboys", "base_top1": "Buffalo Bills", "n_cand": 58}
+{"id": "WebQTest-1257", "hit": 1, "base_hit": 0, "pred": "South Carolina", "base_top1": "Denmark Technical College", "n_cand": 200}
+{"id": "WebQTest-1259", "hit": 1, "base_hit": 1, "pred": "Hills Like White Elephants", "base_top1": "After the Storm", "n_cand": 129}
+{"id": "WebQTest-1260", "hit": 1, "base_hit": 0, "pred": "Super Bowl XXXV", "base_top1": "Super Bowl XLVII", "n_cand": 19}
+{"id": "WebQTest-1261", "hit": 1, "base_hit": 1, "pred": "Passendale", "base_top1": "Passendale", "n_cand": 200}
+{"id": "WebQTest-1262", "hit": 1, "base_hit": 0, "pred": "Midwestern United States", "base_top1": "Piqua", "n_cand": 200}
+{"id": "WebQTest-1263", "hit": 1, "base_hit": 1, "pred": "Portugal national football team", "base_top1": "Portugal national football team", "n_cand": 29}
+{"id": "WebQTest-1264", "hit": 1, "base_hit": 1, "pred": "Central Time Zone", "base_top1": "Central Time Zone", "n_cand": 153}
+{"id": "WebQTest-1265", "hit": 0, "base_hit": 0, "pred": "Lawyer", "base_top1": "Politician", "n_cand": 200}
+{"id": "WebQTest-1266", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1267", "hit": 1, "base_hit": 1, "pred": "Jamaican dollar", "base_top1": "Jamaican dollar", "n_cand": 2}
+{"id": "WebQTest-1268", "hit": 1, "base_hit": 1, "pred": "Maldives", "base_top1": "Maldives", "n_cand": 200}
+{"id": "WebQTest-1269", "hit": 1, "base_hit": 1, "pred": "Boston Harbor", "base_top1": "Boston Harbor", "n_cand": 48}
+{"id": "WebQTest-1270", "hit": 1, "base_hit": 1, "pred": "Cocaine", "base_top1": "Cocaine", "n_cand": 6}
+{"id": "WebQTest-1271", "hit": 0, "base_hit": 0, "pred": "2004 NFC Championship Game", "base_top1": "2004 NFC Championship Game", "n_cand": 6}
+{"id": "WebQTest-1272", "hit": 0, "base_hit": 0, "pred": "Myanmar", "base_top1": "Bangladesh", "n_cand": 200}
+{"id": "WebQTest-1274", "hit": 1, "base_hit": 0, "pred": "Sam Houston", "base_top1": "Jim Mattox", "n_cand": 169}
+{"id": "WebQTest-1275", "hit": 1, "base_hit": 1, "pred": "Actor", "base_top1": "Actor", "n_cand": 179}
+{"id": "WebQTest-1276", "hit": 0, "base_hit": 1, "pred": "Summer Olympic Games", "base_top1": "Quadrennial", "n_cand": 4}
+{"id": "WebQTest-1277", "hit": 0, "base_hit": 1, "pred": "North America", "base_top1": "Kentucky", "n_cand": 200}
+{"id": "WebQTest-1278", "hit": 1, "base_hit": 1, "pred": "2014\u201315 Venezuelan protests", "base_top1": "Machurucuto Incident", "n_cand": 48}
+{"id": "WebQTest-1279", "hit": 1, "base_hit": 1, "pred": "Bass guitar", "base_top1": "Bass guitar", "n_cand": 101}
+{"id": "WebQTest-1280", "hit": 0, "base_hit": 0, "pred": "Woodrow Wilson", "base_top1": "Franklin D. Roosevelt", "n_cand": 200}
+{"id": "WebQTest-1281", "hit": 1, "base_hit": 1, "pred": "Philadelphia", "base_top1": "Philadelphia", "n_cand": 39}
+{"id": "WebQTest-1282", "hit": 1, "base_hit": 1, "pred": "Presidential system", "base_top1": "Constitutional republic", "n_cand": 53}
+{"id": "WebQTest-1284", "hit": 1, "base_hit": 1, "pred": "Jardin du Luxembourg", "base_top1": "Mus\u00e9e de l'Orangerie", "n_cand": 200}
+{"id": "WebQTest-1285", "hit": 0, "base_hit": 1, "pred": "Gateway City", "base_top1": "California", "n_cand": 200}
+{"id": "WebQTest-1287", "hit": 1, "base_hit": 1, "pred": "With God, all things are possible", "base_top1": "With God, all things are possible", "n_cand": 11}
+{"id": "WebQTest-1289", "hit": 1, "base_hit": 1, "pred": "Classical music", "base_top1": "Classical music", "n_cand": 126}
+{"id": "WebQTest-1291", "hit": 1, "base_hit": 1, "pred": "Robert F. Kennedy", "base_top1": "Ted Kennedy", "n_cand": 200}
+{"id": "WebQTest-1292", "hit": 1, "base_hit": 1, "pred": "Barcelona\u2013El Prat Airport", "base_top1": "Barcelona\u2013El Prat Airport", "n_cand": 20}
+{"id": "WebQTest-1293", "hit": 1, "base_hit": 1, "pred": "Indo-European languages", "base_top1": "West Germanic languages", "n_cand": 26}
+{"id": "WebQTest-1294", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1295", "hit": 0, "base_hit": 1, "pred": "Feast", "base_top1": "Stuck on You", "n_cand": 200}
+{"id": "WebQTest-1296", "hit": 0, "base_hit": 0, "pred": "Small forward", "base_top1": "Scottie Pippen", "n_cand": 63}
+{"id": "WebQTest-1297", "hit": 1, "base_hit": 1, "pred": "North America", "base_top1": "North America", "n_cand": 89}
+{"id": "WebQTest-1298", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1300", "hit": 1, "base_hit": 0, "pred": "Fulham", "base_top1": "The River Caf\u00e9", "n_cand": 46}
+{"id": "WebQTest-1301", "hit": 1, "base_hit": 1, "pred": "Sutter's Fort", "base_top1": "Sutter's Fort", "n_cand": 200}
+{"id": "WebQTest-1303", "hit": 1, "base_hit": 1, "pred": "Red Dawn", "base_top1": "One Last Ride", "n_cand": 200}
+{"id": "WebQTest-1304", "hit": 0, "base_hit": 1, "pred": "Nazism", "base_top1": "1st SS Panzer Division Leibstandarte SS Adolf Hitler", "n_cand": 72}
+{"id": "WebQTest-1305", "hit": 0, "base_hit": 0, "pred": "BAFTA Award for Best Foreign Actress", "base_top1": "BAFTA Award for Best Foreign Actress", "n_cand": 11}
+{"id": "WebQTest-1306", "hit": 1, "base_hit": 1, "pred": "Parliamentary system", "base_top1": "Theocracy", "n_cand": 19}
+{"id": "WebQTest-1307", "hit": 0, "base_hit": 0, "pred": "University of Alabama", "base_top1": "University of Alabama School of Law", "n_cand": 11}
+{"id": "WebQTest-1308", "hit": 1, "base_hit": 1, "pred": "University of Oxford", "base_top1": "University of Oxford", "n_cand": 91}
+{"id": "WebQTest-1309", "hit": 1, "base_hit": 1, "pred": "Painting", "base_top1": "Painting", "n_cand": 200}
+{"id": "WebQTest-1310", "hit": 1, "base_hit": 1, "pred": "Liverpool F.C.", "base_top1": "Liverpool F.C.", "n_cand": 10}
+{"id": "WebQTest-1311", "hit": 0, "base_hit": 1, "pred": "John Ruskin", "base_top1": "Eug\u00e8ne Viollet-le-Duc", "n_cand": 200}
+{"id": "WebQTest-1312", "hit": 0, "base_hit": 0, "pred": "Greenland", "base_top1": "Greenland", "n_cand": 4}
+{"id": "WebQTest-1313", "hit": 1, "base_hit": 0, "pred": "Zeus", "base_top1": "Demeter", "n_cand": 25}
+{"id": "WebQTest-1314", "hit": 0, "base_hit": 1, "pred": "Montmartre", "base_top1": "H\u00f4tel Ritz Paris", "n_cand": 200}
+{"id": "WebQTest-1316", "hit": 0, "base_hit": 0, "pred": "Mary Morrill", "base_top1": "Benjamin Franklin", "n_cand": 200}
+{"id": "WebQTest-1317", "hit": 0, "base_hit": 0, "pred": "Pamplona", "base_top1": "Pamplona", "n_cand": 196}
+{"id": "WebQTest-1319", "hit": 1, "base_hit": 1, "pred": "Detroit Tigers", "base_top1": "Texas Rangers", "n_cand": 27}
+{"id": "WebQTest-1320", "hit": 1, "base_hit": 1, "pred": "Miller Park", "base_top1": "Miller Park", "n_cand": 15}
+{"id": "WebQTest-1321", "hit": 1, "base_hit": 1, "pred": "Gallipoli", "base_top1": "Gallipoli", "n_cand": 200}
+{"id": "WebQTest-1322", "hit": 1, "base_hit": 1, "pred": "Mad Max: Fury Road", "base_top1": "Inception", "n_cand": 77}
+{"id": "WebQTest-1323", "hit": 1, "base_hit": 1, "pred": "Turner Field", "base_top1": "Hyatt Regency Atlanta", "n_cand": 200}
+{"id": "WebQTest-1324", "hit": 1, "base_hit": 1, "pred": "Princeton University", "base_top1": "Carnegie Mellon College of Engineering", "n_cand": 18}
+{"id": "WebQTest-1325", "hit": 1, "base_hit": 1, "pred": "Maltese Language", "base_top1": "Maltese Language", "n_cand": 4}
+{"id": "WebQTest-1326", "hit": 1, "base_hit": 1, "pred": "Mimeograph", "base_top1": "Quadruplex telegraph", "n_cand": 38}
+{"id": "WebQTest-1327", "hit": 0, "base_hit": 1, "pred": "Barranquilla", "base_top1": "Colombia", "n_cand": 9}
+{"id": "WebQTest-1328", "hit": 0, "base_hit": 0, "pred": "Lawyer", "base_top1": "Governor of Ohio", "n_cand": 200}
+{"id": "WebQTest-1329", "hit": 0, "base_hit": 0, "pred": "Martin Freeman", "base_top1": "Peter Jackson", "n_cand": 200}
+{"id": "WebQTest-1330", "hit": 0, "base_hit": 0, "pred": "Minnesota", "base_top1": "New Jersey", "n_cand": 120}
+{"id": "WebQTest-1331", "hit": 1, "base_hit": 1, "pred": "Jon Kyl", "base_top1": "Paul Fannin", "n_cand": 37}
+{"id": "WebQTest-1332", "hit": 0, "base_hit": 0, "pred": "Vietnamization", "base_top1": "Cold War", "n_cand": 200}
+{"id": "WebQTest-1333", "hit": 1, "base_hit": 1, "pred": "Ohio River", "base_top1": "Ohio River", "n_cand": 169}
+{"id": "WebQTest-1334", "hit": 0, "base_hit": 0, "pred": "Ken Mattingly", "base_top1": "Sheriff Woody", "n_cand": 132}
+{"id": "WebQTest-1335", "hit": 1, "base_hit": 1, "pred": "English Language", "base_top1": "Nzema Language", "n_cand": 69}
+{"id": "WebQTest-1336", "hit": 0, "base_hit": 0, "pred": "Capitol Hill", "base_top1": "Capitol Hill", "n_cand": 200}
+{"id": "WebQTest-1337", "hit": 1, "base_hit": 1, "pred": "Franklin stove", "base_top1": "Bifocals", "n_cand": 72}
+{"id": "WebQTest-1339", "hit": 1, "base_hit": 1, "pred": "Houston Rockets", "base_top1": "Houston Rockets", "n_cand": 8}
+{"id": "WebQTest-1340", "hit": 1, "base_hit": 1, "pred": "Canada", "base_top1": "Canada", "n_cand": 14}
+{"id": "WebQTest-1341", "hit": 1, "base_hit": 1, "pred": "Rick Santorum", "base_top1": "Matthew Quay", "n_cand": 112}
+{"id": "WebQTest-1342", "hit": 1, "base_hit": 0, "pred": "French", "base_top1": "Tahitian Language", "n_cand": 72}
+{"id": "WebQTest-1343", "hit": 1, "base_hit": 1, "pred": "Bachelor of Arts", "base_top1": "Secondary education", "n_cand": 101}
+{"id": "WebQTest-1344", "hit": 1, "base_hit": 0, "pred": "Missouri", "base_top1": "AT&T Center", "n_cand": 200}
+{"id": "WebQTest-1348", "hit": 0, "base_hit": 0, "pred": "Denver Broncos", "base_top1": "Denver Broncos", "n_cand": 61}
+{"id": "WebQTest-1350", "hit": 0, "base_hit": 0, "pred": "Athletics at the 1936 Summer Olympics \u2013 Men's 100 metres", "base_top1": "Athletics at the 1936 Summer Olympics \u2013 Men's 100 metres", "n_cand": 7}
+{"id": "WebQTest-1351", "hit": 1, "base_hit": 1, "pred": "Peruvian nuevo sol", "base_top1": "Peruvian nuevo sol", "n_cand": 4}
+{"id": "WebQTest-1353", "hit": 1, "base_hit": 1, "pred": "England", "base_top1": "Scotland", "n_cand": 154}
+{"id": "WebQTest-1354", "hit": 0, "base_hit": 0, "pred": "Ethel Marion Milne", "base_top1": "Ethel Marion Milne", "n_cand": 143}
+{"id": "WebQTest-1355", "hit": 1, "base_hit": 1, "pred": "Milton Academy", "base_top1": "Harvard University", "n_cand": 123}
+{"id": "WebQTest-1356", "hit": 1, "base_hit": 1, "pred": "Barbiturate overdose", "base_top1": "Barbiturate overdose", "n_cand": 18}
+{"id": "WebQTest-1357", "hit": 1, "base_hit": 0, "pred": "Japan", "base_top1": "Fukushima", "n_cand": 79}
+{"id": "WebQTest-1358", "hit": 1, "base_hit": 1, "pred": "Pacific Time Zone", "base_top1": "Pacific Time Zone", "n_cand": 200}
+{"id": "WebQTest-1359", "hit": 1, "base_hit": 1, "pred": "Weston Coppola Cage", "base_top1": "Kal-El Coppola Cage", "n_cand": 158}
+{"id": "WebQTest-1361", "hit": 1, "base_hit": 1, "pred": "Mexican peso", "base_top1": "Mexican peso", "n_cand": 200}
+{"id": "WebQTest-1362", "hit": 0, "base_hit": 0, "pred": "Mitt Romney", "base_top1": "Lois Frankel", "n_cand": 200}
+{"id": "WebQTest-1363", "hit": 0, "base_hit": 0, "pred": "Justin Timberlake", "base_top1": "Jessica Simpson", "n_cand": 200}
+{"id": "WebQTest-1364", "hit": 1, "base_hit": 0, "pred": "English Language", "base_top1": "Scottish English", "n_cand": 44}
+{"id": "WebQTest-1365", "hit": 0, "base_hit": 1, "pred": "Chemistry", "base_top1": "Chemist", "n_cand": 71}
+{"id": "WebQTest-1366", "hit": 0, "base_hit": 1, "pred": "Single", "base_top1": "Toes", "n_cand": 78}
+{"id": "WebQTest-1367", "hit": 1, "base_hit": 1, "pred": "United Kingdom", "base_top1": "United Kingdom", "n_cand": 83}
+{"id": "WebQTest-1368", "hit": 1, "base_hit": 1, "pred": "Samuel Gompers", "base_top1": "Samuel Gompers", "n_cand": 50}
+{"id": "WebQTest-1369", "hit": 1, "base_hit": 1, "pred": "Denver Botanic Gardens", "base_top1": "Denver Museum of Nature and Science", "n_cand": 200}
+{"id": "WebQTest-1370", "hit": 0, "base_hit": 0, "pred": "Westport, Wiltshire", "base_top1": "Derbyshire", "n_cand": 45}
+{"id": "WebQTest-1373", "hit": 1, "base_hit": 0, "pred": "Dallas", "base_top1": "Brookline", "n_cand": 120}
+{"id": "WebQTest-1374", "hit": 1, "base_hit": 1, "pred": "Parliamentary republic", "base_top1": "Unitary state", "n_cand": 28}
+{"id": "WebQTest-1376", "hit": 1, "base_hit": 0, "pred": "Qu\u00e9bec", "base_top1": "Maison Cartier", "n_cand": 200}
+{"id": "WebQTest-1378", "hit": 0, "base_hit": 0, "pred": "Eddie Arlinger", "base_top1": "Emmett Cullen", "n_cand": 34}
+{"id": "WebQTest-1379", "hit": 1, "base_hit": 1, "pred": "Priest", "base_top1": "Virtuoso", "n_cand": 164}
+{"id": "WebQTest-1380", "hit": 1, "base_hit": 1, "pred": "Inventor", "base_top1": "Inventor", "n_cand": 200}
+{"id": "WebQTest-1381", "hit": 1, "base_hit": 1, "pred": "08541", "base_top1": "08543", "n_cand": 200}
+{"id": "WebQTest-1382", "hit": 1, "base_hit": 0, "pred": "Bolivia", "base_top1": "Argentina", "n_cand": 200}
+{"id": "WebQTest-1383", "hit": 1, "base_hit": 1, "pred": "Icelandic Language", "base_top1": "Icelandic Language", "n_cand": 19}
+{"id": "WebQTest-1384", "hit": 1, "base_hit": 1, "pred": "Judaism", "base_top1": "Judaism", "n_cand": 29}
+{"id": "WebQTest-1385", "hit": 1, "base_hit": 1, "pred": "John Fox", "base_top1": "John Fox", "n_cand": 11}
+{"id": "WebQTest-1387", "hit": 1, "base_hit": 1, "pred": "Eastern Time Zone", "base_top1": "Eastern Time Zone", "n_cand": 52}
+{"id": "WebQTest-1388", "hit": 0, "base_hit": 0, "pred": "France", "base_top1": "Saint-Domingue expedition", "n_cand": 13}
+{"id": "WebQTest-1389", "hit": 1, "base_hit": 1, "pred": "Writer", "base_top1": "Poet", "n_cand": 200}
+{"id": "WebQTest-1390", "hit": 0, "base_hit": 0, "pred": "Jon Huntsman, Jr.", "base_top1": "Brian Greene", "n_cand": 49}
+{"id": "WebQTest-1392", "hit": 1, "base_hit": 1, "pred": "Indonesian Language", "base_top1": "Indonesian Language", "n_cand": 45}
+{"id": "WebQTest-1394", "hit": 0, "base_hit": 0, "pred": "John Fox", "base_top1": "Dom Capers", "n_cand": 11}
+{"id": "WebQTest-1395", "hit": 0, "base_hit": 1, "pred": "Angola", "base_top1": "Lesotho", "n_cand": 200}
+{"id": "WebQTest-1396", "hit": 0, "base_hit": 1, "pred": "Hayden Christensen", "base_top1": "James Earl Jones", "n_cand": 34}
+{"id": "WebQTest-1398", "hit": 1, "base_hit": 1, "pred": "Laughing Sinners", "base_top1": "Torch Song", "n_cand": 200}
+{"id": "WebQTest-1399", "hit": 0, "base_hit": 0, "pred": "Canada", "base_top1": "United States of America", "n_cand": 200}
+{"id": "WebQTest-1402", "hit": 0, "base_hit": 0, "pred": "Goldenrod", "base_top1": "United we stand, divided we fall", "n_cand": 6}
+{"id": "WebQTest-1403", "hit": 0, "base_hit": 0, "pred": "Stephen Harper", "base_top1": "John A. Macdonald", "n_cand": 118}
+{"id": "WebQTest-1405", "hit": 1, "base_hit": 1, "pred": "Salt Lake Temple", "base_top1": "Days of '47 Parade", "n_cand": 200}
+{"id": "WebQTest-1408", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1409", "hit": 0, "base_hit": 0, "pred": "Scottish Gaelic", "base_top1": "British Sign Language", "n_cand": 60}
+{"id": "WebQTest-1410", "hit": 1, "base_hit": 1, "pred": "Bishop", "base_top1": "Bishop", "n_cand": 150}
+{"id": "WebQTest-1414", "hit": 1, "base_hit": 1, "pred": "heart attack", "base_top1": "Parkinson's disease", "n_cand": 151}
+{"id": "WebQTest-1416", "hit": 0, "base_hit": 0, "pred": "Lawyer", "base_top1": "Politician", "n_cand": 145}
+{"id": "WebQTest-1417", "hit": 0, "base_hit": 0, "pred": "1929 Stanley Cup Finals", "base_top1": "1929 Stanley Cup Finals", "n_cand": 23}
+{"id": "WebQTest-1418", "hit": 0, "base_hit": 0, "pred": "Ellen Pompeo", "base_top1": "Ellen Pompeo", "n_cand": 4}
+{"id": "WebQTest-1419", "hit": 1, "base_hit": 0, "pred": "Girolamo Savonarola", "base_top1": "Michelangelo", "n_cand": 200}
+{"id": "WebQTest-1420", "hit": 0, "base_hit": 0, "pred": "DuPont", "base_top1": "Monsanto", "n_cand": 164}
+{"id": "WebQTest-1421", "hit": 0, "base_hit": 0, "pred": "Martin Hart", "base_top1": "Henry", "n_cand": 31}
+{"id": "WebQTest-1422", "hit": 1, "base_hit": 1, "pred": "Swedish Language", "base_top1": "Swedish Sign Language", "n_cand": 42}
+{"id": "WebQTest-1423", "hit": 1, "base_hit": 1, "pred": "English Language", "base_top1": "Nzema Language", "n_cand": 69}
+{"id": "WebQTest-1424", "hit": 1, "base_hit": 1, "pred": "Presidential system", "base_top1": "Constitutional republic", "n_cand": 16}
+{"id": "WebQTest-1425", "hit": 1, "base_hit": 1, "pred": "Stanford University", "base_top1": "Brigham Young University", "n_cand": 52}
+{"id": "WebQTest-1426", "hit": 1, "base_hit": 1, "pred": "Utrecht", "base_top1": "Utrecht", "n_cand": 153}
+{"id": "WebQTest-1427", "hit": 0, "base_hit": 1, "pred": "Martin Van Buren 1837 presidential inauguration", "base_top1": "Louis McLane", "n_cand": 80}
+{"id": "WebQTest-1428", "hit": 0, "base_hit": 1, "pred": "Mark McCorkle", "base_top1": "Will Friedle", "n_cand": 85}
+{"id": "WebQTest-1429", "hit": 1, "base_hit": 1, "pred": "New Zealand dollar", "base_top1": "New Zealand dollar", "n_cand": 6}
+{"id": "WebQTest-1432", "hit": 1, "base_hit": 1, "pred": "Wednesbury", "base_top1": "Metropolitan Borough of Solihull", "n_cand": 200}
+{"id": "WebQTest-1433", "hit": 1, "base_hit": 1, "pred": "Thomas Wolfe House", "base_top1": "Bele Chere", "n_cand": 121}
+{"id": "WebQTest-1434", "hit": 1, "base_hit": 1, "pred": "Washington Senators", "base_top1": "Chicago White Sox", "n_cand": 200}
+{"id": "WebQTest-1435", "hit": 1, "base_hit": 1, "pred": "St. Louis Rams", "base_top1": "Arizona Cardinals", "n_cand": 63}
+{"id": "WebQTest-1436", "hit": 0, "base_hit": 0, "pred": "Malaika Nowitzki", "base_top1": "Silke Nowitzki", "n_cand": 65}
+{"id": "WebQTest-1441", "hit": 0, "base_hit": 1, "pred": "Paris", "base_top1": "Madrid", "n_cand": 97}
+{"id": "WebQTest-1442", "hit": 1, "base_hit": 1, "pred": "Croatian kuna", "base_top1": "Croatian kuna", "n_cand": 2}
+{"id": "WebQTest-1443", "hit": 0, "base_hit": 0, "pred": "Seattle Mariners", "base_top1": "Seattle Mariners", "n_cand": 34}
+{"id": "WebQTest-1445", "hit": 0, "base_hit": 1, "pred": "NCIS - Season 1", "base_top1": "From the Earth to the Moon", "n_cand": 49}
+{"id": "WebQTest-1446", "hit": 0, "base_hit": 0, "pred": "perished", "base_top1": "Drug overdose", "n_cand": 52}
+{"id": "WebQTest-1447", "hit": 0, "base_hit": 0, "pred": "Hayden Christensen", "base_top1": "James Earl Jones", "n_cand": 200}
+{"id": "WebQTest-1448", "hit": 0, "base_hit": 1, "pred": "New York City", "base_top1": "Orange County", "n_cand": 23}
+{"id": "WebQTest-1449", "hit": 1, "base_hit": 1, "pred": "Writer", "base_top1": "Teacher", "n_cand": 200}
+{"id": "WebQTest-1452", "hit": 0, "base_hit": 0, "pred": "Orlando Magic", "base_top1": "Orlando Magic", "n_cand": 8}
+{"id": "WebQTest-1453", "hit": 0, "base_hit": 0, "pred": "Alanis Morissette", "base_top1": "Nick Lachey", "n_cand": 200}
+{"id": "WebQTest-1454", "hit": 0, "base_hit": 1, "pred": "New York City", "base_top1": "Bay City", "n_cand": 25}
+{"id": "WebQTest-1455", "hit": 0, "base_hit": 0, "pred": "S\u00e3o Paulo", "base_top1": "Ventania", "n_cand": 67}
+{"id": "WebQTest-1456", "hit": 0, "base_hit": 1, "pred": "Gonzaga Preparatory School", "base_top1": "Gonzaga University", "n_cand": 39}
+{"id": "WebQTest-1457", "hit": 1, "base_hit": 1, "pred": "Mexican peso", "base_top1": "Mexican peso", "n_cand": 35}
+{"id": "WebQTest-1458", "hit": 0, "base_hit": 1, "pred": "Steve Feinberg", "base_top1": "Fiat Chrysler Automobiles", "n_cand": 190}
+{"id": "WebQTest-1459", "hit": 1, "base_hit": 0, "pred": "Adventures of Huckleberry Finn", "base_top1": "Mark Twain's correspondence with Henry Huttleston Rogers, 1893-1909", "n_cand": 135}
+{"id": "WebQTest-1460", "hit": 1, "base_hit": 1, "pred": "Scientist", "base_top1": "Botanist", "n_cand": 154}
+{"id": "WebQTest-1461", "hit": 0, "base_hit": 0, "pred": "Jason Kidd", "base_top1": "Tony Slaton", "n_cand": 88}
+{"id": "WebQTest-1462", "hit": 0, "base_hit": 0, "pred": "Barack Obama", "base_top1": "Barack Obama", "n_cand": 200}
+{"id": "WebQTest-1463", "hit": 0, "base_hit": 0, "pred": "Scottish Gaelic", "base_top1": "British Sign Language", "n_cand": 60}
+{"id": "WebQTest-1464", "hit": 1, "base_hit": 1, "pred": "Gardiner Museum", "base_top1": "The Beaches", "n_cand": 200}
+{"id": "WebQTest-1465", "hit": 1, "base_hit": 1, "pred": "Constitutional republic", "base_top1": "Unitary state", "n_cand": 26}
+{"id": "WebQTest-1467", "hit": 0, "base_hit": 0, "pred": "Mary Morrill", "base_top1": "Benjamin Franklin", "n_cand": 200}
+{"id": "WebQTest-1468", "hit": 1, "base_hit": 0, "pred": "Colombo", "base_top1": "Badulla", "n_cand": 47}
+{"id": "WebQTest-1470", "hit": 1, "base_hit": 1, "pred": "Parliamentary republic", "base_top1": "Parliamentary republic", "n_cand": 22}
+{"id": "WebQTest-1471", "hit": 1, "base_hit": 1, "pred": "William Grassie", "base_top1": "Steve Ressel", "n_cand": 200}
+{"id": "WebQTest-1472", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1473", "hit": 1, "base_hit": 1, "pred": "Euro", "base_top1": "Euro", "n_cand": 12}
+{"id": "WebQTest-1475", "hit": 1, "base_hit": 1, "pred": "Guitar", "base_top1": "Guitar", "n_cand": 22}
+{"id": "WebQTest-1477", "hit": 0, "base_hit": 0, "pred": "American Idol - Season 7", "base_top1": "CMT Invitation Only", "n_cand": 47}
+{"id": "WebQTest-1478", "hit": 1, "base_hit": 0, "pred": "Stephen Breyer", "base_top1": "Aberjhani", "n_cand": 67}
+{"id": "WebQTest-1479", "hit": 0, "base_hit": 1, "pred": "Phil Mickelson", "base_top1": "Golfer", "n_cand": 19}
+{"id": "WebQTest-1480", "hit": 0, "base_hit": 0, "pred": "Pierce Brosnan", "base_top1": "Cher", "n_cand": 200}
+{"id": "WebQTest-1481", "hit": 1, "base_hit": 0, "pred": "Eugene", "base_top1": "United States of America", "n_cand": 200}
+{"id": "WebQTest-1482", "hit": 0, "base_hit": 0, "pred": "Danny Trejo", "base_top1": "Brinton Bryan", "n_cand": 54}
+{"id": "WebQTest-1483", "hit": 1, "base_hit": 1, "pred": "Representative democracy", "base_top1": "Federal republic", "n_cand": 8}
+{"id": "WebQTest-1484", "hit": 1, "base_hit": 0, "pred": "Geoffrey Chaucer", "base_top1": "William Shakespeare", "n_cand": 200}
+{"id": "WebQTest-1485", "hit": 0, "base_hit": 0, "pred": "Revaluation of the Turkish Lira", "base_top1": "Revaluation of the Turkish Lira", "n_cand": 3}
+{"id": "WebQTest-1486", "hit": 1, "base_hit": 1, "pred": "Phillips Exeter Academy", "base_top1": "Mercy College", "n_cand": 38}
+{"id": "WebQTest-1487", "hit": 0, "base_hit": 1, "pred": "University of Cambridge", "base_top1": "Reading", "n_cand": 200}
+{"id": "WebQTest-1488", "hit": 1, "base_hit": 1, "pred": "Fauvism", "base_top1": "Surrealism", "n_cand": 191}
+{"id": "WebQTest-1489", "hit": 0, "base_hit": 1, "pred": "Two-Face", "base_top1": "Lando Calrissian", "n_cand": 30}
+{"id": "WebQTest-1490", "hit": 1, "base_hit": 1, "pred": "Spanish Language", "base_top1": "Guaran\u00ed language", "n_cand": 29}
+{"id": "WebQTest-1493", "hit": 1, "base_hit": 1, "pred": "University of Reading", "base_top1": "University of Reading", "n_cand": 111}
+{"id": "WebQTest-1494", "hit": 0, "base_hit": 0, "pred": "m.0hyfpcv", "base_top1": "Tara Reid", "n_cand": 168}
+{"id": "WebQTest-1495", "hit": 1, "base_hit": 1, "pred": "Baltimore\u2013Washington International Airport", "base_top1": "Philadelphia International Airport", "n_cand": 89}
+{"id": "WebQTest-1496", "hit": 0, "base_hit": 0, "pred": "Montmartre", "base_top1": "21 Lutetia", "n_cand": 200}
+{"id": "WebQTest-1499", "hit": 0, "base_hit": 0, "pred": "Ryan Gosling", "base_top1": "Melissa McCarthy", "n_cand": 200}
+{"id": "WebQTest-1500", "hit": 0, "base_hit": 0, "pred": "Jefferson County", "base_top1": "Olympic Wilderness", "n_cand": 200}
+{"id": "WebQTest-1501", "hit": 0, "base_hit": 0, "pred": "North America", "base_top1": "Eurasia", "n_cand": 200}
+{"id": "WebQTest-1502", "hit": 1, "base_hit": 0, "pred": "New Haven", "base_top1": "Connecticut", "n_cand": 200}
+{"id": "WebQTest-1503", "hit": 1, "base_hit": 1, "pred": "New York City", "base_top1": "New York City", "n_cand": 14}
+{"id": "WebQTest-1504", "hit": 1, "base_hit": 1, "pred": "Nyang'oma Kogelo", "base_top1": "Nyang'oma Kogelo", "n_cand": 29}
+{"id": "WebQTest-1506", "hit": 1, "base_hit": 1, "pred": "Gillette Stadium", "base_top1": "Gillette Stadium", "n_cand": 29}
+{"id": "WebQTest-1507", "hit": 1, "base_hit": 1, "pred": "Novelist", "base_top1": "Novelist", "n_cand": 200}
+{"id": "WebQTest-1508", "hit": 1, "base_hit": 1, "pred": "University of Oxford", "base_top1": "Georgetown University", "n_cand": 105}
+{"id": "WebQTest-1510", "hit": 0, "base_hit": 1, "pred": "Bedlington Terrier", "base_top1": "Dog", "n_cand": 200}
+{"id": "WebQTest-1513", "hit": 1, "base_hit": 1, "pred": "Folsom Lake", "base_top1": "Sutter's Fort", "n_cand": 200}
+{"id": "WebQTest-1515", "hit": 0, "base_hit": 0, "pred": "Aquinnah Kathleen Fox", "base_top1": "Aquinnah Kathleen Fox", "n_cand": 30}
+{"id": "WebQTest-1516", "hit": 1, "base_hit": 1, "pred": "University of Michigan", "base_top1": "University of Michigan", "n_cand": 90}
+{"id": "WebQTest-1518", "hit": 1, "base_hit": 1, "pred": "Canada", "base_top1": "Canada", "n_cand": 35}
+{"id": "WebQTest-1519", "hit": 1, "base_hit": 0, "pred": "North America", "base_top1": "Charles Kirkconnell International Airport", "n_cand": 167}
+{"id": "WebQTest-1520", "hit": 1, "base_hit": 1, "pred": "Portuguese Language", "base_top1": "Italian Language", "n_cand": 95}
+{"id": "WebQTest-1522", "hit": 1, "base_hit": 1, "pred": "Atlanta Falcons", "base_top1": "Atlanta Falcons", "n_cand": 25}
+{"id": "WebQTest-1523", "hit": 1, "base_hit": 0, "pred": "Super Bowl XLIII", "base_top1": "Super Bowl XIV", "n_cand": 47}
+{"id": "WebQTest-1524", "hit": 0, "base_hit": 1, "pred": "Averroes", "base_top1": "Muhammad in Islam", "n_cand": 148}
+{"id": "WebQTest-1525", "hit": 0, "base_hit": 1, "pred": "Donald Rumsfeld", "base_top1": "United States of America", "n_cand": 145}
+{"id": "WebQTest-1526", "hit": 1, "base_hit": 1, "pred": "French", "base_top1": "Romansh language", "n_cand": 23}
+{"id": "WebQTest-1527", "hit": 1, "base_hit": 1, "pred": "Democratic Party", "base_top1": "Democratic Party", "n_cand": 22}
+{"id": "WebQTest-1528", "hit": 1, "base_hit": 1, "pred": "Percy Jackson: Sea of Monsters", "base_top1": "Gamer", "n_cand": 70}
+{"id": "WebQTest-1529", "hit": 1, "base_hit": 1, "pred": "Nicomedia", "base_top1": "Nicomedia", "n_cand": 15}
+{"id": "WebQTest-1531", "hit": 1, "base_hit": 0, "pred": "Africa", "base_top1": "Sikasso Region", "n_cand": 94}
+{"id": "WebQTest-1533", "hit": 0, "base_hit": 0, "pred": "Tatooine", "base_top1": "Tatooine", "n_cand": 22}
+{"id": "WebQTest-1534", "hit": 1, "base_hit": 0, "pred": "Tony Sparano", "base_top1": "Tom Flores", "n_cand": 12}
+{"id": "WebQTest-1535", "hit": 1, "base_hit": 1, "pred": "Redmond", "base_top1": "Redmond", "n_cand": 10}
+{"id": "WebQTest-1536", "hit": 1, "base_hit": 1, "pred": "Stanford University", "base_top1": "Stanford University", "n_cand": 80}
+{"id": "WebQTest-1537", "hit": 0, "base_hit": 0, "pred": "Bohr model", "base_top1": "Bohr", "n_cand": 60}
+{"id": "WebQTest-1538", "hit": 1, "base_hit": 1, "pred": "Holes (World Book Day 2001)", "base_top1": "Holes", "n_cand": 200}
+{"id": "WebQTest-1539", "hit": 0, "base_hit": 0, "pred": "Alanis Morissette", "base_top1": "Ryan Reynolds", "n_cand": 196}
+{"id": "WebQTest-1540", "hit": 0, "base_hit": 0, "pred": "Susan Gingrich", "base_top1": "Candace Gingrich", "n_cand": 200}
+{"id": "WebQTest-1541", "hit": 1, "base_hit": 1, "pred": "Baroque music", "base_top1": "Classical music", "n_cand": 175}
+{"id": "WebQTest-1542", "hit": 1, "base_hit": 1, "pred": "University Yale", "base_top1": "Warren Wilson College", "n_cand": 106}
+{"id": "WebQTest-1543", "hit": 1, "base_hit": 1, "pred": "Writer", "base_top1": "Writer", "n_cand": 130}
+{"id": "WebQTest-1544", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1546", "hit": 1, "base_hit": 0, "pred": "Carmel High School", "base_top1": "Pennsylvania State University - Dickinson Law", "n_cand": 11}
+{"id": "WebQTest-1547", "hit": 0, "base_hit": 0, "pred": "The George W. Bush foreign policy reader", "base_top1": "Blueprint for New Beginnings", "n_cand": 16}
+{"id": "WebQTest-1548", "hit": 1, "base_hit": 1, "pred": "Place de la Concorde", "base_top1": "Place de la Concorde", "n_cand": 9}
+{"id": "WebQTest-1550", "hit": 1, "base_hit": 0, "pred": "Queen Elizabeth The Queen Mother", "base_top1": "George VI", "n_cand": 96}
+{"id": "WebQTest-1551", "hit": 1, "base_hit": 0, "pred": "Super Bowl XLVIII", "base_top1": "2014 NFC Championship Game", "n_cand": 15}
+{"id": "WebQTest-1553", "hit": 1, "base_hit": 0, "pred": "Tehran", "base_top1": "Carpet Museum of Iran", "n_cand": 111}
+{"id": "WebQTest-1554", "hit": 1, "base_hit": 0, "pred": "Portuguese Language", "base_top1": "Italian Language", "n_cand": 95}
+{"id": "WebQTest-1555", "hit": 0, "base_hit": 0, "pred": "National Assembly", "base_top1": "Nepal", "n_cand": 200}
+{"id": "WebQTest-1556", "hit": 0, "base_hit": 1, "pred": "1969 World Series", "base_top1": "1986 World Series", "n_cand": 12}
+{"id": "WebQTest-1557", "hit": 1, "base_hit": 1, "pred": "Miami Arena", "base_top1": "BB&T Center", "n_cand": 28}
+{"id": "WebQTest-1558", "hit": 1, "base_hit": 0, "pred": "Elizabeth Huberdeau", "base_top1": "John Cena", "n_cand": 200}
+{"id": "WebQTest-1559", "hit": 1, "base_hit": 1, "pred": "Alum Rock Park", "base_top1": "Kelley Park", "n_cand": 180}
+{"id": "WebQTest-1560", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1561", "hit": 1, "base_hit": 1, "pred": "Marc Brown", "base_top1": "Marc Brown", "n_cand": 68}
+{"id": "WebQTest-1562", "hit": 0, "base_hit": 1, "pred": "Republic of Macedonia", "base_top1": "Denmark", "n_cand": 116}
+{"id": "WebQTest-1563", "hit": 1, "base_hit": 1, "pred": "United Arab Republic", "base_top1": "Sudan", "n_cand": 200}
+{"id": "WebQTest-1564", "hit": 1, "base_hit": 1, "pred": "Surgical complications", "base_top1": "Surgical complications", "n_cand": 3}
+{"id": "WebQTest-1565", "hit": 0, "base_hit": 0, "pred": "BBVA Compass Stadium", "base_top1": "BBVA Compass Stadium", "n_cand": 11}
+{"id": "WebQTest-1566", "hit": 1, "base_hit": 1, "pred": "Fender Stratocaster", "base_top1": "Fender Stratocaster", "n_cand": 3}
+{"id": "WebQTest-1567", "hit": 1, "base_hit": 1, "pred": "Pancreatic cancer", "base_top1": "Pancreatic cancer", "n_cand": 85}
+{"id": "WebQTest-1568", "hit": 1, "base_hit": 0, "pred": "Columbia University", "base_top1": "Harvard Law School", "n_cand": 98}
+{"id": "WebQTest-1569", "hit": 1, "base_hit": 1, "pred": "Jamaican dollar", "base_top1": "Jamaican dollar", "n_cand": 2}
+{"id": "WebQTest-1570", "hit": 0, "base_hit": 0, "pred": "University of Phoenix Stadium", "base_top1": "University of Phoenix Stadium", "n_cand": 38}
+{"id": "WebQTest-1571", "hit": 1, "base_hit": 0, "pred": "Newton's law of universal gravitation", "base_top1": "Newton's theorem of revolving orbits", "n_cand": 75}
+{"id": "WebQTest-1572", "hit": 1, "base_hit": 1, "pred": "Exploratorium", "base_top1": "Mus\u00e9e M\u00e9canique", "n_cand": 200}
+{"id": "WebQTest-1573", "hit": 0, "base_hit": 0, "pred": "Wassily Kandinsky", "base_top1": "Pablo Picasso", "n_cand": 200}
+{"id": "WebQTest-1574", "hit": 1, "base_hit": 1, "pred": "Eastern Time Zone", "base_top1": "Eastern Time Zone", "n_cand": 147}
+{"id": "WebQTest-1575", "hit": 0, "base_hit": 0, "pred": "Chromium", "base_top1": "Google", "n_cand": 200}
+{"id": "WebQTest-1577", "hit": 0, "base_hit": 0, "pred": "Cleveland Indians", "base_top1": "Cleveland Indians", "n_cand": 10}
+{"id": "WebQTest-1580", "hit": 1, "base_hit": 1, "pred": "Constitutional republic", "base_top1": "Constitutional republic", "n_cand": 13}
+{"id": "WebQTest-1582", "hit": 1, "base_hit": 1, "pred": "Hong Kong Time Zone", "base_top1": "Hong Kong Time Zone", "n_cand": 21}
+{"id": "WebQTest-1583", "hit": 0, "base_hit": 1, "pred": "The Twilight Saga", "base_top1": "Eclipse", "n_cand": 61}
+{"id": "WebQTest-1584", "hit": 1, "base_hit": 1, "pred": "Sarcoidosis", "base_top1": "Sarcoidosis", "n_cand": 37}
+{"id": "WebQTest-1585", "hit": 1, "base_hit": 1, "pred": "K\u014dichi Yamadera", "base_top1": "K\u014dichi Yamadera", "n_cand": 16}
+{"id": "WebQTest-1586", "hit": 0, "base_hit": 1, "pred": "Catherine of Aragon", "base_top1": "Isabella of Portugal, Queen of Castile", "n_cand": 87}
+{"id": "WebQTest-1587", "hit": 0, "base_hit": 0, "pred": "Liam Hemsworth", "base_top1": "Chris Hemsworth", "n_cand": 70}
+{"id": "WebQTest-1589", "hit": 1, "base_hit": 1, "pred": "Winnipeg", "base_top1": "Winnipeg", "n_cand": 170}
+{"id": "WebQTest-1590", "hit": 1, "base_hit": 1, "pred": "Judaism", "base_top1": "Judaism", "n_cand": 29}
+{"id": "WebQTest-1591", "hit": 1, "base_hit": 0, "pred": "Politician", "base_top1": "United States Senator", "n_cand": 117}
+{"id": "WebQTest-1592", "hit": 1, "base_hit": 1, "pred": "Heartbreaker", "base_top1": "Thought Of You", "n_cand": 154}
+{"id": "WebQTest-1593", "hit": 0, "base_hit": 1, "pred": "Thames Estuary", "base_top1": "Thames Head", "n_cand": 151}
+{"id": "WebQTest-1595", "hit": 0, "base_hit": 1, "pred": "Romance Film", "base_top1": "Eclipse", "n_cand": 150}
+{"id": "WebQTest-1596", "hit": 1, "base_hit": 0, "pred": "English Language", "base_top1": "Hindustani language", "n_cand": 38}
+{"id": "WebQTest-1597", "hit": 1, "base_hit": 1, "pred": "Sports equipment", "base_top1": "Clothing", "n_cand": 191}
+{"id": "WebQTest-1598", "hit": 0, "base_hit": 0, "pred": "Hubert Humphrey", "base_top1": "Lyndon B. Johnson", "n_cand": 200}
+{"id": "WebQTest-1599", "hit": 1, "base_hit": 1, "pred": "Pyongyang", "base_top1": "Pyongyang", "n_cand": 69}
+{"id": "WebQTest-1603", "hit": 1, "base_hit": 1, "pred": "I Ching", "base_top1": "I Ching", "n_cand": 14}
+{"id": "WebQTest-1604", "hit": 0, "base_hit": 0, "pred": "Barbados", "base_top1": "Tuvalu", "n_cand": 200}
+{"id": "WebQTest-1607", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1608", "hit": 0, "base_hit": 1, "pred": "Arabic, Sudanese Spoken Language", "base_top1": "Sa'idi Arabic", "n_cand": 28}
+{"id": "WebQTest-1609", "hit": 0, "base_hit": 0, "pred": "Harry Turtledove", "base_top1": "Jim J. Bullock", "n_cand": 86}
+{"id": "WebQTest-1610", "hit": 1, "base_hit": 0, "pred": "Nelson Rockefeller", "base_top1": "Richard Nixon", "n_cand": 200}
+{"id": "WebQTest-1611", "hit": 1, "base_hit": 1, "pred": "Armenian dram", "base_top1": "Armenian dram", "n_cand": 3}
+{"id": "WebQTest-1612", "hit": 1, "base_hit": 1, "pred": "Painting", "base_top1": "Drawing", "n_cand": 200}
+{"id": "WebQTest-1613", "hit": 1, "base_hit": 1, "pred": "Maltese Language", "base_top1": "English Language", "n_cand": 20}
+{"id": "WebQTest-1614", "hit": 1, "base_hit": 1, "pred": "Catholicism", "base_top1": "Catholicism", "n_cand": 27}
+{"id": "WebQTest-1615", "hit": 1, "base_hit": 1, "pred": "New England Patriots", "base_top1": "New England Patriots", "n_cand": 22}
+{"id": "WebQTest-1616", "hit": 1, "base_hit": 1, "pred": "Drug overdose", "base_top1": "Drug overdose", "n_cand": 21}
+{"id": "WebQTest-1617", "hit": 1, "base_hit": 0, "pred": "Copernican heliocentrism", "base_top1": "Copernicus Foundation", "n_cand": 53}
+{"id": "WebQTest-1618", "hit": 1, "base_hit": 1, "pred": "Boston Red Sox", "base_top1": "Boston Red Sox", "n_cand": 26}
+{"id": "WebQTest-1619", "hit": 0, "base_hit": 0, "pred": "Allegheny Mountains", "base_top1": "New Jersey", "n_cand": 200}
+{"id": "WebQTest-1620", "hit": 0, "base_hit": 0, "pred": "Woodrow Wilson 1917 presidential inauguration", "base_top1": "New Jersey", "n_cand": 24}
+{"id": "WebQTest-1621", "hit": 1, "base_hit": 1, "pred": "Democratic Party", "base_top1": "Democratic Party", "n_cand": 14}
+{"id": "WebQTest-1622", "hit": 1, "base_hit": 0, "pred": "Pacific Ocean", "base_top1": "Hawaii", "n_cand": 200}
+{"id": "WebQTest-1623", "hit": 1, "base_hit": 0, "pred": "Spanish Language", "base_top1": "Guaran\u00ed language", "n_cand": 29}
+{"id": "WebQTest-1624", "hit": 1, "base_hit": 1, "pred": "French", "base_top1": "French", "n_cand": 14}
+{"id": "WebQTest-1625", "hit": 1, "base_hit": 1, "pred": "Ornithopter", "base_top1": "Triple Barrel Canon", "n_cand": 24}
+{"id": "WebQTest-1626", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1627", "hit": 1, "base_hit": 1, "pred": "Malaysian ringgit", "base_top1": "Malaysian ringgit", "n_cand": 9}
+{"id": "WebQTest-1628", "hit": 1, "base_hit": 1, "pred": "Constitutional republic", "base_top1": "Federal republic", "n_cand": 80}
+{"id": "WebQTest-1629", "hit": 1, "base_hit": 1, "pred": "Dominican peso", "base_top1": "Dominican peso", "n_cand": 15}
+{"id": "WebQTest-1630", "hit": 0, "base_hit": 0, "pred": "Justin Timberlake", "base_top1": "Michael Jackson", "n_cand": 200}
+{"id": "WebQTest-1631", "hit": 1, "base_hit": 1, "pred": "Kay Bailey Hutchison", "base_top1": "John Henninger Reagan", "n_cand": 200}
+{"id": "WebQTest-1632", "hit": 1, "base_hit": 1, "pred": "Museum of London", "base_top1": "The Clink", "n_cand": 200}
+{"id": "WebQTest-1633", "hit": 0, "base_hit": 0, "pred": "Painting", "base_top1": "Gallery of the Louvre", "n_cand": 15}
+{"id": "WebQTest-1634", "hit": 1, "base_hit": 1, "pred": "Seth MacFarlane", "base_top1": "Seth MacFarlane", "n_cand": 200}
+{"id": "WebQTest-1635", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1637", "hit": 1, "base_hit": 1, "pred": "All Saints' Day", "base_top1": "Father Damien Day", "n_cand": 177}
+{"id": "WebQTest-1638", "hit": 1, "base_hit": 1, "pred": "French", "base_top1": "German Language", "n_cand": 74}
+{"id": "WebQTest-1639", "hit": 1, "base_hit": 1, "pred": "Hollywood", "base_top1": "Hollywood", "n_cand": 6}
+{"id": "WebQTest-1640", "hit": 1, "base_hit": 0, "pred": "Africa", "base_top1": "Palais de Congress", "n_cand": 86}
+{"id": "WebQTest-1641", "hit": 0, "base_hit": 0, "pred": "Drew Barrymore", "base_top1": "Nicolas Cage", "n_cand": 200}
+{"id": "WebQTest-1643", "hit": 0, "base_hit": 1, "pred": "Richard Baird", "base_top1": "Brad Dourif", "n_cand": 200}
+{"id": "WebQTest-1644", "hit": 1, "base_hit": 1, "pred": "Women's rights", "base_top1": "Women's rights", "n_cand": 200}
+{"id": "WebQTest-1646", "hit": 0, "base_hit": 0, "pred": "1980 World Series", "base_top1": "1980 World Series", "n_cand": 25}
+{"id": "WebQTest-1648", "hit": 1, "base_hit": 1, "pred": "Icelandic Language", "base_top1": "Icelandic Language", "n_cand": 19}
+{"id": "WebQTest-1649", "hit": 0, "base_hit": 0, "pred": "Cartoonist", "base_top1": "Poet", "n_cand": 127}
+{"id": "WebQTest-1650", "hit": 1, "base_hit": 1, "pred": "Feminist Majority Foundation", "base_top1": "Choice USA", "n_cand": 34}
+{"id": "WebQTest-1652", "hit": 1, "base_hit": 0, "pred": "English Language", "base_top1": "Scottish English", "n_cand": 44}
+{"id": "WebQTest-1653", "hit": 1, "base_hit": 0, "pred": "Phillips Exeter Academy", "base_top1": "Mercy College", "n_cand": 38}
+{"id": "WebQTest-1654", "hit": 0, "base_hit": 0, "pred": "Bigos", "base_top1": "Polish food", "n_cand": 23}
+{"id": "WebQTest-1655", "hit": 1, "base_hit": 0, "pred": "Raymond Craig Turner", "base_top1": "Tina Turner", "n_cand": 200}
+{"id": "WebQTest-1656", "hit": 1, "base_hit": 1, "pred": "Ornithopter", "base_top1": "Triple Barrel Canon", "n_cand": 24}
+{"id": "WebQTest-1657", "hit": 0, "base_hit": 0, "pred": "1998\u201399 NBA season", "base_top1": "1999\u20132000 NBA season", "n_cand": 32}
+{"id": "WebQTest-1658", "hit": 1, "base_hit": 1, "pred": "Republic of Macedonia", "base_top1": "Republic of Macedonia", "n_cand": 81}
+{"id": "WebQTest-1659", "hit": 1, "base_hit": 1, "pred": "94596", "base_top1": "94595", "n_cand": 200}
+{"id": "WebQTest-1661", "hit": 0, "base_hit": 1, "pred": "Matt Lanter", "base_top1": "James Earl Jones", "n_cand": 200}
+{"id": "WebQTest-1662", "hit": 1, "base_hit": 1, "pred": "Kiribati", "base_top1": "Tuvalu", "n_cand": 200}
+{"id": "WebQTest-1663", "hit": 1, "base_hit": 1, "pred": "Swing music", "base_top1": "Jazz", "n_cand": 113}
+{"id": "WebQTest-1664", "hit": 1, "base_hit": 1, "pred": "Euro", "base_top1": "Euro", "n_cand": 8}
+{"id": "WebQTest-1665", "hit": 1, "base_hit": 1, "pred": "Indo-European languages", "base_top1": "Italic languages", "n_cand": 75}
+{"id": "WebQTest-1666", "hit": 1, "base_hit": 1, "pred": "St. Peter's Basilica", "base_top1": "Vatican Museums", "n_cand": 200}
+{"id": "WebQTest-1667", "hit": 0, "base_hit": 1, "pred": "David", "base_top1": "Rehoboam", "n_cand": 116}
+{"id": "WebQTest-1668", "hit": 1, "base_hit": 1, "pred": "heart attack", "base_top1": "heart attack", "n_cand": 133}
+{"id": "WebQTest-1669", "hit": 1, "base_hit": 1, "pred": "Auburn", "base_top1": "Auburn", "n_cand": 200}
+{"id": "WebQTest-1670", "hit": 1, "base_hit": 1, "pred": "Sonia Ali", "base_top1": "Sheriff Ali", "n_cand": 10}
+{"id": "WebQTest-1671", "hit": 1, "base_hit": 1, "pred": "K\u00f6ping", "base_top1": "K\u00f6ping", "n_cand": 200}
+{"id": "WebQTest-1672", "hit": 1, "base_hit": 1, "pred": "Maasai Language", "base_top1": "Maasai Language", "n_cand": 12}
+{"id": "WebQTest-1673", "hit": 1, "base_hit": 1, "pred": "German Workers' Party", "base_top1": "German Workers' Party", "n_cand": 73}
+{"id": "WebQTest-1674", "hit": 1, "base_hit": 0, "pred": "Kim Jong-un", "base_top1": "Kim Jin-Ok", "n_cand": 200}
+{"id": "WebQTest-1675", "hit": 0, "base_hit": 1, "pred": "North America", "base_top1": "New Jersey", "n_cand": 200}
+{"id": "WebQTest-1676", "hit": 1, "base_hit": 1, "pred": "Euro", "base_top1": "Euro", "n_cand": 46}
+{"id": "WebQTest-1677", "hit": 0, "base_hit": 1, "pred": "James Chadwick", "base_top1": "Bollington", "n_cand": 200}
+{"id": "WebQTest-1678", "hit": 0, "base_hit": 0, "pred": "Spain", "base_top1": "Arsenio Linares y Pombo", "n_cand": 189}
+{"id": "WebQTest-1679", "hit": 1, "base_hit": 1, "pred": "Presidential system", "base_top1": "Constitutional republic", "n_cand": 13}
+{"id": "WebQTest-1680", "hit": 0, "base_hit": 1, "pred": "1966 World Series", "base_top1": "1983 World Series", "n_cand": 15}
+{"id": "WebQTest-1682", "hit": 0, "base_hit": 0, "pred": "Alanis Morissette", "base_top1": "Ben Stiller", "n_cand": 200}
+{"id": "WebQTest-1683", "hit": 1, "base_hit": 1, "pred": "Bokm\u00e5l", "base_top1": "Nynorsk", "n_cand": 35}
+{"id": "WebQTest-1684", "hit": 0, "base_hit": 1, "pred": "Ben Jonson", "base_top1": "Virgil", "n_cand": 65}
+{"id": "WebQTest-1685", "hit": 1, "base_hit": 1, "pred": "Boston Latin School", "base_top1": "Boston Latin School", "n_cand": 135}
+{"id": "WebQTest-1686", "hit": 0, "base_hit": 0, "pred": "Steve Smith", "base_top1": "Sandra Day O'Connor", "n_cand": 104}
+{"id": "WebQTest-1687", "hit": 0, "base_hit": 1, "pred": "Thriller", "base_top1": "She Hate Me", "n_cand": 200}
+{"id": "WebQTest-1688", "hit": 1, "base_hit": 1, "pred": "Sarcoidosis", "base_top1": "Sarcoidosis", "n_cand": 37}
+{"id": "WebQTest-1690", "hit": 1, "base_hit": 1, "pred": "Stockholm", "base_top1": "Stockholm", "n_cand": 11}
+{"id": "WebQTest-1691", "hit": 1, "base_hit": 1, "pred": "Central Time Zone", "base_top1": "Central Time Zone", "n_cand": 56}
+{"id": "WebQTest-1694", "hit": 1, "base_hit": 0, "pred": "Anne Hathaway", "base_top1": "Ovid", "n_cand": 72}
+{"id": "WebQTest-1695", "hit": 0, "base_hit": 0, "pred": "Franklin D. Roosevelt", "base_top1": "Franklin D. Roosevelt", "n_cand": 200}
+{"id": "WebQTest-1696", "hit": 1, "base_hit": 1, "pred": "Explorer", "base_top1": "Explorer", "n_cand": 200}
+{"id": "WebQTest-1698", "hit": 1, "base_hit": 1, "pred": "Thailand", "base_top1": "Thailand", "n_cand": 200}
+{"id": "WebQTest-1699", "hit": 1, "base_hit": 1, "pred": "William Shatner", "base_top1": "William Shatner", "n_cand": 28}
+{"id": "WebQTest-1700", "hit": 1, "base_hit": 1, "pred": "North America", "base_top1": "Cascade Range", "n_cand": 200}
+{"id": "WebQTest-1701", "hit": 1, "base_hit": 1, "pred": "Ramsey County", "base_top1": "Ramsey County", "n_cand": 200}
+{"id": "WebQTest-1702", "hit": 1, "base_hit": 0, "pred": "Edward VI of England", "base_top1": "Elizabeth of York", "n_cand": 200}
+{"id": "WebQTest-1705", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1706", "hit": 1, "base_hit": 1, "pred": "Traitor", "base_top1": "Traitor", "n_cand": 2}
+{"id": "WebQTest-1707", "hit": 0, "base_hit": 0, "pred": "Peter Wunstorf", "base_top1": "Tom Welling", "n_cand": 200}
+{"id": "WebQTest-1708", "hit": 1, "base_hit": 0, "pred": "Blue", "base_top1": "Dallas Cowboys", "n_cand": 200}
+{"id": "WebQTest-1710", "hit": 0, "base_hit": 1, "pred": "Czechoslovak koruna", "base_top1": "Czech koruna", "n_cand": 5}
+{"id": "WebQTest-1711", "hit": 1, "base_hit": 1, "pred": "2014 Stanley Cup Finals", "base_top1": "2014 Stanley Cup Finals", "n_cand": 12}
+{"id": "WebQTest-1712", "hit": 1, "base_hit": 1, "pred": "University of Southern California", "base_top1": "University of Southern California", "n_cand": 12}
+{"id": "WebQTest-1713", "hit": 1, "base_hit": 1, "pred": "Smallpox", "base_top1": "Smallpox", "n_cand": 39}
+{"id": "WebQTest-1714", "hit": 1, "base_hit": 1, "pred": "Alain Vigneault", "base_top1": "John Tortorella", "n_cand": 17}
+{"id": "WebQTest-1715", "hit": 0, "base_hit": 0, "pred": "Perelandra", "base_top1": "The Silver Chair", "n_cand": 60}
+{"id": "WebQTest-1716", "hit": 1, "base_hit": 1, "pred": "Dominican Republic", "base_top1": "Dominican Republic", "n_cand": 166}
+{"id": "WebQTest-1719", "hit": 0, "base_hit": 0, "pred": "Reagan Family", "base_top1": "Alice Faye", "n_cand": 189}
+{"id": "WebQTest-1721", "hit": 1, "base_hit": 1, "pred": "Quechuan languages", "base_top1": "Puquina Language", "n_cand": 29}
+{"id": "WebQTest-1723", "hit": 1, "base_hit": 1, "pred": "England", "base_top1": "Tuvalu", "n_cand": 200}
+{"id": "WebQTest-1724", "hit": 1, "base_hit": 0, "pred": "1997\u201398 FA Cup", "base_top1": "2007 Emirates Cup", "n_cand": 79}
+{"id": "WebQTest-1725", "hit": 1, "base_hit": 1, "pred": "Mountain Time Zone", "base_top1": "Mountain Time Zone", "n_cand": 52}
+{"id": "WebQTest-1726", "hit": 1, "base_hit": 0, "pred": "United States of America", "base_top1": "Spring Point Ledge Light Station", "n_cand": 104}
+{"id": "WebQTest-1727", "hit": 1, "base_hit": 0, "pred": "Guinea", "base_top1": "French Polynesia", "n_cand": 200}
+{"id": "WebQTest-1728", "hit": 1, "base_hit": 1, "pred": "Astrologer", "base_top1": "Astrologer", "n_cand": 179}
+{"id": "WebQTest-1729", "hit": 0, "base_hit": 0, "pred": "Anne Boleyn", "base_top1": "Henry VIII of England", "n_cand": 148}
+{"id": "WebQTest-1730", "hit": 0, "base_hit": 1, "pred": "Iguazu River", "base_top1": "South America", "n_cand": 175}
+{"id": "WebQTest-1731", "hit": 1, "base_hit": 0, "pred": "Richard Nixon", "base_top1": "Andrew Johnson", "n_cand": 200}
+{"id": "WebQTest-1732", "hit": 1, "base_hit": 1, "pred": "University of W\u00fcrzburg", "base_top1": "University of Bonn", "n_cand": 200}
+{"id": "WebQTest-1733", "hit": 0, "base_hit": 0, "pred": "John Ruskin", "base_top1": "Frank Lloyd Wright", "n_cand": 200}
+{"id": "WebQTest-1734", "hit": 1, "base_hit": 1, "pred": "1994 NBA Finals", "base_top1": "1994 NBA Finals", "n_cand": 9}
+{"id": "WebQTest-1735", "hit": 0, "base_hit": 0, "pred": "Siberia", "base_top1": "Kaliningrad Oblast", "n_cand": 200}
+{"id": "WebQTest-1736", "hit": 1, "base_hit": 0, "pred": "Europe", "base_top1": "County of Bentheim", "n_cand": 72}
+{"id": "WebQTest-1737", "hit": 1, "base_hit": 1, "pred": "The Hunger Games: Catching Fire", "base_top1": "The Hunger Games", "n_cand": 21}
+{"id": "WebQTest-1738", "hit": 0, "base_hit": 0, "pred": "Eric Freiwald", "base_top1": "Elizabeth Hendrickson", "n_cand": 200}
+{"id": "WebQTest-1739", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1740", "hit": 0, "base_hit": 0, "pred": "Gavin Rossdale", "base_top1": "Sam B. Lorn", "n_cand": 200}
+{"id": "WebQTest-1741", "hit": 0, "base_hit": 1, "pred": "San Francisco", "base_top1": "Charlotte", "n_cand": 83}
+{"id": "WebQTest-1742", "hit": 1, "base_hit": 1, "pred": "Parliamentary system", "base_top1": "Constitutional monarchy", "n_cand": 39}
+{"id": "WebQTest-1744", "hit": 0, "base_hit": 0, "pred": "Cincinnati Reds", "base_top1": "Cincinnati Reds", "n_cand": 14}
+{"id": "WebQTest-1746", "hit": 1, "base_hit": 0, "pred": "Africa", "base_top1": "Ruvubu National Park", "n_cand": 200}
+{"id": "WebQTest-1748", "hit": 1, "base_hit": 0, "pred": "Niger", "base_top1": "Benin", "n_cand": 200}
+{"id": "WebQTest-1750", "hit": 1, "base_hit": 1, "pred": "Janesville", "base_top1": "Janesville", "n_cand": 136}
+{"id": "WebQTest-1751", "hit": 1, "base_hit": 0, "pred": "Wolfville", "base_top1": "Nova Scotia", "n_cand": 125}
+{"id": "WebQTest-1752", "hit": 1, "base_hit": 1, "pred": "Writer", "base_top1": "Poet", "n_cand": 171}
+{"id": "WebQTest-1753", "hit": 1, "base_hit": 1, "pred": "Canada", "base_top1": "Canada", "n_cand": 84}
+{"id": "WebQTest-1754", "hit": 1, "base_hit": 0, "pred": "Persian Language", "base_top1": "Qashqa'i Language", "n_cand": 27}
+{"id": "WebQTest-1755", "hit": 1, "base_hit": 1, "pred": "Ypres", "base_top1": "Ypres", "n_cand": 200}
+{"id": "WebQTest-1756", "hit": 1, "base_hit": 0, "pred": "Spanish Language", "base_top1": "Occitan language", "n_cand": 35}
+{"id": "WebQTest-1757", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1758", "hit": 1, "base_hit": 1, "pred": "South Africa", "base_top1": "Transkei", "n_cand": 64}
+{"id": "WebQTest-1759", "hit": 0, "base_hit": 0, "pred": "Kentucky", "base_top1": "Florida", "n_cand": 200}
+{"id": "WebQTest-1760", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1761", "hit": 0, "base_hit": 0, "pred": "Anne Boleyn", "base_top1": "Henry VIII of England", "n_cand": 200}
+{"id": "WebQTest-1763", "hit": 1, "base_hit": 0, "pred": "Dave McKay", "base_top1": "m.0514q15", "n_cand": 11}
+{"id": "WebQTest-1764", "hit": 0, "base_hit": 0, "pred": "Ratnagiri district", "base_top1": "Ratnagiri district", "n_cand": 75}
+{"id": "WebQTest-1765", "hit": 0, "base_hit": 0, "pred": "Eastern Anatolia Region", "base_top1": "Tokat Province", "n_cand": 107}
+{"id": "WebQTest-1766", "hit": 1, "base_hit": 1, "pred": "Azerbaijani language", "base_top1": "Tsakhur Language", "n_cand": 65}
+{"id": "WebQTest-1767", "hit": 1, "base_hit": 1, "pred": "Martin Luther King, Jr. National Historic Site", "base_top1": "Martin Luther King, Jr. National Historic Site", "n_cand": 18}
+{"id": "WebQTest-1768", "hit": 1, "base_hit": 0, "pred": "Spanish Language", "base_top1": "Guaran\u00ed language", "n_cand": 29}
+{"id": "WebQTest-1769", "hit": 0, "base_hit": 0, "pred": "Haverfordwest", "base_top1": "Aberystwyth", "n_cand": 200}
+{"id": "WebQTest-1770", "hit": 1, "base_hit": 1, "pred": "Spain", "base_top1": "Spain", "n_cand": 19}
+{"id": "WebQTest-1771", "hit": 1, "base_hit": 1, "pred": "Monotheism", "base_top1": "Monotheism", "n_cand": 44}
+{"id": "WebQTest-1772", "hit": 0, "base_hit": 0, "pred": "Felipe VI of Spain", "base_top1": "P\u00e1nfilo de Narv\u00e1ez", "n_cand": 120}
+{"id": "WebQTest-1773", "hit": 0, "base_hit": 0, "pred": "Anaxandridas II", "base_top1": "Male", "n_cand": 133}
+{"id": "WebQTest-1774", "hit": 0, "base_hit": 0, "pred": "Gwyneth Paltrow", "base_top1": "Judi Dench", "n_cand": 200}
+{"id": "WebQTest-1775", "hit": 1, "base_hit": 1, "pred": "Spanish Language", "base_top1": "Catalan language", "n_cand": 35}
+{"id": "WebQTest-1776", "hit": 0, "base_hit": 0, "pred": "Sahara", "base_top1": "Hoggar Mountains", "n_cand": 200}
+{"id": "WebQTest-1777", "hit": 0, "base_hit": 1, "pred": "Barbados", "base_top1": "Monica Braithwaite", "n_cand": 19}
+{"id": "WebQTest-1779", "hit": 0, "base_hit": 0, "pred": "Theodore Roosevelt 1905 presidential inauguration", "base_top1": "Theodore Roosevelt", "n_cand": 200}
+{"id": "WebQTest-1780", "hit": 1, "base_hit": 1, "pred": "Baltimore Ravens", "base_top1": "Baltimore Ravens", "n_cand": 41}
+{"id": "WebQTest-1781", "hit": 0, "base_hit": 0, "pred": "Sam Harris", "base_top1": "Albert Einstein", "n_cand": 200}
+{"id": "WebQTest-1782", "hit": 0, "base_hit": 0, "pred": "Cairo", "base_top1": "Egypt", "n_cand": 200}
+{"id": "WebQTest-1784", "hit": 1, "base_hit": 1, "pred": "Addis Ababa", "base_top1": "Addis Ababa", "n_cand": 3}
+{"id": "WebQTest-1785", "hit": 1, "base_hit": 1, "pred": "Raid on Entebbe", "base_top1": "Tuff Turf", "n_cand": 26}
+{"id": "WebQTest-1788", "hit": 0, "base_hit": 1, "pred": "Painting", "base_top1": "Modern art", "n_cand": 200}
+{"id": "WebQTest-1789", "hit": 0, "base_hit": 0, "pred": "Criminal defense lawyer", "base_top1": "Lawyer", "n_cand": 200}
+{"id": "WebQTest-1790", "hit": 1, "base_hit": 1, "pred": "Oakland", "base_top1": "Oakland", "n_cand": 200}
+{"id": "WebQTest-1791", "hit": 0, "base_hit": 0, "pred": "Johannes Gutenberg", "base_top1": "Johannes Gutenberg", "n_cand": 57}
+{"id": "WebQTest-1792", "hit": 0, "base_hit": 0, "pred": "Bilston", "base_top1": "Bilston", "n_cand": 200}
+{"id": "WebQTest-1793", "hit": 1, "base_hit": 1, "pred": "Brazil women's national football team", "base_top1": "Brazil women's national football team", "n_cand": 7}
+{"id": "WebQTest-1794", "hit": 1, "base_hit": 1, "pred": "Detroit", "base_top1": "Detroit", "n_cand": 118}
+{"id": "WebQTest-1795", "hit": 1, "base_hit": 0, "pred": "Summer Rose Terry", "base_top1": "John Terry", "n_cand": 41}
+{"id": "WebQTest-1796", "hit": 0, "base_hit": 1, "pred": "Jermaine Jackson", "base_top1": "Gary", "n_cand": 14}
+{"id": "WebQTest-1797", "hit": 1, "base_hit": 0, "pred": "Ulysses S. Grant", "base_top1": "Mississippi", "n_cand": 200}
+{"id": "WebQTest-1799", "hit": 0, "base_hit": 0, "pred": "Horror fiction", "base_top1": "Les aventures de Tchitchikov", "n_cand": 183}
+{"id": "WebQTest-1800", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1801", "hit": 1, "base_hit": 1, "pred": "Ian Michael Smith", "base_top1": "Ian Michael Smith", "n_cand": 7}
+{"id": "WebQTest-1802", "hit": 1, "base_hit": 1, "pred": "Mountain Time Zone", "base_top1": "Pacific Time Zone", "n_cand": 87}
+{"id": "WebQTest-1803", "hit": 0, "base_hit": 0, "pred": "Buick", "base_top1": "LaSalle", "n_cand": 200}
+{"id": "WebQTest-1804", "hit": 1, "base_hit": 1, "pred": "Scottish Gaelic", "base_top1": "Scottish Gaelic", "n_cand": 60}
+{"id": "WebQTest-1805", "hit": 1, "base_hit": 1, "pred": "Jamaican Creole English Language", "base_top1": "Jamaican Creole English Language", "n_cand": 6}
+{"id": "WebQTest-1806", "hit": 1, "base_hit": 1, "pred": "Power forward", "base_top1": "Small forward", "n_cand": 20}
+{"id": "WebQTest-1807", "hit": 1, "base_hit": 1, "pred": "Edmonton Oilers", "base_top1": "Edmonton Oilers", "n_cand": 4}
+{"id": "WebQTest-1808", "hit": 0, "base_hit": 0, "pred": "Alberto Fujimori", "base_top1": "Juan Jim\u00e9nez Mayor", "n_cand": 140}
+{"id": "WebQTest-1809", "hit": 0, "base_hit": 0, "pred": "Pedal steel guitar", "base_top1": "Pedal steel guitar", "n_cand": 156}
+{"id": "WebQTest-1810", "hit": 1, "base_hit": 1, "pred": "Painting", "base_top1": "Drawing", "n_cand": 84}
+{"id": "WebQTest-1811", "hit": 1, "base_hit": 0, "pred": "Cory Booker", "base_top1": "Mahlon Dickerson", "n_cand": 85}
+{"id": "WebQTest-1812", "hit": 0, "base_hit": 1, "pred": "Barbados", "base_top1": "Saint Michael Parish", "n_cand": 11}
+{"id": "WebQTest-1813", "hit": 1, "base_hit": 1, "pred": "Argentina national football team", "base_top1": "Argentina national football team", "n_cand": 33}
+{"id": "WebQTest-1815", "hit": 1, "base_hit": 1, "pred": "University of Phoenix", "base_top1": "University of Phoenix", "n_cand": 6}
+{"id": "WebQTest-1817", "hit": 1, "base_hit": 1, "pred": "Exeter College, Oxford", "base_top1": "University of Oxford", "n_cand": 94}
+{"id": "WebQTest-1818", "hit": 1, "base_hit": 0, "pred": "Missouri", "base_top1": "United States of America", "n_cand": 84}
+{"id": "WebQTest-1819", "hit": 1, "base_hit": 1, "pred": "Catholicism", "base_top1": "Catholicism", "n_cand": 15}
+{"id": "WebQTest-1821", "hit": 1, "base_hit": 1, "pred": "Chile", "base_top1": "Cuba", "n_cand": 200}
+{"id": "WebQTest-1822", "hit": 0, "base_hit": 1, "pred": "Russ Feingold", "base_top1": "Charles Ryan", "n_cand": 35}
+{"id": "WebQTest-1823", "hit": 1, "base_hit": 1, "pred": "Federal republic", "base_top1": "Parliamentary system", "n_cand": 28}
+{"id": "WebQTest-1824", "hit": 1, "base_hit": 1, "pred": "Euro", "base_top1": "Euro", "n_cand": 39}
+{"id": "WebQTest-1825", "hit": 1, "base_hit": 1, "pred": "The autobiography of Lincoln Steffens", "base_top1": "The Least Of These", "n_cand": 20}
+{"id": "WebQTest-1826", "hit": 1, "base_hit": 1, "pred": "Uppsala University", "base_top1": "Uppsala University", "n_cand": 11}
+{"id": "WebQTest-1827", "hit": 1, "base_hit": 1, "pred": "Madison Square Garden", "base_top1": "UAE Healthy Kidney 10K", "n_cand": 200}
+{"id": "WebQTest-1828", "hit": 1, "base_hit": 1, "pred": "Euro", "base_top1": "CFP franc", "n_cand": 50}
+{"id": "WebQTest-1829", "hit": 1, "base_hit": 1, "pred": "Protestantism", "base_top1": "Presbyterianism", "n_cand": 41}
+{"id": "WebQTest-1830", "hit": 1, "base_hit": 1, "pred": "Spanish Language", "base_top1": "Nukak language", "n_cand": 126}
+{"id": "WebQTest-1833", "hit": 1, "base_hit": 1, "pred": "Federal republic", "base_top1": "Constitutional republic", "n_cand": 4}
+{"id": "WebQTest-1835", "hit": 0, "base_hit": 1, "pred": "Austria-Hungary", "base_top1": "Brno", "n_cand": 181}
+{"id": "WebQTest-1836", "hit": 1, "base_hit": 1, "pred": "Mansfield", "base_top1": "Burr Oak", "n_cand": 96}
+{"id": "WebQTest-1838", "hit": 1, "base_hit": 1, "pred": "Germany men's national volleyball team", "base_top1": "BG G\u00f6ttingen", "n_cand": 58}
+{"id": "WebQTest-1839", "hit": 1, "base_hit": 1, "pred": "Central Time Zone", "base_top1": "Central Time Zone", "n_cand": 69}
+{"id": "WebQTest-1840", "hit": 1, "base_hit": 1, "pred": "Bokm\u00e5l", "base_top1": "Saami, South Language", "n_cand": 35}
+{"id": "WebQTest-1842", "hit": 1, "base_hit": 1, "pred": "Singapore dollar", "base_top1": "Singapore dollar", "n_cand": 3}
+{"id": "WebQTest-1843", "hit": 1, "base_hit": 1, "pred": "English Language", "base_top1": "English Language", "n_cand": 200}
+{"id": "WebQTest-1844", "hit": 0, "base_hit": 0, "pred": "Michael Wincott", "base_top1": "Pen Densham", "n_cand": 200}
+{"id": "WebQTest-1845", "hit": 1, "base_hit": 1, "pred": "Mountain Time Zone", "base_top1": "Mountain Time Zone", "n_cand": 98}
+{"id": "WebQTest-1847", "hit": 1, "base_hit": 1, "pred": "Asia", "base_top1": "Asia", "n_cand": 200}
+{"id": "WebQTest-1848", "hit": 1, "base_hit": 0, "pred": "Trumpet", "base_top1": "Louis Armstrong", "n_cand": 200}
+{"id": "WebQTest-1849", "hit": 0, "base_hit": 0, "pred": "Alice McKinley", "base_top1": "Camille Gage", "n_cand": 21}
+{"id": "WebQTest-1850", "hit": 1, "base_hit": 1, "pred": "Catholicism", "base_top1": "Catholicism", "n_cand": 20}
+{"id": "WebQTest-1851", "hit": 1, "base_hit": 1, "pred": "Libya", "base_top1": "Libya", "n_cand": 200}
+{"id": "WebQTest-1853", "hit": 1, "base_hit": 1, "pred": "Author", "base_top1": "Radio personality", "n_cand": 200}
+{"id": "WebQTest-1854", "hit": 1, "base_hit": 1, "pred": "Alex Borstein", "base_top1": "Alex Borstein", "n_cand": 18}
+{"id": "WebQTest-1855", "hit": 1, "base_hit": 1, "pred": "Paris Orly Airport", "base_top1": "Paris Orly Airport", "n_cand": 200}
+{"id": "WebQTest-1857", "hit": 0, "base_hit": 0, "pred": "Greatest Hits", "base_top1": "Coffret 4 CD", "n_cand": 200}
+{"id": "WebQTest-1858", "hit": 1, "base_hit": 1, "pred": "Nashville", "base_top1": "Nashville", "n_cand": 21}
+{"id": "WebQTest-1860", "hit": 1, "base_hit": 1, "pred": "Europa", "base_top1": "Io", "n_cand": 58}
+{"id": "WebQTest-1861", "hit": 1, "base_hit": 1, "pred": "Absolute monarchy", "base_top1": "Unitary state", "n_cand": 23}
+{"id": "WebQTest-1864", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1865", "hit": 1, "base_hit": 1, "pred": "Carpentry", "base_top1": "Carpentry", "n_cand": 117}
+{"id": "WebQTest-1866", "hit": 0, "base_hit": 0, "pred": "Staten Island", "base_top1": "Little Italy", "n_cand": 200}
+{"id": "WebQTest-1868", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1870", "hit": 0, "base_hit": 1, "pred": "Adventure Film", "base_top1": "Americana", "n_cand": 139}
+{"id": "WebQTest-1871", "hit": 0, "base_hit": 0, "pred": "Stanley Cup", "base_top1": "2001 Stanley Cup Finals", "n_cand": 122}
+{"id": "WebQTest-1873", "hit": 0, "base_hit": 0, "pred": "Southeast Asia", "base_top1": "Singapore", "n_cand": 200}
+{"id": "WebQTest-1874", "hit": 1, "base_hit": 0, "pred": "Angola", "base_top1": "Portugal", "n_cand": 200}
+{"id": "WebQTest-1875", "hit": 1, "base_hit": 1, "pred": "Federal republic", "base_top1": "Constitutional republic", "n_cand": 4}
+{"id": "WebQTest-1876", "hit": 1, "base_hit": 1, "pred": "Akkadian language", "base_top1": "Akkadian language", "n_cand": 56}
+{"id": "WebQTest-1877", "hit": 0, "base_hit": 0, "pred": "Painting", "base_top1": "Painting", "n_cand": 200}
+{"id": "WebQTest-1878", "hit": 1, "base_hit": 1, "pred": "Presidential system", "base_top1": "Constitutional republic", "n_cand": 13}
+{"id": "WebQTest-1879", "hit": 1, "base_hit": 1, "pred": "Cuban peso", "base_top1": "Cuban peso", "n_cand": 4}
+{"id": "WebQTest-1880", "hit": 0, "base_hit": 1, "pred": "Abraham Lincoln", "base_top1": "Bernard B. Wolfe", "n_cand": 25}
+{"id": "WebQTest-1881", "hit": 1, "base_hit": 1, "pred": "Central European Time Zone", "base_top1": "Central European Time Zone", "n_cand": 48}
+{"id": "WebQTest-1882", "hit": 0, "base_hit": 0, "pred": "President of the United States", "base_top1": "President of the United States", "n_cand": 9}
+{"id": "WebQTest-1883", "hit": 0, "base_hit": 0, "pred": "Greenwich Village", "base_top1": "California", "n_cand": 61}
+{"id": "WebQTest-1884", "hit": 1, "base_hit": 1, "pred": "Bachelor of Arts", "base_top1": "Juris Doctor", "n_cand": 90}
+{"id": "WebQTest-1885", "hit": 0, "base_hit": 1, "pred": "Deity", "base_top1": "Hinduism", "n_cand": 200}
+{"id": "WebQTest-1886", "hit": 1, "base_hit": 1, "pred": "Franklin stove", "base_top1": "Bifocals", "n_cand": 72}
+{"id": "WebQTest-1887", "hit": 1, "base_hit": 1, "pred": "Swiss franc", "base_top1": "Swiss franc", "n_cand": 7}
+{"id": "WebQTest-1888", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1889", "hit": 1, "base_hit": 0, "pred": "Al Gore", "base_top1": "Bill Clinton", "n_cand": 200}
+{"id": "WebQTest-1890", "hit": 1, "base_hit": 1, "pred": "Symphonic poems", "base_top1": "Rhapsodie espagnole", "n_cand": 97}
+{"id": "WebQTest-1891", "hit": 1, "base_hit": 1, "pred": "Manchuria", "base_top1": "Korean Peninsula", "n_cand": 200}
+{"id": "WebQTest-1892", "hit": 1, "base_hit": 1, "pred": "2014 Stanley Cup Finals", "base_top1": "2014 Stanley Cup Finals", "n_cand": 12}
+{"id": "WebQTest-1893", "hit": 1, "base_hit": 1, "pred": "Egyptian pound", "base_top1": "Egyptian pound", "n_cand": 2}
+{"id": "WebQTest-1894", "hit": 1, "base_hit": 1, "pred": "Brooklyn Dodgers", "base_top1": "Brooklyn Dodgers", "n_cand": 15}
+{"id": "WebQTest-1895", "hit": 1, "base_hit": 1, "pred": "Gulf of Saint Lawrence", "base_top1": "Gulf of Saint Lawrence", "n_cand": 17}
+{"id": "WebQTest-1896", "hit": 1, "base_hit": 1, "pred": "Presidential system", "base_top1": "Constitutional republic", "n_cand": 13}
+{"id": "WebQTest-1897", "hit": 1, "base_hit": 0, "pred": "Adella", "base_top1": "Ariel", "n_cand": 75}
+{"id": "WebQTest-1898", "hit": 1, "base_hit": 1, "pred": "Peter Griffin", "base_top1": "Dr. Elmer Hartman", "n_cand": 142}
+{"id": "WebQTest-1899", "hit": 0, "base_hit": 0, "pred": "Ida McKinley", "base_top1": "William McKinley", "n_cand": 94}
+{"id": "WebQTest-1900", "hit": 0, "base_hit": 1, "pred": "Hayden Christensen", "base_top1": "James Earl Jones", "n_cand": 200}
+{"id": "WebQTest-1901", "hit": 1, "base_hit": 1, "pred": "State University of New York at Cortland", "base_top1": "State University of New York at Cortland", "n_cand": 18}
+{"id": "WebQTest-1902", "hit": 0, "base_hit": 0, "pred": "20th century", "base_top1": "World War I", "n_cand": 19}
+{"id": "WebQTest-1904", "hit": 1, "base_hit": 1, "pred": "Turner Field", "base_top1": "Hyatt Regency Atlanta", "n_cand": 200}
+{"id": "WebQTest-1905", "hit": 1, "base_hit": 1, "pred": "Poland", "base_top1": "Poland", "n_cand": 79}
+{"id": "WebQTest-1907", "hit": 1, "base_hit": 1, "pred": "Dominican peso", "base_top1": "Dominican peso", "n_cand": 15}
+{"id": "WebQTest-1909", "hit": 1, "base_hit": 1, "pred": "Croatian language", "base_top1": "Rusyn Language", "n_cand": 48}
+{"id": "WebQTest-1910", "hit": 1, "base_hit": 1, "pred": "Stratford-upon-Avon", "base_top1": "Stratford-upon-Avon", "n_cand": 55}
+{"id": "WebQTest-1911", "hit": 1, "base_hit": 1, "pred": "Princeton University", "base_top1": "Princeton University", "n_cand": 106}
+{"id": "WebQTest-1912", "hit": 1, "base_hit": 1, "pred": "heart attack", "base_top1": "Pancreatic cancer", "n_cand": 22}
+{"id": "WebQTest-1913", "hit": 1, "base_hit": 1, "pred": "USC Marshall School of Business", "base_top1": "USC Marshall School of Business", "n_cand": 60}
+{"id": "WebQTest-1914", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1915", "hit": 0, "base_hit": 1, "pred": "University of Missouri", "base_top1": "University of Missouri\u2013Kansas City", "n_cand": 200}
+{"id": "WebQTest-1916", "hit": 1, "base_hit": 0, "pred": "Oneida County", "base_top1": "Rutger-Steuben Park Historic District", "n_cand": 128}
+{"id": "WebQTest-1917", "hit": 1, "base_hit": 1, "pred": "Difference engine", "base_top1": "Difference engine", "n_cand": 19}
+{"id": "WebQTest-1919", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1920", "hit": 1, "base_hit": 1, "pred": "Lawyer", "base_top1": "Businessperson", "n_cand": 200}
+{"id": "WebQTest-1921", "hit": 1, "base_hit": 1, "pred": "Crimea", "base_top1": "Autonomous Republic of Crimea", "n_cand": 200}
+{"id": "WebQTest-1922", "hit": 0, "base_hit": 1, "pred": "President of the United States", "base_top1": "President", "n_cand": 12}
+{"id": "WebQTest-1923", "hit": 1, "base_hit": 1, "pred": "High School Musical 2", "base_top1": "Hannah Montana: The Movie", "n_cand": 200}
+{"id": "WebQTest-1925", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1926", "hit": 0, "base_hit": 0, "pred": "Libyan Civil War", "base_top1": "Op\u00e9ration Harmattan", "n_cand": 199}
+{"id": "WebQTest-1928", "hit": 0, "base_hit": 0, "pred": "Connecticut Huskies women's basketball", "base_top1": "Connecticut Huskies women's basketball", "n_cand": 9}
+{"id": "WebQTest-1929", "hit": 1, "base_hit": 1, "pred": "Eiffel Tower", "base_top1": "Mus\u00e9e de l'Orangerie", "n_cand": 200}
+{"id": "WebQTest-1932", "hit": 0, "base_hit": 0, "pred": "John A. Macdonald", "base_top1": "John A. Macdonald", "n_cand": 35}
+{"id": "WebQTest-1933", "hit": 1, "base_hit": 1, "pred": "2006 NBA draft", "base_top1": "2006 NBA draft", "n_cand": 4}
+{"id": "WebQTest-1934", "hit": 0, "base_hit": 1, "pred": "United States of America", "base_top1": "Gary", "n_cand": 14}
+{"id": "WebQTest-1935", "hit": 1, "base_hit": 1, "pred": "University of Connecticut", "base_top1": "University of Connecticut", "n_cand": 22}
+{"id": "WebQTest-1936", "hit": 0, "base_hit": 1, "pred": "1963 World Series", "base_top1": "1988 World Series", "n_cand": 35}
+{"id": "WebQTest-1937", "hit": 1, "base_hit": 1, "pred": "Explorer", "base_top1": "Explorer", "n_cand": 200}
+{"id": "WebQTest-1938", "hit": 0, "base_hit": 0, "pred": "The Big Wedding", "base_top1": "United States of America", "n_cand": 200}
+{"id": "WebQTest-1939", "hit": 1, "base_hit": 1, "pred": "Parliamentary system", "base_top1": "Parliamentary system", "n_cand": 16}
+{"id": "WebQTest-1940", "hit": 0, "base_hit": 1, "pred": "Abu Bakr", "base_top1": "Allah", "n_cand": 198}
+{"id": "WebQTest-1941", "hit": 1, "base_hit": 1, "pred": "Presidential system", "base_top1": "Unitary state", "n_cand": 24}
+{"id": "WebQTest-1942", "hit": 1, "base_hit": 0, "pred": "Shimon Peres", "base_top1": "Politician", "n_cand": 200}
+{"id": "WebQTest-1943", "hit": 1, "base_hit": 1, "pred": "Bud Adams", "base_top1": "Bud Adams", "n_cand": 50}
+{"id": "WebQTest-1944", "hit": 1, "base_hit": 1, "pred": "Madrid", "base_top1": "Madrid", "n_cand": 148}
+{"id": "WebQTest-1946", "hit": 1, "base_hit": 1, "pred": "mx", "base_top1": "mx", "n_cand": 57}
+{"id": "WebQTest-1947", "hit": 1, "base_hit": 1, "pred": "Swiss franc", "base_top1": "Swiss franc", "n_cand": 3}
+{"id": "WebQTest-1950", "hit": 1, "base_hit": 1, "pred": "Arlington National Cemetery", "base_top1": "Arlington National Cemetery", "n_cand": 14}
+{"id": "WebQTest-1952", "hit": 1, "base_hit": 1, "pred": "Mecca", "base_top1": "Mecca", "n_cand": 199}
+{"id": "WebQTest-1954", "hit": 1, "base_hit": 1, "pred": "Moldovan language", "base_top1": "Albanian language", "n_cand": 43}
+{"id": "WebQTest-1955", "hit": 1, "base_hit": 0, "pred": "Stephen Breyer", "base_top1": "Aberjhani", "n_cand": 67}
+{"id": "WebQTest-1956", "hit": 0, "base_hit": 0, "pred": "Germany", "base_top1": "Globe Theatre, London", "n_cand": 200}
+{"id": "WebQTest-1957", "hit": 0, "base_hit": 0, "pred": "First Monday", "base_top1": "Bonnie Stiles", "n_cand": 54}
+{"id": "WebQTest-1958", "hit": 0, "base_hit": 1, "pred": "United States of America", "base_top1": "Andrews", "n_cand": 200}
+{"id": "WebQTest-1960", "hit": 0, "base_hit": 0, "pred": "1947 Stanley Cup Finals", "base_top1": "1947 Stanley Cup Finals", "n_cand": 28}
+{"id": "WebQTest-1961", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1962", "hit": 1, "base_hit": 1, "pred": "Portuguese Language", "base_top1": "Italian Language", "n_cand": 95}
+{"id": "WebQTest-1963", "hit": 1, "base_hit": 1, "pred": "Right guard", "base_top1": "Right guard", "n_cand": 6}
+{"id": "WebQTest-1964", "hit": 0, "base_hit": 0, "pred": "Elia Kazan", "base_top1": "Tennessee Williams", "n_cand": 200}
+{"id": "WebQTest-1965", "hit": 1, "base_hit": 1, "pred": "Britt McKillip", "base_top1": "Britt McKillip", "n_cand": 8}
+{"id": "WebQTest-1966", "hit": 1, "base_hit": 1, "pred": "The Correspondence of Charles Darwin, Volume 16: 1868", "base_top1": "The Correspondence of Charles Darwin, Volume 15: 1867", "n_cand": 149}
+{"id": "WebQTest-1967", "hit": 1, "base_hit": 1, "pred": "Serbian language", "base_top1": "Serbian language", "n_cand": 42}
+{"id": "WebQTest-1968", "hit": 1, "base_hit": 1, "pred": "Murder", "base_top1": "Murder", "n_cand": 166}
+{"id": "WebQTest-1969", "hit": 0, "base_hit": 0, "pred": "Toronto Raptors", "base_top1": "Brooklyn Nets", "n_cand": 11}
+{"id": "WebQTest-1971", "hit": 1, "base_hit": 1, "pred": "How to Train Your Dragon 2", "base_top1": "Dear Frankie", "n_cand": 200}
+{"id": "WebQTest-1972", "hit": 0, "base_hit": 1, "pred": "Indiana", "base_top1": "Blue Island", "n_cand": 102}
+{"id": "WebQTest-1975", "hit": 0, "base_hit": 0, "pred": "The Avengers", "base_top1": "Ransom", "n_cand": 200}
+{"id": "WebQTest-1976", "hit": 1, "base_hit": 1, "pred": "Olympique de Marseille", "base_top1": "Olympique de Marseille", "n_cand": 35}
+{"id": "WebQTest-1977", "hit": 1, "base_hit": 1, "pred": "Texas Tech University", "base_top1": "Texas Tech University", "n_cand": 200}
+{"id": "WebQTest-1978", "hit": 0, "base_hit": 1, "pred": "Sweden", "base_top1": "Vittsj\u00f6", "n_cand": 33}
+{"id": "WebQTest-1979", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1981", "hit": 1, "base_hit": 0, "pred": "Massachusetts", "base_top1": "United States of America", "n_cand": 144}
+{"id": "WebQTest-1982", "hit": 1, "base_hit": 1, "pred": "Baroque music", "base_top1": "Classical music", "n_cand": 175}
+{"id": "WebQTest-1985", "hit": 1, "base_hit": 0, "pred": "Nashville Predators", "base_top1": "Ottawa Senators", "n_cand": 8}
+{"id": "WebQTest-1986", "hit": 1, "base_hit": 1, "pred": "Skyfall", "base_top1": "Layer Cake", "n_cand": 82}
+{"id": "WebQTest-1987", "hit": 0, "base_hit": 0, "pred": "Metal", "base_top1": "Sculpture", "n_cand": 200}
+{"id": "WebQTest-1988", "hit": 1, "base_hit": 1, "pred": "Political Science", "base_top1": "History", "n_cand": 170}
+{"id": "WebQTest-1990", "hit": 0, "base_hit": 0, "pred": "James Earl Jones", "base_top1": "Brian Tochi", "n_cand": 71}
+{"id": "WebQTest-1991", "hit": 1, "base_hit": 0, "pred": "Midwestern United States", "base_top1": "Piqua", "n_cand": 200}
+{"id": "WebQTest-1992", "hit": 1, "base_hit": 0, "pred": "Oahu", "base_top1": "United States of America", "n_cand": 200}
+{"id": "WebQTest-1993", "hit": 1, "base_hit": 1, "pred": "Spanish Language", "base_top1": "Guaran\u00ed language", "n_cand": 29}
+{"id": "WebQTest-1994", "hit": 0, "base_hit": 0, "pred": "People's Choice Awards Honoree", "base_top1": "NAACP Image Award for Outstanding Actress in a Motion Picture", "n_cand": 117}
+{"id": "WebQTest-1996", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-1997", "hit": 0, "base_hit": 0, "pred": "Philadelphia Eagles", "base_top1": "Philadelphia Eagles", "n_cand": 47}
+{"id": "WebQTest-1998", "hit": 1, "base_hit": 0, "pred": "Democratic-Republican Party", "base_top1": "University of Virginia School of Law", "n_cand": 23}
+{"id": "WebQTest-1999", "hit": 1, "base_hit": 1, "pred": "Catholicism", "base_top1": "Catholicism", "n_cand": 12}
+{"id": "WebQTest-2000", "hit": 0, "base_hit": 0, "pred": "Jason Reitman", "base_top1": "Ben Weber", "n_cand": 200}
+{"id": "WebQTest-2001", "hit": 1, "base_hit": 0, "pred": "Chelsea F.C.", "base_top1": "Manchester United F.C.", "n_cand": 95}
+{"id": "WebQTest-2002", "hit": 1, "base_hit": 1, "pred": "Prince Michael Jackson II", "base_top1": "Michael Joseph Jackson, Jr.", "n_cand": 35}
+{"id": "WebQTest-2003", "hit": 0, "base_hit": 1, "pred": "Romance Film", "base_top1": "Eclipse", "n_cand": 150}
+{"id": "WebQTest-2004", "hit": 1, "base_hit": 1, "pred": "Japan Time Zone", "base_top1": "Japan Time Zone", "n_cand": 10}
+{"id": "WebQTest-2005", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}
+{"id": "WebQTest-2006", "hit": 0, "base_hit": 1, "pred": "United States of America", "base_top1": "Scandinavians", "n_cand": 166}
+{"id": "WebQTest-2007", "hit": 1, "base_hit": 1, "pred": "Romani language", "base_top1": "Rusyn Language", "n_cand": 48}
+{"id": "WebQTest-2008", "hit": 0, "base_hit": 1, "pred": "Eritrea", "base_top1": "Oman", "n_cand": 200}
+{"id": "WebQTest-2009", "hit": 0, "base_hit": 1, "pred": "IBM", "base_top1": "Apple Inc.", "n_cand": 186}
+{"id": "WebQTest-2010", "hit": 1, "base_hit": 1, "pred": "Bachelor of Arts", "base_top1": "MBA", "n_cand": 51}
+{"id": "WebQTest-2011", "hit": 1, "base_hit": 1, "pred": "Bob Marley Mausoleum", "base_top1": "Bob Marley Mausoleum", "n_cand": 5}
+{"id": "WebQTest-2012", "hit": 1, "base_hit": 1, "pred": "Greenwich Mean Time Zone", "base_top1": "Greenwich Mean Time Zone", "n_cand": 51}
+{"id": "WebQTest-2013", "hit": 0, "base_hit": 0, "pred": "John Hancock Center", "base_top1": "National Museum of Mexican Art", "n_cand": 179}
+{"id": "WebQTest-2014", "hit": 1, "base_hit": 1, "pred": "Meningioma", "base_top1": "Meningioma", "n_cand": 5}
+{"id": "WebQTest-2015", "hit": 1, "base_hit": 1, "pred": "Constitutional republic", "base_top1": "Presidential system", "n_cand": 13}
+{"id": "WebQTest-2016", "hit": 0, "base_hit": 1, "pred": "Province of Gorizia", "base_top1": "San Canzian d'Isonzo", "n_cand": 38}
+{"id": "WebQTest-2017", "hit": 1, "base_hit": 1, "pred": "Republican Party", "base_top1": "Republican Party", "n_cand": 48}
+{"id": "WebQTest-2018", "hit": 1, "base_hit": 1, "pred": "Author", "base_top1": "Author", "n_cand": 120}
+{"id": "WebQTest-2019", "hit": 0, "base_hit": 0, "pred": "Maggie Gyllenhaal", "base_top1": "Brad Pitt", "n_cand": 200}
+{"id": "WebQTest-2020", "hit": 1, "base_hit": 0, "pred": "Apennine Mountains", "base_top1": "Europe", "n_cand": 32}
+{"id": "WebQTest-2021", "hit": 1, "base_hit": 0, "pred": "Thomas Malory", "base_top1": "John Steinbeck", "n_cand": 200}
+{"id": "WebQTest-2022", "hit": 1, "base_hit": 1, "pred": "African American", "base_top1": "African American", "n_cand": 164}
+{"id": "WebQTest-2023", "hit": 1, "base_hit": 1, "pred": "Brussels", "base_top1": "Brussels", "n_cand": 4}
+{"id": "WebQTest-2024", "hit": 1, "base_hit": 1, "pred": "Maryland", "base_top1": "Maryland", "n_cand": 200}
+{"id": "WebQTest-2025", "hit": 1, "base_hit": 0, "pred": "Indian Ocean", "base_top1": "Shire River", "n_cand": 200}
+{"id": "WebQTest-2027", "hit": 0, "base_hit": 0, "pred": "LA Galaxy", "base_top1": "Paris Saint-Germain F.C.", "n_cand": 37}
+{"id": "WebQTest-2028", "hit": 0, "base_hit": 0, "pred": "Fran\u00e7ois Hollande", "base_top1": "J\u00e9r\u00f4me Cahuzac", "n_cand": 77}
+{"id": "WebQTest-2029", "hit": 1, "base_hit": 1, "pred": "Greece", "base_top1": "Crete", "n_cand": 200}
+{"id": "WebQTest-2030", "hit": 1, "base_hit": 1, "pred": "Lincoln County", "base_top1": "Nevada", "n_cand": 200}
+{"id": "WebQTest-2031", "hit": 0, "base_hit": 0, "pred": null, "base_top1": null, "n_cand": 0}

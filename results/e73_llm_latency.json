@@ -1,0 +1,16 @@
+{
+ "model": "Qwen2.5-0.5B-Instruct",
+ "task": "zero-shot listwise top-100 + paths, 8 new tokens",
+ "nq": 30,
+ "repeats": 3,
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "ms_per_query_mean": 87.08939333333143,
+ "ms_per_query_std": 0.35413470661823443,
+ "ms_repeats": [
+  87.49607666666179,
+  86.92303666666703,
+  86.84906666666545
+ ],
+ "peak_gb_max": 1.066889762878418,
+ "peak_gb_mean": 1.066889762878418
+}

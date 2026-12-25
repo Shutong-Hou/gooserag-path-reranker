@@ -1,0 +1,55 @@
+START Mon Nov 23 08:55:21 CST 2026
+=== 08:55:21 train pointwise s3407 ===
+p-train s3407 exit=0
+=== 09:13:05 train listwise s3407 ===
+l-train s3407 exit=0
+=== 09:16:24 e2e pointwise test s3407 ===
+p-test s3407 exit=0
+=== 09:22:30 val pointwise s3407 ===
+p-val s3407 exit=0
+=== 09:24:19 e2e listwise test s3407 ===
+l-test s3407 exit=0
+=== 09:29:52 val listwise s3407 ===
+l-val s3407 exit=0
+=== 09:31:12 train pointwise s777 ===
+p-train s777 exit=0
+=== 09:47:11 train listwise s777 ===
+l-train s777 exit=0
+=== 09:50:30 e2e pointwise test s777 ===
+p-test s777 exit=0
+=== 09:55:31 val pointwise s777 ===
+p-val s777 exit=0
+=== 09:56:52 e2e listwise test s777 ===
+l-test s777 exit=0
+=== 10:01:52 val listwise s777 ===
+l-val s777 exit=0
+FIVESEEDS_DONE 10:03:11
+=== 10:03:11 arch gpt2 s3407 ===
+gpt2 s3407 exit=0
+=== 10:05:25 arch pythia s3407 ===
+pythia s3407 exit=0
+=== 10:08:56 arch rwkv s3407 ===
+rwkv s3407 exit=0
+=== 10:14:15 arch gpt2 s777 ===
+gpt2 s777 exit=0
+=== 10:16:29 arch pythia s777 ===
+pythia s777 exit=0
+=== 10:19:56 arch rwkv s777 ===
+rwkv s777 exit=0
+ARCH_DONE 10:25:42
+SEEDS_PHASE_DONE Mon Nov 23 10:25:42 CST 2026
+CWQ_DATA_READY Mon Nov 23 10:25:42 CST 2026
+=== 10:25:42 train cwq stride listwise s3407 ===
+train s3407 exit=0
+=== 10:32:48 eval cwq stride test s3407 ===
+test s3407 exit=0
+=== 10:42:51 eval cwq stride val800 s3407 ===
+val s3407 exit=0
+=== 10:46:10 train cwq stride listwise s777 ===
+train s777 exit=0
+=== 10:53:20 eval cwq stride test s777 ===
+test s777 exit=0
+=== 11:03:36 eval cwq stride val800 s777 ===
+val s777 exit=0
+CWQ_STRIDE_DONE 11:07:00
+ALL_DONE Mon Nov 23 11:07:00 CST 2026

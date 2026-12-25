@@ -1,0 +1,29 @@
+{
+  "title": "GooseRAG: A Reusable Path-Conditioned Reranker and a Controlled Testbed for KGQA Retrieval",
+  "upload_type": "software",
+  "version": "v1.4.1",
+  "publication_date": "2026-12-25",
+  "creators": [
+    {
+      "name": "Hou, Shutong",
+      "affiliation": "Faculty of Software Technologies, Shanxi Agricultural University, China"
+    }
+  ],
+  "description": "Resource for SIGIR 2027 Resource track: a 0.19B RWKV-7 path-conditioned reranker, controlled twin protocol, per-question hit files, logs, the GooseRAG-PathPools adapter and two external WebQSP candidate pools. Code is MIT-licensed; the released verifier checkpoint is Apache-2.0; datasets and upstream models keep their original licences and are not redistributed.",
+  "license": "MIT",
+  "keywords": [
+    "knowledge-graph question answering",
+    "reranking",
+    "relation path",
+    "reproducible evaluation",
+    "resource"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Shutong-Hou/gooserag-path-reranker",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Release asset verifier_ft_webqsp_exp_path_s42.pt (729 MB, Apache-2.0) is distributed with the GitHub release v1.4.1."
+}

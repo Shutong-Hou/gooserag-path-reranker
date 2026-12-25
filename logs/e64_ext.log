@@ -1,0 +1,354 @@
+[22:23:12] start bert plain s42
+seed=42
+[22:32:45] start bert plain s42
+seed=42
+truncated to <= 64 cands/group
+groups=2218 (removed 0 leaked)
+train_groups=1979 val_groups=239
+ep0 200/1979 loss=3.1330 32s
+ep0 400/1979 loss=2.7926 64s
+ep0 600/1979 loss=2.4814 97s
+ep0 800/1979 loss=2.2843 130s
+ep0 1000/1979 loss=2.1502 161s
+ep0 1200/1979 loss=2.0491 193s
+ep0 1400/1979 loss=1.9571 224s
+ep0 1600/1979 loss=1.8806 256s
+ep0 1800/1979 loss=1.8402 287s
+epoch 1 loss=1.7983 val_hit1=0.6527 n=239 328s
+ep1 200/1979 loss=1.2639 31s
+ep1 400/1979 loss=1.1102 63s
+ep1 600/1979 loss=1.0654 94s
+ep1 800/1979 loss=1.0217 126s
+ep1 1000/1979 loss=0.9718 157s
+ep1 1200/1979 loss=0.9612 189s
+ep1 1400/1979 loss=0.9571 220s
+ep1 1600/1979 loss=0.9504 252s
+ep1 1800/1979 loss=0.9385 284s
+epoch 2 loss=0.9351 val_hit1=0.6653 n=239 324s
+best val_hit1=0.6653
+saved E:/GooseRAG/_e64_tmp/ext/ext_bert_plain_s42.pt
+E:\GooseRAG\code\rog_qa_1127\ext_rerank.py:244: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  blob = torch.load(args.ckpt, map_location="cpu")
+  200 hit1=0.4550 24s
+  400 hit1=0.4700 48s
+  600 hit1=0.4667 71s
+  800 hit1=0.4462 94s
+  1000 hit1=0.4480 119s
+  1200 hit1=0.4500 144s
+  1400 hit1=0.4486 168s
+  1600 hit1=0.4444 191s
+{"model": "E:/GooseRAG/models/bert-base-uncased", "ckpt": "E:/GooseRAG/_e64_tmp/ext/ext_bert_plain_s42.pt", "path": false, "n": 1627, "hits1": 0.4425322679778734}
+[22:47:07] done bert plain s42 exit=0
+[22:47:07] start bert path s42
+seed=42
+truncated to <= 64 cands/group
+groups=2218 (removed 0 leaked)
+train_groups=1979 val_groups=239
+ep0 200/1979 loss=2.6254 44s
+ep0 400/1979 loss=2.1504 88s
+ep0 600/1979 loss=1.9012 134s
+ep0 800/1979 loss=1.7666 179s
+ep0 1000/1979 loss=1.6971 222s
+ep0 1200/1979 loss=1.6281 266s
+ep0 1400/1979 loss=1.5443 310s
+ep0 1600/1979 loss=1.4909 354s
+ep0 1800/1979 loss=1.4266 397s
+epoch 1 loss=1.3879 val_hit1=0.7950 n=239 454s
+ep1 200/1979 loss=0.7918 44s
+ep1 400/1979 loss=0.6997 89s
+ep1 600/1979 loss=0.7374 118s
+ep1 800/1979 loss=0.6964 134s
+ep1 1000/1979 loss=0.7207 150s
+ep1 1200/1979 loss=0.7245 167s
+ep1 1400/1979 loss=0.7220 183s
+ep1 1600/1979 loss=0.7020 199s
+ep1 1800/1979 loss=0.7008 216s
+epoch 2 loss=0.6911 val_hit1=0.8326 n=239 237s
+best val_hit1=0.8326
+saved E:/GooseRAG/_e64_tmp/ext/ext_bert_path_s42.pt
+E:\GooseRAG\code\rog_qa_1127\ext_rerank.py:244: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  blob = torch.load(args.ckpt, map_location="cpu")
+  200 hit1=0.5350 13s
+  400 hit1=0.5850 27s
+  600 hit1=0.5733 40s
+  800 hit1=0.5537 53s
+  1000 hit1=0.5400 67s
+  1200 hit1=0.5358 80s
+  1400 hit1=0.5379 94s
+  1600 hit1=0.5325 107s
+{"model": "E:/GooseRAG/models/bert-base-uncased", "ckpt": "E:/GooseRAG/_e64_tmp/ext/ext_bert_path_s42.pt", "path": true, "n": 1627, "hits1": 0.5341118623232944}
+[23:00:40] done bert path s42 exit=0
+[23:00:40] start t5 path s42
+seed=42
+truncated to <= 64 cands/group
+groups=2218 (removed 0 leaked)
+train_groups=1979 val_groups=239
+ep0 200/1979 loss=3.4568 26s
+ep0 400/1979 loss=3.4157 52s
+ep0 600/1979 loss=3.3642 78s
+ep0 800/1979 loss=3.2899 105s
+ep0 1000/1979 loss=3.2352 130s
+ep0 1200/1979 loss=3.1626 156s
+ep0 1400/1979 loss=3.0240 182s
+ep0 1600/1979 loss=2.8888 208s
+ep0 1800/1979 loss=2.7424 234s
+epoch 1 loss=2.6254 val_hit1=0.7531 n=239 268s
+ep1 200/1979 loss=1.2252 26s
+ep1 400/1979 loss=1.1262 52s
+ep1 600/1979 loss=1.1499 78s
+ep1 800/1979 loss=1.0811 105s
+ep1 1000/1979 loss=1.0901 130s
+ep1 1200/1979 loss=1.0874 157s
+ep1 1400/1979 loss=1.1052 183s
+ep1 1600/1979 loss=1.0858 210s
+ep1 1800/1979 loss=1.0787 236s
+epoch 2 loss=1.0672 val_hit1=0.7866 n=239 269s
+best val_hit1=0.7866
+saved E:/GooseRAG/_e64_tmp/ext/ext_t5_path_s42.pt
+E:\GooseRAG\code\rog_qa_1127\ext_rerank.py:244: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  blob = torch.load(args.ckpt, map_location="cpu")
+  200 hit1=0.5100 24s
+  400 hit1=0.5400 49s
+  600 hit1=0.5267 73s
+  800 hit1=0.5150 97s
+  1000 hit1=0.5020 123s
+  1200 hit1=0.5008 148s
+  1400 hit1=0.5064 172s
+  1600 hit1=0.5062 196s
+{"model": "E:/GooseRAG/models/t5-base", "ckpt": "E:/GooseRAG/_e64_tmp/ext/ext_t5_path_s42.pt", "path": true, "n": 1627, "hits1": 0.5076828518746158}
+[23:13:11] done t5 path s42 exit=0
+[23:13:11] start bert plain s43
+seed=43
+truncated to <= 64 cands/group
+groups=2218 (removed 0 leaked)
+train_groups=1979 val_groups=239
+ep0 200/1979 loss=2.9978 12s
+ep0 400/1979 loss=2.6026 23s
+ep0 600/1979 loss=2.3548 34s
+ep0 800/1979 loss=2.1870 45s
+ep0 1000/1979 loss=2.0666 57s
+ep0 1200/1979 loss=1.9892 68s
+ep0 1400/1979 loss=1.9181 80s
+ep0 1600/1979 loss=1.8524 90s
+ep0 1800/1979 loss=1.8065 102s
+epoch 1 loss=1.7565 val_hit1=0.5983 n=239 116s
+ep1 200/1979 loss=1.1217 12s
+ep1 400/1979 loss=1.0121 28s
+ep1 600/1979 loss=1.0444 58s
+ep1 800/1979 loss=0.9978 87s
+ep1 1000/1979 loss=1.0358 117s
+ep1 1200/1979 loss=1.0300 146s
+ep1 1400/1979 loss=1.0109 175s
+ep1 1600/1979 loss=0.9991 204s
+ep1 1800/1979 loss=1.0038 234s
+epoch 2 loss=0.9912 val_hit1=0.6695 n=239 272s
+best val_hit1=0.6695
+saved E:/GooseRAG/_e64_tmp/ext/ext_bert_plain_s43.pt
+E:\GooseRAG\code\rog_qa_1127\ext_rerank.py:244: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  blob = torch.load(args.ckpt, map_location="cpu")
+  200 hit1=0.4650 9s
+  400 hit1=0.4700 18s
+  600 hit1=0.4650 26s
+  800 hit1=0.4425 35s
+  1000 hit1=0.4440 44s
+  1200 hit1=0.4400 53s
+  1400 hit1=0.4407 62s
+  1600 hit1=0.4363 71s
+{"model": "E:/GooseRAG/models/bert-base-uncased", "ckpt": "E:/GooseRAG/_e64_tmp/ext/ext_bert_plain_s43.pt", "path": false, "n": 1627, "hits1": 0.4351567301782422}
+[23:21:05] done bert plain s43 exit=0
+[23:21:05] start bert path s43
+seed=43
+truncated to <= 64 cands/group
+groups=2218 (removed 0 leaked)
+train_groups=1979 val_groups=239
+ep0 200/1979 loss=2.6683 16s
+ep0 400/1979 loss=2.2026 32s
+ep0 600/1979 loss=1.9728 48s
+ep0 800/1979 loss=1.7627 64s
+ep0 1000/1979 loss=1.6718 80s
+ep0 1200/1979 loss=1.6031 96s
+ep0 1400/1979 loss=1.5297 112s
+ep0 1600/1979 loss=1.4456 127s
+ep0 1800/1979 loss=1.4125 144s
+epoch 1 loss=1.3657 val_hit1=0.7950 n=239 164s
+ep1 200/1979 loss=0.6958 16s
+ep1 400/1979 loss=0.6956 32s
+ep1 600/1979 loss=0.7106 48s
+ep1 800/1979 loss=0.6855 64s
+ep1 1000/1979 loss=0.7152 80s
+ep1 1200/1979 loss=0.7167 96s
+ep1 1400/1979 loss=0.6964 112s
+ep1 1600/1979 loss=0.6839 128s
+ep1 1800/1979 loss=0.6821 144s
+epoch 2 loss=0.6769 val_hit1=0.8075 n=239 164s
+best val_hit1=0.8075
+saved E:/GooseRAG/_e64_tmp/ext/ext_bert_path_s43.pt
+E:\GooseRAG\code\rog_qa_1127\ext_rerank.py:244: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  blob = torch.load(args.ckpt, map_location="cpu")
+  200 hit1=0.5900 13s
+  400 hit1=0.6050 26s
+  600 hit1=0.5883 39s
+  800 hit1=0.5625 52s
+  1000 hit1=0.5430 66s
+  1200 hit1=0.5425 80s
+  1400 hit1=0.5443 93s
+  1600 hit1=0.5387 106s
+{"model": "E:/GooseRAG/models/bert-base-uncased", "ckpt": "E:/GooseRAG/_e64_tmp/ext/ext_bert_path_s43.pt", "path": true, "n": 1627, "hits1": 0.5408727719729564}
+[23:28:35] done bert path s43 exit=0
+[23:28:35] start t5 path s43
+seed=43
+truncated to <= 64 cands/group
+groups=2218 (removed 0 leaked)
+train_groups=1979 val_groups=239
+ep0 200/1979 loss=3.3408 26s
+ep0 400/1979 loss=3.3744 52s
+ep0 600/1979 loss=3.3482 78s
+ep0 800/1979 loss=3.2722 104s
+ep0 1000/1979 loss=3.1716 130s
+ep0 1200/1979 loss=3.0384 157s
+ep0 1400/1979 loss=2.8769 183s
+ep0 1600/1979 loss=2.7138 208s
+ep0 1800/1979 loss=2.5810 234s
+epoch 1 loss=2.4645 val_hit1=0.7406 n=239 268s
+ep1 200/1979 loss=1.2716 26s
+ep1 400/1979 loss=1.2182 53s
+ep1 600/1979 loss=1.2282 79s
+ep1 800/1979 loss=1.1599 105s
+ep1 1000/1979 loss=1.1585 131s
+ep1 1200/1979 loss=1.1349 157s
+ep1 1400/1979 loss=1.1092 183s
+ep1 1600/1979 loss=1.0940 209s
+ep1 1800/1979 loss=1.0784 235s
+epoch 2 loss=1.0675 val_hit1=0.7866 n=239 269s
+best val_hit1=0.7866
+saved E:/GooseRAG/_e64_tmp/ext/ext_t5_path_s43.pt
+E:\GooseRAG\code\rog_qa_1127\ext_rerank.py:244: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  blob = torch.load(args.ckpt, map_location="cpu")
+  200 hit1=0.5200 24s
+  400 hit1=0.5375 49s
+  600 hit1=0.5267 73s
+  800 hit1=0.5150 97s
+  1000 hit1=0.5110 122s
+  1200 hit1=0.5142 148s
+  1400 hit1=0.5157 172s
+  1600 hit1=0.5144 196s
+{"model": "E:/GooseRAG/models/t5-base", "ckpt": "E:/GooseRAG/_e64_tmp/ext/ext_t5_path_s43.pt", "path": true, "n": 1627, "hits1": 0.5156730178242164}
+[23:41:06] done t5 path s43 exit=0
+[23:41:06] start bert plain s44
+seed=44
+truncated to <= 64 cands/group
+groups=2218 (removed 0 leaked)
+train_groups=1979 val_groups=239
+ep0 200/1979 loss=3.0793 11s
+ep0 400/1979 loss=2.9037 23s
+ep0 600/1979 loss=2.6435 34s
+ep0 800/1979 loss=2.4486 45s
+ep0 1000/1979 loss=2.3075 56s
+ep0 1200/1979 loss=2.1954 67s
+ep0 1400/1979 loss=2.0845 79s
+ep0 1600/1979 loss=2.0050 90s
+ep0 1800/1979 loss=1.9330 101s
+epoch 1 loss=1.8819 val_hit1=0.6025 n=239 115s
+ep1 200/1979 loss=1.1660 11s
+ep1 400/1979 loss=1.0896 23s
+ep1 600/1979 loss=1.0619 34s
+ep1 800/1979 loss=1.0325 45s
+ep1 1000/1979 loss=1.0072 56s
+ep1 1200/1979 loss=1.0127 67s
+ep1 1400/1979 loss=1.0165 79s
+ep1 1600/1979 loss=1.0032 90s
+ep1 1800/1979 loss=1.0128 101s
+epoch 2 loss=1.0079 val_hit1=0.6402 n=239 116s
+best val_hit1=0.6402
+saved E:/GooseRAG/_e64_tmp/ext/ext_bert_plain_s44.pt
+E:\GooseRAG\code\rog_qa_1127\ext_rerank.py:244: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  blob = torch.load(args.ckpt, map_location="cpu")
+  200 hit1=0.4500 9s
+  400 hit1=0.4650 18s
+  600 hit1=0.4633 26s
+  800 hit1=0.4375 35s
+  1000 hit1=0.4370 44s
+  1200 hit1=0.4408 53s
+  1400 hit1=0.4443 62s
+  1600 hit1=0.4425 71s
+{"model": "E:/GooseRAG/models/bert-base-uncased", "ckpt": "E:/GooseRAG/_e64_tmp/ext/ext_bert_plain_s44.pt", "path": false, "n": 1627, "hits1": 0.4400737553779963}
+[23:46:22] done bert plain s44 exit=0
+[23:46:22] start bert path s44
+seed=44
+truncated to <= 64 cands/group
+groups=2218 (removed 0 leaked)
+train_groups=1979 val_groups=239
+ep0 200/1979 loss=2.6699 16s
+ep0 400/1979 loss=2.3249 32s
+ep0 600/1979 loss=2.1113 48s
+ep0 800/1979 loss=1.9470 64s
+ep0 1000/1979 loss=1.8156 80s
+ep0 1200/1979 loss=1.6903 96s
+ep0 1400/1979 loss=1.5950 112s
+ep0 1600/1979 loss=1.5216 127s
+ep0 1800/1979 loss=1.4756 144s
+epoch 1 loss=1.4194 val_hit1=0.7406 n=239 164s
+ep1 200/1979 loss=0.8679 16s
+ep1 400/1979 loss=0.8012 32s
+ep1 600/1979 loss=0.7562 48s
+ep1 800/1979 loss=0.7309 64s
+ep1 1000/1979 loss=0.6980 80s
+ep1 1200/1979 loss=0.6973 96s
+ep1 1400/1979 loss=0.6833 112s
+ep1 1600/1979 loss=0.6786 128s
+ep1 1800/1979 loss=0.6754 144s
+epoch 2 loss=0.6690 val_hit1=0.8159 n=239 165s
+best val_hit1=0.8159
+saved E:/GooseRAG/_e64_tmp/ext/ext_bert_path_s44.pt
+E:\GooseRAG\code\rog_qa_1127\ext_rerank.py:244: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  blob = torch.load(args.ckpt, map_location="cpu")
+  200 hit1=0.5750 13s
+  400 hit1=0.5950 26s
+  600 hit1=0.5783 39s
+  800 hit1=0.5575 52s
+  1000 hit1=0.5490 66s
+  1200 hit1=0.5483 80s
+  1400 hit1=0.5521 93s
+  1600 hit1=0.5537 106s
+{"model": "E:/GooseRAG/models/bert-base-uncased", "ckpt": "E:/GooseRAG/_e64_tmp/ext/ext_bert_path_s44.pt", "path": true, "n": 1627, "hits1": 0.5550092194222496}
+[23:53:52] done bert path s44 exit=0
+[23:53:53] start t5 path s44
+seed=44
+truncated to <= 64 cands/group
+groups=2218 (removed 0 leaked)
+train_groups=1979 val_groups=239
+ep0 200/1979 loss=3.3866 26s
+ep0 400/1979 loss=3.4359 52s
+ep0 600/1979 loss=3.3476 78s
+ep0 800/1979 loss=3.2347 104s
+ep0 1000/1979 loss=3.0471 130s
+ep0 1200/1979 loss=2.8406 156s
+ep0 1400/1979 loss=2.6452 182s
+ep0 1600/1979 loss=2.4730 209s
+ep0 1800/1979 loss=2.3529 235s
+epoch 1 loss=2.2405 val_hit1=0.7824 n=239 269s
+ep1 200/1979 loss=1.2160 26s
+ep1 400/1979 loss=1.1224 53s
+ep1 600/1979 loss=1.0891 79s
+ep1 800/1979 loss=1.0317 105s
+ep1 1000/1979 loss=1.0211 131s
+ep1 1200/1979 loss=0.9893 158s
+ep1 1400/1979 loss=0.9902 184s
+ep1 1600/1979 loss=0.9817 210s
+ep1 1800/1979 loss=0.9612 235s
+epoch 2 loss=0.9569 val_hit1=0.7950 n=239 270s
+best val_hit1=0.7950
+saved E:/GooseRAG/_e64_tmp/ext/ext_t5_path_s44.pt
+E:\GooseRAG\code\rog_qa_1127\ext_rerank.py:244: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  blob = torch.load(args.ckpt, map_location="cpu")
+  200 hit1=0.5450 24s
+  400 hit1=0.5625 49s
+  600 hit1=0.5517 73s
+  800 hit1=0.5437 97s
+  1000 hit1=0.5320 122s
+  1200 hit1=0.5350 148s
+  1400 hit1=0.5400 172s
+  1600 hit1=0.5363 196s
+{"model": "E:/GooseRAG/models/t5-base", "ckpt": "E:/GooseRAG/_e64_tmp/ext/ext_t5_path_s44.pt", "path": true, "n": 1627, "hits1": 0.5384142593730793}
+[00:06:24] done t5 path s44 exit=0
+[00:06:24] ALL_DONE

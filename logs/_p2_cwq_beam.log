@@ -1,0 +1,62 @@
+﻿loading tokenizer E:\GooseRAG\models\RWKV7-Goose-World2.8-0.1B-HF ...
+loading model dtype=torch.bfloat16 ...
+model loaded
+loaded, classes=958, cond=False, device=cuda
+  200/3531 hit1=0.0850 set_hit=0.5900
+  400/3531 hit1=0.1100 set_hit=0.6200
+  600/3531 hit1=0.0950 set_hit=0.6133
+  800/3531 hit1=0.0826 set_hit=0.5870
+  1000/3531 hit1=0.0691 set_hit=0.5636
+  1200/3531 hit1=0.0676 set_hit=0.5643
+  1400/3531 hit1=0.0638 set_hit=0.5548
+  1600/3531 hit1=0.0608 set_hit=0.5574
+  1800/3531 hit1=0.0607 set_hit=0.5571
+  2000/3531 hit1=0.0587 set_hit=0.5547
+  2200/3531 hit1=0.0588 set_hit=0.5520
+  2400/3531 hit1=0.0585 set_hit=0.5483
+  2600/3531 hit1=0.0567 set_hit=0.5498
+  2800/3531 hit1=0.0573 set_hit=0.5476
+  3000/3531 hit1=0.0572 set_hit=0.5522
+  3200/3531 hit1=0.0552 set_hit=0.5524
+  3400/3531 hit1=0.0546 set_hit=0.5493
+{
+ "dataset": "cwq",
+ "backing": "rwkv7",
+ "split": "test",
+ "policy": "model",
+ "search": "entity",
+ "cond": false,
+ "verifier": false,
+ "beta": 2.0,
+ "gamma": 0.5,
+ "n": 3520,
+ "hits1": 0.05397727272727273,
+ "set_hit": 0.5460227272727273,
+ "set_f1_top5": 0.07711739649154789,
+ "set_f1_top10": 0.06385789067981605,
+ "set_f1_top20": 0.04830143661508712,
+ "reachable_in_vocab": 0.7846590909090909,
+ "gold_rank_rate": {
+  "top1": 0.05397727272727273,
+  "top5": 0.203125,
+  "top20": 0.3497159090909091,
+  "top100": 0.5460227272727273,
+  "in_cand": 0.7207386363636363,
+  "miss": 0.2792613636363636
+ },
+ "beam": 200,
+ "topk_rel": 15,
+ "max_hops": 3,
+ "length_mode": "all",
+ "score_norm": "mean",
+ "eval_top": 100,
+ "ban_generic": true,
+ "generic_mode": "all",
+ "head_feat_norm": "double",
+ "verifier_feat_norm": "double",
+ "max_children": 128,
+ "verifier_top": 200,
+ "verifier_ft": null,
+ "verifier_ft_val_acc": null
+}
+saved -> E:\GooseRAG\data\rog_qa\_cwq_test_beamonly.json

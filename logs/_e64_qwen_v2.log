@@ -1,0 +1,43 @@
+[00:06:26] start qwen trained v2 (matched loader, seed 42)
+seed=42
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+gradient checkpointing on
+truncated to <= 64 cands/group
+groups=2218 (removed 0 leaked)
+train_groups=1979 val_groups=239
+ep0 200/1979 loss=1.3551 109s
+ep0 400/1979 loss=1.1258 219s
+ep0 600/1979 loss=1.0159 331s
+ep0 800/1979 loss=0.9272 442s
+ep0 1000/1979 loss=0.8960 550s
+ep0 1200/1979 loss=0.8548 659s
+ep0 1400/1979 loss=0.8202 767s
+ep0 1600/1979 loss=0.8024 876s
+ep0 1800/1979 loss=0.7812 985s
+epoch 1 loss=0.7677 val_hit1=0.8536 n=239 1114s
+ep1 200/1979 loss=0.2313 109s
+ep1 400/1979 loss=0.2389 220s
+ep1 600/1979 loss=0.2813 328s
+ep1 800/1979 loss=0.2558 438s
+ep1 1000/1979 loss=0.2740 545s
+ep1 1200/1979 loss=0.2744 654s
+ep1 1400/1979 loss=0.2745 763s
+ep1 1600/1979 loss=0.2733 873s
+ep1 1800/1979 loss=0.2804 982s
+epoch 2 loss=0.2861 val_hit1=0.8703 n=239 1109s
+best val_hit1=0.8703
+saved E:/GooseRAG/data/rog_qa/ext_qwen_path_trained_v2.pt
+[00:43:43] train done exit=0
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+E:\GooseRAG\code\rog_qa_1127\ext_rerank.py:244: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  blob = torch.load(args.ckpt, map_location="cpu")
+  200 hit1=0.5950 56s
+  400 hit1=0.6400 114s
+  600 hit1=0.6267 171s
+  800 hit1=0.6175 226s
+  1000 hit1=0.6010 287s
+  1200 hit1=0.5992 347s
+  1400 hit1=0.5979 405s
+  1600 hit1=0.5956 461s
+{"model": "E:/GooseRAG/models/Qwen2.5-0.5B-Instruct", "ckpt": "E:/GooseRAG/data/rog_qa/ext_qwen_path_trained_v2.pt", "path": true, "n": 1627, "hits1": 0.5961893054701906}
+[00:51:36] eval done exit=0 ALL_DONE

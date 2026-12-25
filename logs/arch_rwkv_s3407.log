@@ -1,0 +1,46 @@
+groups=2133 (removed 0 leaked)
+train_groups=1901 val_groups=232
+ep0 step0 loss=3.9424
+ep0 step50 loss=1.8536
+ep0 step100 loss=2.6475
+ep0 step150 loss=0.1980
+ep0 step200 loss=0.8816
+ep0 step250 loss=2.6975
+ep0 step300 loss=1.1436
+ep0 step350 loss=2.9905
+ep0 step400 loss=0.6322
+ep0 step450 loss=2.5661
+ep0 step500 loss=2.0159
+ep0 step550 loss=4.3690
+ep0 step600 loss=2.1586
+ep0 step650 loss=1.7036
+ep0 step700 loss=0.1892
+ep0 step750 loss=1.5205
+ep0 step800 loss=1.3434
+ep0 step850 loss=0.2417
+ep0 step900 loss=0.4343
+ep0 step950 loss=0.1690
+ep0 val_hit1=0.6724 mrr=0.7700 n=232
+ep1 step0 loss=0.0272
+ep1 step50 loss=0.2734
+ep1 step100 loss=0.0045
+ep1 step150 loss=0.0328
+ep1 step200 loss=0.2428
+ep1 step250 loss=0.1864
+ep1 step300 loss=0.0001
+ep1 step350 loss=2.0328
+ep1 step400 loss=0.0004
+ep1 step450 loss=0.0151
+ep1 step500 loss=0.1000
+ep1 step550 loss=0.1407
+ep1 step600 loss=2.4302
+ep1 step650 loss=0.1743
+ep1 step700 loss=0.8830
+ep1 step750 loss=0.0483
+ep1 step800 loss=0.1145
+ep1 step850 loss=0.0005
+ep1 step900 loss=0.0000
+ep1 step950 loss=0.0003
+ep1 val_hit1=0.6724 mrr=0.7669 n=232
+best val_hit1=0.6724
+saved -> /root/autodl-tmp/GooseRAG/data/rog_qa/verifier_ft_webqsp_rwkv7_listwise_e2_fixnorm_s3407.pt

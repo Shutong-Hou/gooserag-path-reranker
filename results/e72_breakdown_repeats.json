@@ -1,0 +1,51 @@
+{
+ "n_questions": 200,
+ "repeats": 3,
+ "warmup_questions": 5,
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "verifier_ft": "verifier_ft_webqsp_exp_path_s42.pt",
+ "per_repeat": [
+  {
+   "repeat": 0,
+   "n": 200,
+   "beam_ms": 42.924093499995024,
+   "verify_ms": 192.6646205000054,
+   "total_ms": 235.58871400000044,
+   "peak_gb": 3.027876377105713,
+   "reserved_gb": 4.658203125,
+   "cand_mean": 170.81
+  },
+  {
+   "repeat": 1,
+   "n": 200,
+   "beam_ms": 42.19499749999727,
+   "verify_ms": 192.40969750000545,
+   "total_ms": 234.60469500000272,
+   "peak_gb": 3.027876377105713,
+   "reserved_gb": 4.658203125,
+   "cand_mean": 170.81
+  },
+  {
+   "repeat": 2,
+   "n": 200,
+   "beam_ms": 41.991940499990505,
+   "verify_ms": 192.44235449999678,
+   "total_ms": 234.4342949999873,
+   "peak_gb": 3.027876377105713,
+   "reserved_gb": 4.658203125,
+   "cand_mean": 170.81
+  }
+ ],
+ "beam_ms_mean": 42.3703438333276,
+ "beam_ms_std": 0.49019083662758245,
+ "verify_ms_mean": 192.50555750000254,
+ "verify_ms_std": 0.13871697224760166,
+ "total_ms_mean": 234.87590133333015,
+ "total_ms_std": 0.6231656788732196,
+ "peak_gb_mean": 3.027876377105713,
+ "peak_gb_std": 0.0,
+ "reserved_gb_mean": 4.658203125,
+ "reserved_gb_std": 0.0,
+ "cand_mean_mean": 170.81,
+ "cand_mean_std": 0.0
+}

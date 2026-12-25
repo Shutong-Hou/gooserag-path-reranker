@@ -1,0 +1,23 @@
+groups=1919 (removed 0 leaked)
+train_groups=1709 val_groups=210
+ep0 step0 loss=2.3217
+ep0 step50 loss=1.0590
+ep0 step100 loss=0.1308
+ep0 step150 loss=0.6926
+ep0 step200 loss=3.1108
+ep0 step250 loss=3.2958
+ep0 step300 loss=0.9513
+ep0 step350 loss=0.4476
+ep0 step400 loss=3.3825
+ep0 step450 loss=1.8187
+ep0 step500 loss=0.3223
+ep0 step550 loss=0.6388
+ep0 step600 loss=0.2548
+ep0 step650 loss=0.4035
+ep0 step700 loss=1.0551
+ep0 step750 loss=1.7927
+ep0 step800 loss=0.6718
+ep0 step850 loss=1.6908
+ep0 val_hit1=0.6667 mrr=0.7605 n=210
+best val_hit1=0.6667
+saved -> /root/autodl-tmp/GooseRAG/data/rog_qa/verifier_ft_webqsp_rwkv7_listwise_s777.pt
