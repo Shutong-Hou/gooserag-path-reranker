@@ -43,3 +43,42 @@ per verifier seed on an RTX 3090 with the two memory switches; relation head und
 cached features, about 20 minutes including mining). The path seed-42 checkpoint is the one used
 by the adapter, the cost/latency benchmark, the portability frozen rows and the E75 external-pool
 results.
+
+## External baseline checkpoints (not shipped; regenerate with scripts)
+
+The matched-recipe checkpoints behind the external-reranker comparison (one candidate pool) are
+**not** distributed in the repository or in the GitHub release; only the primary path verifier
+above is a release asset. They are Apache-2.0 fine-tunes of Apache-2.0 upstream models
+(BERT-base-uncased, T5-base, Qwen2.5-0.5B-Instruct); upstream licences and notices apply.
+
+Regenerate them with the shipped scripts (commands in `README.md` §5):
+
+```bash
+# BERT plain/path and T5 path, seeds 42-44 (PowerShell; translate for bash)
+./run_e64_ext_rerun.ps1
+# Qwen2.5-0.5B matched decoder twin, seed 42
+bash run_e64_qwen_v2.sh      # +path (H@1 59.62)
+bash run_e64_qwen_plain.sh   # no-path twin (H@1 46.10)
+```
+
+Per-question test predictions are shipped in `results/ext_*_test.json.preds.jsonl`; evaluate any
+regenerated checkpoint with `ext_rerank.py eval` exactly as in `README.md` §5 (matched loader,
+`--max-len 160`, `--path` for the +path rows). The table below lists the SHA-256 of the authors'
+trained outputs for provenance only (these files are not downloadable from this repository or
+release):
+
+| file | bytes | SHA-256 | role |
+|---|---:|---|---|
+| `ext_bert_plain_s42.pt` | 438002159 | `bd84f96807ebfdd8510b56d5d1f76dd6b824f9269cc3b0b1f5db4f38ab85723d` | BERT, no-path twin, seed 42 |
+| `ext_bert_plain_s43.pt` | 438002159 | `dce602ecd5dbd55d2808459450ebac35ebff8c7754af7c8d3acad7c996fe99b2` | BERT, no-path twin, seed 43 |
+| `ext_bert_plain_s44.pt` | 438002159 | `32a314c9a3309da8d65bd0ff4b7453dc5716d67143a434b5e9c101319c7a9e0b` | BERT, no-path twin, seed 44 |
+| `ext_bert_path_s42.pt` | 438001954 | `8d3c52cec265621fb41bcc200dc55561ee177b6070450f1441bfeb41aa762a40` | BERT, +path, seed 42 |
+| `ext_bert_path_s43.pt` | 438001954 | `5d1657fc35c76cb51ac7981eb668d6875740b89efe7ba0e51cd810ce0dd9f3db` | BERT, +path, seed 43 |
+| `ext_bert_path_s44.pt` | 438001954 | `e4472d7217b7db39a0d560e489cddb55388b1b010bf2b36e8ce0ce5e125ef4de` | BERT, +path, seed 44 |
+| `ext_t5_path_s42.pt` | 537252022 | `1c8e0bb6f052fc39d5a89fdbeb564e74518becefdb9ee49362154d7e08f98892` | T5, +path, seed 42 |
+| `ext_t5_path_s43.pt` | 537252022 | `e447ba265055cd9e84347e6e66fe730e24064e96d4c8b956a5bf55093a4882a2` | T5, +path, seed 43 |
+| `ext_t5_path_s44.pt` | 537252022 | `34da7fc78b8836646035a96c5c727889e72aef2383823f5c5a4418e0a154169f` | T5, +path, seed 44 |
+| `ext_qwen_path_trained_v2.pt` | 1976235154 | `546d0fb5e0e57dd4635c16d5dad1e79d55bbf48419cdb49768e2e7983b5f4466` | Qwen2.5-0.5B, +path, seed 42 (single run, H@1 59.62) |
+| `ext_qwen_plain_trained_v2.pt` | 1976235450 | `efdb8dad5ce7ebfbdd3884277faec46e52559c5e4d506c2fb7f3bbc5e6d525f9` | Qwen2.5-0.5B, no-path twin, seed 42 (single run, H@1 46.10) |
+
+Total reference size: 11 files, 8,192,239,009 bytes (7.6 GiB); not shipped.

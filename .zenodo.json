@@ -1,12 +1,20 @@
 {
-  "title": "GooseRAG: A Reusable Path-Conditioned Reranker and a Controlled Testbed for KGQA Retrieval",
+  "title": "GooseRAG: A Frozen 191M Path-Conditioned Reranker and a Controlled Testbed for RAG Candidate Ranking",
   "upload_type": "software",
   "version": "v1.4.1",
   "publication_date": "2026-12-25",
   "creators": [
     {
       "name": "Hou, Shutong",
-      "affiliation": "Faculty of Software Technologies, Shanxi Agricultural University, China"
+      "affiliation": "Faculty of Software Technologies, Shanxi Agricultural University, China; Dipsyche Lab, China"
+    },
+    {
+      "name": "Ma, Kailei",
+      "affiliation": "Faculty of Software Technologies, Shanxi Agricultural University, China; Dipsyche Lab, China"
+    },
+    {
+      "name": "Fan, Zeyu",
+      "affiliation": "Faculty of Software Technologies, Shanxi Agricultural University, China; Dipsyche Lab, China"
     }
   ],
   "description": "Resource for SIGIR 2027 Resource track: a 0.19B RWKV-7 path-conditioned reranker, controlled twin protocol, per-question hit files, logs, the GooseRAG-PathPools adapter and two external WebQSP candidate pools. Code is MIT-licensed; the released verifier checkpoint is Apache-2.0; datasets and upstream models keep their original licences and are not redistributed.",

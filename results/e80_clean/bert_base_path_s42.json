@@ -1,0 +1,133 @@
+{
+ "arm": "bert_path",
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "torch": "2.5.1+cu121",
+ "transformers": "4.49.0",
+ "pre_run_gpu_used_mib": 968,
+ "command": "E:/GooseRAG/code/rog_qa_1127/_e80_clean_latency.py --arm bert_path --warmup 10 --repeats 3 --outdir E:/GooseRAG/_release/results/e80_clean",
+ "script_sha256": "bad3e0c9566c58549f88db45c10a7aa79cc825c73f6c8a9332caa06f241aabd4",
+ "no_grad": true,
+ "grad_ckpt": false,
+ "nq": 50,
+ "warmup_queries": 10,
+ "repeats": 3,
+ "max_len": 160,
+ "label": "bert_base_path_s42",
+ "ckpt": "E:\\GooseRAG\\data\\rog_qa\\ext_bert_path_s42.pt",
+ "attn_implementation": "sdpa",
+ "h1_full_pool": 54.33,
+ "configs": {
+  "K16_bs16": {
+   "ms_per_query": 7.833189333323389,
+   "ms_std": 0.3550622039386443,
+   "ms_min": 7.627127999876393,
+   "ms_max": 8.243178000120679,
+   "ms_repeats": [
+    8.243178000120679,
+    7.627127999876393,
+    7.629261999973096
+   ],
+   "peak_gb_alloc_max": 0.6321368217468262,
+   "peak_gb_reserved_max": 0.66015625,
+   "queries_per_s": 127.66192127462975,
+   "candidates_per_s": 2042.590740394076,
+   "queries_per_s_per_alloc_gb": 201.95299005340803
+  },
+  "K64_bs64": {
+   "ms_per_query": 17.77143200010566,
+   "ms_std": 0.05190516878384933,
+   "ms_min": 17.7119740001217,
+   "ms_max": 17.8076960000908,
+   "ms_repeats": [
+    17.7119740001217,
+    17.8076960000908,
+    17.794626000104472
+   ],
+   "peak_gb_alloc_max": 0.6986446380615234,
+   "peak_gb_reserved_max": 0.857421875,
+   "queries_per_s": 56.27008560672289,
+   "candidates_per_s": 3601.2854788302648,
+   "queries_per_s_per_alloc_gb": 80.54178410765628
+  },
+  "K200_bs200": {
+   "ms_per_query": 45.72614666666292,
+   "ms_std": 0.1821092831905789,
+   "ms_min": 45.615057999966666,
+   "ms_max": 45.9363139999914,
+   "ms_repeats": [
+    45.9363139999914,
+    45.627068000030704,
+    45.615057999966666
+   ],
+   "peak_gb_alloc_max": 1.3024859428405762,
+   "peak_gb_reserved_max": 1.97265625,
+   "queries_per_s": 21.869325821173106,
+   "candidates_per_s": 4373.865164234621,
+   "queries_per_s_per_alloc_gb": 16.79045055448242
+  },
+  "K16_bs32": {
+   "ms_per_query": 7.682134666683851,
+   "ms_std": 0.14793946357793714,
+   "ms_min": 7.578972000046633,
+   "ms_max": 7.85163199994713,
+   "ms_repeats": [
+    7.85163199994713,
+    7.615800000057789,
+    7.578972000046633
+   ],
+   "peak_gb_alloc_max": 0.6321368217468262,
+   "peak_gb_reserved_max": 0.66015625,
+   "queries_per_s": 130.17215180265387,
+   "candidates_per_s": 2082.754428842462,
+   "queries_per_s_per_alloc_gb": 205.92401411286312
+  },
+  "K64_bs32": {
+   "ms_per_query": 20.684258666685007,
+   "ms_std": 0.04212953028304419,
+   "ms_min": 20.63594399995054,
+   "ms_max": 20.713332000013907,
+   "ms_repeats": [
+    20.63594399995054,
+    20.70350000009057,
+    20.713332000013907
+   ],
+   "peak_gb_alloc_max": 0.6518731117248535,
+   "peak_gb_reserved_max": 0.689453125,
+   "queries_per_s": 48.34594345944072,
+   "candidates_per_s": 3094.140381404206,
+   "queries_per_s_per_alloc_gb": 74.16465350368196
+  },
+  "K200_bs32": {
+   "ms_per_query": 60.23819400002443,
+   "ms_std": 0.12632386300909446,
+   "ms_min": 60.155673999979626,
+   "ms_max": 60.383620000066,
+   "ms_repeats": [
+    60.383620000066,
+    60.17528800002765,
+    60.155673999979626
+   ],
+   "peak_gb_alloc_max": 0.7146487236022949,
+   "peak_gb_reserved_max": 0.779296875,
+   "queries_per_s": 16.600763296449333,
+   "candidates_per_s": 3320.1526592898667,
+   "queries_per_s_per_alloc_gb": 23.229263200486354
+  },
+  "K200_bs64": {
+   "ms_per_query": 53.80949866666924,
+   "ms_std": 0.5443433387124842,
+   "ms_min": 53.28910199998063,
+   "ms_max": 54.37498400002369,
+   "ms_repeats": [
+    54.37498400002369,
+    53.76441000000341,
+    53.28910199998063
+   ],
+   "peak_gb_alloc_max": 0.8213686943054199,
+   "peak_gb_reserved_max": 1.07421875,
+   "queries_per_s": 18.584079479993772,
+   "candidates_per_s": 3716.815895998754,
+   "queries_per_s_per_alloc_gb": 22.625746036874663
+  }
+ }
+}

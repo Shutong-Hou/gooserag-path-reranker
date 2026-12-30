@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """E63: answer-disjoint (clean-residue) twin results for WebQSP and MetaQA.
 
-Clean residue follows the companion contamination audit's definition:
+Clean residue definition:
 Q0 = {q : G(q) cap E_train = empty}, E_train = entities in >=1 training gold set.
 Counts: WebQSP 588/1627, MetaQA 407/14274.
 

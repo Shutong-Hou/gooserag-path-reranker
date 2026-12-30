@@ -1,0 +1,76 @@
+{
+ "engine": "vLLM 0.31.0 (transformers impl, LastPool, use_activation=False, llm.encode pooling_task=classify, raw logits z1-z0)",
+ "vllm_version": "0.31.0",
+ "torch_version": "2.13.0+cu130",
+ "command": "/mnt/e/GooseRAG/code/rog_qa_1127/_e81_vllm_qwen.py --gpu-mem-util 0.50 --max-num-seqs 1024 --repeats 3 --enforce-eager --out /mnt/e/GooseRAG/_release/results/e81_vllm_qwen_mn1024.json",
+ "script_sha256": "0afb9d27fe1861ce8dff12abef87713166b8d1d1e037e244ed09d44b51184437",
+ "model": "/mnt/e/GooseRAG/models/qwen25-0.5b-path-cls",
+ "dtype": "bfloat16",
+ "gpu_memory_utilization": 0.5,
+ "max_num_seqs": 1024,
+ "max_model_len": 256,
+ "tokenization_max_length": 160,
+ "enforce_eager": true,
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "idle_gpu_used_mib": 805,
+ "after_load_gpu_used_mib": 13376,
+ "after_load_delta_gb": 12.2763671875,
+ "nq": 50,
+ "repeats": 3,
+ "configs": {
+  "K16": {
+   "per_query_ms": 35.904804840001816,
+   "per_query_std": 0.9186590550768361,
+   "per_query_repeats": [
+    35.20642494000185,
+    36.945466840002155,
+    35.56252274000144
+   ],
+   "cross_query_50_ms": 13.091117486666613,
+   "cross_query_50_std": 0.03917005940466234,
+   "cross_query_50_repeats": [
+    13.092708760000278,
+    13.051176039998609,
+    13.129467660000955
+   ],
+   "gpu_total_used_after_load_gb": 13.0625,
+   "gpu_incremental_peak_gb": 12.5634765625
+  },
+  "K64": {
+   "per_query_ms": 72.15647691999948,
+   "per_query_std": 2.043626994268511,
+   "per_query_repeats": [
+    71.50139131999822,
+    70.52071678000175,
+    74.44732265999846
+   ],
+   "cross_query_50_ms": 49.06578807999873,
+   "cross_query_50_std": 2.131004833699616,
+   "cross_query_50_repeats": [
+    51.42752731999735,
+    47.28673586000241,
+    48.48310105999644
+   ],
+   "gpu_total_used_after_load_gb": 13.0625,
+   "gpu_incremental_peak_gb": 12.5634765625
+  },
+  "K200": {
+   "per_query_ms": 156.79746099333292,
+   "per_query_std": 0.29544597375831194,
+   "per_query_repeats": [
+    156.66426462000345,
+    157.13605617999747,
+    156.5920621799978
+   ],
+   "cross_query_50_ms": 124.03426854666577,
+   "cross_query_50_std": 3.5752672989958194,
+   "cross_query_50_repeats": [
+    125.53949833999923,
+    126.61080500000024,
+    119.95250229999783
+   ],
+   "gpu_total_used_after_load_gb": 13.0625,
+   "gpu_incremental_peak_gb": 12.568359375
+  }
+ }
+}

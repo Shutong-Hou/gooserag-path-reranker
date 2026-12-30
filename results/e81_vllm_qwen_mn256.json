@@ -1,0 +1,88 @@
+{
+ "engine": "vLLM 0.31.0 (transformers impl, LastPool, use_activation=False, llm.encode pooling_task=classify, raw logits z1-z0)",
+ "vllm_version": "0.31.0",
+ "torch_version": "2.13.0+cu130",
+ "command": "/mnt/e/GooseRAG/code/rog_qa_1127/_e81_vllm_qwen.py --gpu-mem-util 0.25 --max-num-seqs 256 --repeats 3 --enforce-eager --parity --out /mnt/e/GooseRAG/_release/results/e81_vllm_qwen_mn256.json",
+ "script_sha256": "0afb9d27fe1861ce8dff12abef87713166b8d1d1e037e244ed09d44b51184437",
+ "model": "/mnt/e/GooseRAG/models/qwen25-0.5b-path-cls",
+ "dtype": "bfloat16",
+ "gpu_memory_utilization": 0.25,
+ "max_num_seqs": 256,
+ "max_model_len": 256,
+ "tokenization_max_length": 160,
+ "enforce_eager": true,
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "idle_gpu_used_mib": 805,
+ "after_load_gpu_used_mib": 7232,
+ "after_load_delta_gb": 6.2763671875,
+ "nq": 50,
+ "repeats": 3,
+ "configs": {
+  "K16": {
+   "per_query_ms": 34.86289710666673,
+   "per_query_std": 0.3721736864757076,
+   "per_query_repeats": [
+    34.48367535999978,
+    34.877418280000256,
+    35.227597680000144
+   ],
+   "cross_query_50_ms": 12.442873853334126,
+   "cross_query_50_std": 0.0683360506021921,
+   "cross_query_50_repeats": [
+    12.519462420000309,
+    12.421025220000956,
+    12.38813392000111
+   ],
+   "gpu_total_used_after_load_gb": 7.0625,
+   "gpu_incremental_peak_gb": 6.5634765625
+  },
+  "K64": {
+   "per_query_ms": 70.6587079800003,
+   "per_query_std": 1.2176569901433008,
+   "per_query_repeats": [
+    69.91966527999921,
+    69.9923478400001,
+    72.06411082000159
+   ],
+   "cross_query_50_ms": 44.071890793333445,
+   "cross_query_50_std": 1.8919135056884808,
+   "cross_query_50_repeats": [
+    46.25533875999963,
+    42.91890552000041,
+    43.0414281000003
+   ],
+   "gpu_total_used_after_load_gb": 7.0625,
+   "gpu_incremental_peak_gb": 6.5634765625
+  },
+  "K200": {
+   "per_query_ms": 154.3148568,
+   "per_query_std": 0.26714905819381907,
+   "per_query_repeats": [
+    154.32199670000045,
+    154.57836434,
+    154.0442093599995
+   ],
+   "cross_query_50_ms": 117.21866605333389,
+   "cross_query_50_std": 0.441634638510005,
+   "cross_query_50_repeats": [
+    117.34396366000055,
+    116.72792084000093,
+    117.58411366000018
+   ],
+   "gpu_total_used_after_load_gb": 7.0625,
+   "gpu_incremental_peak_gb": 6.5654296875
+  }
+ },
+ "parity": {
+  "n_questions": 1627,
+  "n_prompts": 286340,
+  "hits1": 0.5894283958205285,
+  "h1_percent": 58.942839582052855,
+  "pytorch_hits1_ref": 0.5961893054701906,
+  "top1_entity_match_all": 0.9170251997541488,
+  "top1_entity_match_nonempty": 0.9164086687306502,
+  "wall_time_s": 205.234842974,
+  "ms_per_query_e2e": 126.14311184634298,
+  "peak_incremental_gb": 6.5947265625
+ }
+}

@@ -1,11 +1,12 @@
 | file | bytes | sha256 |
 |---|---|---|
-| .zenodo.json | 1228 | fd73292d3bfcb39237e505dc0d5457f4ca2be05993ff87eeb6121decfde86c5b |
-| CHECKPOINTS.md | 2235 | 4a229bab142b84afe8b7d91b6a53a0bf20a5518436817c9fcd0efd61bf6d8b06 |
-| CITATION.cff | 1017 | d9d06c27798be3b5d0274576b1c3391c94cb09d784edd6a7cd50d0a6f3605497 |
+| .zenodo.json | 1572 | 72360e1eb19af949ce4d7ee2df9e87d729fbeb02a6b716f705084bad44c29209 |
+| CHECKPOINTS.md | 5080 | 7049ae56c7a87a28005b90e937c5350c646219d2600e269d35d0e03c4a6bb972 |
+| CITATION.cff | 1439 | a99b4e0ac2628895819d0b25ed2d3edd70ef8339cb83f3b85967efafeabad7f3 |
 | LICENSE | 1072 | 943586417f516ac8fb4e99fc574be9111d5f31b271bb0add4a781926412da18a |
-| PROTOCOL.md | 18247 | 0799e2dc128815d1c8d34c37398df9a116aaf72bbcc2487472b80d8ab081f2fa |
-| README.md | 39930 | 61f320b3dbc5e55bc37ae8ae291e42be3cc6c4d47f0dfa6fb6445e8d655afd0f |
+| MODEL_CARD.md | 10453 | c354d025f84ff1cc16fa7f039db87b48c5acce6c2f76714558a417ac3ca2ee5d |
+| PROTOCOL.md | 32089 | 3d73df95fe2e42757d48f3786b08fc32ea01e5a6e43196701f78f330f0fba2c9 |
+| README.md | 49661 | 8e874139a63956a003f240362b8bdcb4773e9d9a2be290bc2dc3c4d60fb1e30a |
 | requirements.txt | 126 | 7c663767f33ce4d14766c3f36ee68cfeb6ccb76aa51b1058710485f5f1889645 |
 | code/_add_entity_chain2.py | 2122 | f97d5bc07aec79fc6f213a06e3c2c22c6e2ccb9df8e702d491c355ee0c413aaa |
 | code/_bench_lat.py | 1882 | 390ce440733938cd32d9ab8762629b13ac305326f48b23f14b9d6278953e1207 |
@@ -21,9 +22,9 @@
 | code/_e56_summary.py | 2742 | db7c0fbabe3afeb872296feb05c0d8bd0d05d13936f76684c6c5e2f40a0c921f |
 | code/_e57_summary.py | 2893 | 0f975c97ab5c82770cb09a016d46c5574dedf9d0037b1bc1524adc826a52cfeb |
 | code/_e58_system_to_reader.py | 6495 | 34075f087022a3ef58a1e9d31db69ddc10f1d26da8cbdb5d0fa4e717042c8b67 |
-| code/_e60c_paired.py | 2527 | 903b82a22a355c76104a702a751f6432ca367ca61ebf95663e3b610785cfd1b0 |
-| code/_e63_clean_subset.py | 9051 | a751a7fbeb12418468f0dea639d6ff72ef126d85b62e41c76ca36ab62b449141 |
-| code/_e64_ext_summary.py | 4863 | 06c5a017c19ae97a54d4251f8bbf90d4ea2b4bf5b8f2e7e00c11d97e1b2930f6 |
+| code/_e60c_paired.py | 2632 | 4e85b4dc6758a073f43c389dfcd4d5a1ded101d68bd2e1283d67c055f81eaa03 |
+| code/_e63_clean_subset.py | 9007 | e978d1af1e72b5fc552610f2af300b0f8c02e1033abf91f22651b9860dc7688f |
+| code/_e64_ext_summary.py | 4929 | 1730423a39356e90346e7bee2bf1dd49c9f1cfc8604cd5bfac57ee81cc5a2c10 |
 | code/_e65_reader_recheck.py | 3357 | 700c115dcc2f1a895887e30fa8521706a3e144397b5989a2a260464e1b8811a0 |
 | code/_e66_top100_from_dumps.py | 2192 | 943a9fb0aea4b59580c48a21320fdb4dcf77c4c9855023cce0d02f0e800a04fd |
 | code/_e67_cwq_overlap_sensitivity.py | 1614 | 7ebf71ed97e862970d5813a6cf0c01d32452a51ca2d3cadee1b7f806b337b7bc |
@@ -34,6 +35,13 @@
 | code/_e73_llm_latency.py | 4135 | 4a0ad8f01ea304924d26ec39807166b23bcff10b5c2e01e7bc5e87785c90cd21 |
 | code/_e74_trained_qwen_latency.py | 4194 | f9d68c4d924154508e98403b8c7d5ef81a0955d6298d44afb17aab5c8925f07b |
 | code/_e75_external_pools.py | 12982 | a5b774d8b32afe1f5bddae134e07db6b05772fa321e8abf11c597a483f42df51 |
+| code/_e76_rank1_baseline.py | 16436 | 5738d2b7f8f3a93865df711dc37fae186c05aec3b17dbce3370e7f40bda9f79e |
+| code/_e76_rank1_summary.py | 3675 | 41cd9c1162f0fd3da8e07292363e5170af4c670deed093d67c2a898bafe36d57 |
+| code/_e77_qwen_plain_summary.py | 3791 | 92e35ea68edaf46154552b42ff0177078abdf3b3bd16ebe1578f34ba358bda93 |
+| code/_e80_clean_latency.py | 8113 | bad3e0c9566c58549f88db45c10a7aa79cc825c73f6c8a9332caa06f241aabd4 |
+| code/_e81_export_qwen_cls.py | 3097 | 820a53ee660cd1b8c99cc44f2acbb80a557095f1f53fabae1f5881dc94161d83 |
+| code/_e81_vllm_qwen.py | 11012 | 0afb9d27fe1861ce8dff12abef87713166b8d1d1e037e244ed09d44b51184437 |
+| code/_e82_flat_pool.py | 5923 | 41948bf7357e5f3a9c45d1b5fbc440ae1ef3c792131c0ccd057c48325d701909 |
 | code/_m0_fusion.py | 1860 | cbf529f896bd9813d439615e417546271afb2e15de644e79ec9340c175a52dfa |
 | code/_metaqa_hop.py | 2070 | 761a998fe08cd07f9c9afb926c179dad2e36b6218e6ee1ccb85c4bef5102e487 |
 | code/_p01_samepool.py | 3446 | 036ea41bf77c5d7008e9569dbe2ece4683a9feb3ad9e479ed17cc2af38d23c3e |
@@ -68,7 +76,10 @@
 | code/run_e60b_dump.ps1 | 1008 | 0459690bfc43f8a2f7bfa97dd7665f58ab5ea6631f8382dec5ebb65c050ceb5f |
 | code/run_e62_ours_plain_seeds.ps1 | 1376 | f8d11aa5d6cb0c7209ed4f95f58bcc9f35d30975c87d060d20f198dbc7fb65fe |
 | code/run_e64_ext_rerun.ps1 | 1968 | 5d6ce6ed58b28b2853445fb3a04127f83c7a2778d75d3c1be46b21c47c447f68 |
+| code/run_e64_qwen_plain.sh | 1066 | ebf2865eda3d1cba1ce3a1938756166e683c9706fe0497f9009aad4c7c06a81d |
 | code/run_e64_qwen_v2.sh | 1003 | 9b45dc25db3fd3b9ca293519438967ba0d45168bd32cde875c9ea519a666f9bf |
+| code/run_e76_rank1.sh | 1043 | 3a96f81de9addbe76fbf337dd7d6d0bf8cb57dadd704d9bb12c77e5439e13093 |
+| code/run_e80_e81_latency.sh | 2872 | 85e56c2bb3855266b301675ff77fde5a244b41589091c50ea107d845bf7aa7cb |
 | code/run_m4.ps1 | 2500 | a4e8e866a868b79b8c0c30bd5c6b85a958387b9372136dc73aecedd99087d891 |
 | code/split_safetensors.py | 3981 | 0490fc5844b7a4426487d96f9a080be4cd46b6600d581bd0f7d55ceeb3c4935a |
 | code/train_head_vghn.py | 4691 | a5394c725c4dad76781646aa441e1e9c3425cb16f93fdd6221ca24f01903c578 |
@@ -91,7 +102,8 @@
 | data/mined_webqsp_train_plain.jsonl.gz | 8813067 | 51da923b7dc586a7939497e2566352ba3ca68af7119865e6636edef837c72204 |
 | data/mined_webqsp_train_vghn.jsonl.gz | 8897718 | 396cfade95b251761d67bf450aa3765515c039389b914d92d4a583ecdcf62ebb |
 | data/webqsp_rwkv7_heads.pt | 1734298 | 582f3d3de25f3039c86e39bc4acfc4e472e5047631e7e2ceeb3c05ea0569ee90 |
-| docs/实验台账.md | 96143 | fcf251b06342b51b759b2aa0280caa2651bd32e509662309d279906d63076e50 |
+| demo/bring_your_own_pool.ipynb | 6997 | 94e098e584677b6a7af9e09607097ee1b562763ee7df56001038bdcaa2fd2b94 |
+| docs/LEDGER_EN.md | 13969 | 8a10ed137fb9ee9e3850ed713967551aa7da805b6e7f15c8c106211864aaeda2 |
 | logs/_e56_cwq_seeds.log | 88844 | 16411015e69bd392640dda40569730324683c4dea1bba213672c18258776af3d |
 | logs/_e56_rescore.log | 16158 | 23d45855818649bde77058bcc64070a12d290251562ebd4a3aa43b5563a23040 |
 | logs/_e57_ext_seeds.log | 30236 | ab16f4ac32875b1559ef7d9096068f3cadbf6bbc4a39800b8e538a8d72cd4478 |
@@ -206,6 +218,13 @@
 | results/e75_rog_beam3_plus_1hop_hits_s42.jsonl | 199301 | bfeae8373a0c5384690a4efdb5a4c5683cbeca3d7720683fe1a398e43b7d489c |
 | results/e75_rog_beam3_plus_1hop_hits_s43.jsonl | 198483 | 37b0b1c33bfc6ed9e103eece5ab1a13434157c16b3c40015743587a0391212e1 |
 | results/e75_rog_beam3_plus_1hop_hits_s44.jsonl | 198403 | 9eaf7e4eb55a39131780004386a04ce620f55a6ac1487b0eb93304d0e72a393f |
+| results/e76_rank1_0.5b_eval.json | 660 | 68124b0e6a2b79d0e291e52483af1fda454f35b26634100649f39c32ae39e3ed |
+| results/e76_rank1_0.5b_hits.jsonl | 48629 | 462e6933d8f6fe5cb5e72ff367cc75d99ebda01335e397da4c0017e9e59d2f37 |
+| results/e76_rank1_0.5b_latency.json | 1308 | 2d2badceb1885597d23c31d772f2425332ca399fa4697156a8ea0443656f9504 |
+| results/e76_rank1_0.5b_summary.json | 1193 | 4cce048bb8145b6b8367db04184a7568d341280093cff37892f30bc337db4e1c |
+| results/e77_qwen_plain_summary.json | 1522 | e5b94f6e04ee9da77ffb8e1c921ef05773bdc85ac44dd2b5bf26a63555abf1dc |
+| results/e81_vllm_qwen_mn1024.json | 2309 | 19a2e499fdac372a7dfe3c161c1e7f3f21d05c7bc96450d8ae0b3daff73607a6 |
+| results/e81_vllm_qwen_mn256.json | 2677 | ed793e956bbc4457354631b38e93a25a8e0d59a911ec940ebc35d58a9b34f924 |
 | results/ext_bert_path_s42_test.json | 173 | daf8513ee13fe0816c867de712a0ef21a5288c459229e0e09b6462f07c0fe641 |
 | results/ext_bert_path_s42_test.json.preds.jsonl | 512037 | 3546c67e8ea9e9d9d2ca940bf9251a46f841768a89307af7fca55fb11f7db00a |
 | results/ext_bert_path_s43_test.json | 173 | 02c872c9f218217258d5484f3585d2bba512fa39e3b4effdbe4a517f3566734a |
@@ -224,6 +243,8 @@
 | results/ext_qwen_path_trained_v2_test.json.preds.jsonl | 513188 | da0c886c6511d60e9d49dc715627658e7a066ee7aa70d131223bd27380b4d5f1 |
 | results/ext_qwen_plain_test.json | 142 | 42fc60a75b2df7d2d7636de7e248e500caa7bb2f28d267485cfe42dae37411fd |
 | results/ext_qwen_plain_test.json.preds.jsonl | 534687 | 2a90a516d1e53d5092c64fef97c62d44fc2e8108a0d487ef7c905f42cf1ba701 |
+| results/ext_qwen_plain_trained_v2_test.json | 186 | dd9e0d89bb7ad6427738630e0dba3f43c000cb54ab61c4c2f55c1945c3f0996d |
+| results/ext_qwen_plain_trained_v2_test.json.preds.jsonl | 512652 | 2593cfa8a941ae3be988f44c0d00ded49c6bdab990a868cec9a0fc146e76762b |
 | results/ext_t5_path_s42_test.json | 161 | 9cf8e5eb20773f46c3b8551d033f4d2f39d272b485dd73afcdd84395e1229b08 |
 | results/ext_t5_path_s42_test.json.preds.jsonl | 511015 | 459a780b2797b0797c3988caea8d400bddedccfc57385fd6c5d6600f1439c1b0 |
 | results/ext_t5_path_s43_test.json | 161 | 76f7f55036a7ef865fb71093517159927de91fe04d5ddb64981c1817ba7140d3 |
@@ -235,6 +256,7 @@
 | results/hist_amortize2.json | 1308 | 4fd53aa5f93e0863edb110f565510f7f6107f0ff15bc408db685835b7715541b |
 | results/m0_gnnrag_host_eval.jsonl | 867075 | eb6edb957a9fd965cae29db82902b9d84aa1d85ff68b19b1ff4e51711140485d |
 | results/metaqa_xfer_webqsp.json | 912 | c778c5100712afd37f2463d67dde349cae078be9a596c4ed9a1d68b33d3c1164 |
+| results/ours_191m_flat.json | 2461 | 54e3d8e37dfe278a2b8ecffd52fe2420187c94faf27a1e2801acc90cd7eeda53 |
 | results/ours_pool200.jsonl | 516659 | 2196aa28150b514963d5940bd8174c734c39441bf0907960d12b223251f5344b |
 | results/p01_stats_webqsp_samepool.json | 725 | 3b21fad83f88497bfa23b516a5d6f410d6d7a21a00c9582bf31fd7a4efe4fb8c |
 | results/p04_breakdown.json | 340 | 606235c6b7b3501e0b29343e93bb9d10d8676ecdd18826747cad203049544625 |
@@ -262,6 +284,7 @@
 | results/p19_stats_twin.json | 354 | be8fb5d4ec06cb011a2f1756914d712d085b201012e4831add6413b7bea82412 |
 | results/p2_cwq_truncation.json | 1823 | df88194f6e580a8217fb4bc5ccb399944224e97c3348fbf8948a49e4dba540ac |
 | results/pool_table_test.json | 490 | 4c8dc733e51cb0f3085e67432712afb7468d7d898187599518e35bdae18bbf70 |
+| results/qwen_0.5b_flat.json | 2443 | 1a882c14ad96fc3525ffdc2fb6a35039147c55ddc170db5de1410a303f9296c5 |
 | results/rog_plugplay.jsonl | 110356 | c4dd575648d0c4cbdf1bf539753c49a7e6c18238eece52e909a56760988852a6 |
 | results/rog_plugplay_full.jsonl | 960687 | fc9d040d811915f184f8f75022e8f0177ec2eac7e768587a5dd418d90d7e61a2 |
 | results/rog_plugplay_full_joint.jsonl | 960819 | 66f6d09f6aa1008767f91a70915516934d3b035e9a2dbcd53a642832787797cc |
@@ -273,3 +296,8 @@
 | results/stats_bert_vs_qwentrained.json | 423 | 4088976c12193765d4193f7f225ede1c899d33c28a83aae52bb224a1271dec9c |
 | results/stats_ours_vs_bertpath.json | 397 | b99326e6d4c9217692ba6c0f491f91ad1334b4ca3c6747b79f5e0073fa7dbd17 |
 | results/stats_ours_vs_qwentrained.json | 407 | e5779e3c9af0aa73ac2a8f241ab7cfda42a62ff740e15658f765fb9ce15506b3 |
+| results/e80_clean/bert_base_path_s42.json | 4050 | 77b062cf235c2b77fb55046e92afb2bbc05eb3720827b31401432ba94e2f6c79 |
+| results/e80_clean/bert_base_plain_s42.json | 3578 | 76dd09362ce16280bac61bcea194f34599f55617cf363f6aa916a52871ca23ea |
+| results/e80_clean/ours_191m_path.json | 5065 | 718ac8a76902731279603a65b8b1f19df963bfba02591110cfe39df7420a1711 |
+| results/e80_clean/qwen_0.5b_path_s42.json | 4957 | f96baf60127823f54b13539178a118b8c5dc8228ee415b4e1245451ad3fdec56 |
+| results/e80_clean/t5_base_path_s42.json | 4054 | 95d3756d820a47f33389335f46c753bde69279565cb10bdc02d3dd95abc64f48 |

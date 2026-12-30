@@ -1,18 +1,22 @@
 # Frozen protocol
 
-**Protocol version 1.3 (2026-12-24).** Changelog: v1.0 fixed the initial protocol (experiments
-E1–E68); v1.1 is the reviewer-response revision and adds §3 empty/gold-absent definitions, the
-repeat-based cost protocol (§7), the current-recipe three-seed portability protocol with legacy
-checkpoint labels (§8), the updated headline threshold (p ≤ 2.6e-5), the CWQ clean residue, and the
-shipped logs under `logs/`; v1.2 adds E74 (trained 0.5B latency/memory in §7) and the IR-framing /
-resource-inventory revision; v1.3 adds §9 (GooseRAG-PathPools adapter and external retriever pools,
-E75). Protocol values themselves are unchanged.
+**Protocol version 1.5 (2026-12-26).** Changelog: v1.0 fixed the initial protocol (experiments
+E1–E68); v1.1 adds §3 empty/gold-absent definitions, the repeat-based cost protocol (§7), the
+current-recipe three-seed portability protocol with legacy checkpoint labels (§8), the updated
+headline threshold (p ≤ 2.6e-5), the CWQ clean residue, and the shipped logs under `logs/`; v1.2
+adds E74 (trained 0.5B latency/memory in §7) and the resource-inventory update; v1.3 adds §9
+(GooseRAG-PathPools adapter and external retriever pools, E75); v1.4 adds §10 (Rank1-0.5B
+pointwise-reasoning external baseline, E76) and §11 (0.5B decoder path-conditioning twin, E77);
+v1.5 adds §12 (E80 clean idle-GPU cross-encoder latency/memory, which supersedes the E74 latency
+timings), §13 (E81 vLLM continuous-batching serving benchmark of the trained 0.5B
+cross-encoder) and §14 (E82 flat cross-query pooling in PyTorch). Protocol values for accuracy
+experiments are unchanged.
 
 This file records the evaluation protocol that was fixed before the final test runs. The main
 evaluation script (`eval_e2e.py`) uses these values as defaults (dataset-dependent hops default to
 2 for WebQSP/CWQ and 3 for MetaQA); every result file records the exact command that produced it in
-`docs/实验台账.md` and `README.md`. Training, evaluation and analysis logs for the headline,
-revision and audit runs are shipped in `logs/` (51 files).
+`docs/LEDGER_EN.md` and `README.md`. Training, evaluation and analysis logs for the headline and
+extended-evaluation runs are shipped in `logs/` (51 files).
 
 ## 1. Pipeline hyper-parameters
 
@@ -131,7 +135,7 @@ RTX 3090; re-running stored checkpoints across GPUs reproduces accuracy within 0
 
 Verifier top-k, beam width, hop limit, fusion weights and the training recipe were all fixed before
 the final runs. The exploratory sweeps that informed them are kept in `results/` and are labelled
-exploratory in `docs/实验台账.md`; they are not used as headline numbers.
+exploratory in the experiment records; they are not used as headline numbers.
 
 ## 6. Known non-determinism
 
@@ -163,16 +167,21 @@ reported as mean ± std; peak memory is `torch.cuda.max_memory_allocated()` (all
   `results/e73_llm_latency_top16.json` (top-16): Qwen2.5-0.5B-Instruct zero-shot listwise reranker,
   greedy decoding, 8 new tokens, 30 questions, 3 repeats, peaks 1.0669 GB (top-100) and 0.9611 GB
   (top-16), latencies 87.09±0.35 ms/query and 43.61±0.37 ms/query. Accuracy is near chance (7.4% at
-  top-100). The paper therefore claims a modest latency edge at 16 candidates (27.8 vs. 43.6 ms),
-  shared weights and no separate LLM, not an order-of-magnitude latency advantage.
+  top-100). Timing is compared against zero-shot 8-token generation only for context (43.6 ms vs.
+  27.8 ms at 16 candidates); clean cross-encoder comparisons are in §12.
 * `_e74_trained_qwen_latency.py` → `results/e74_trained_qwen_latency.json`: the matched-recipe
   *trained* Qwen2.5-0.5B listwise cross-encoder (`ext_qwen_path_trained_v2.pt`, test H@1 59.62),
   scored exactly as `ext_rerank.py eval` scores it (all K candidates in one forward batch, max length
-  160, bf16 autocast, including tokenisation), 50 questions, R=3, warmup 10 full passes on the same
-  RTX 3090. Results: 99.96±26.25 ms/query at K=16 (peak 2.639 GB), 402.05±27.24 ms at K=64 (2.788
-  GB), 1346.02±49.64 ms at K=200 (4.386 GB). At K=16 the 191M verifier (27.8 ms, 1.215 GB) is 3.6×
-  faster and uses 1.22 vs. 2.64 GB; the paper reports trained and zero-shot timings side by side and
-  keeps the zero-shot accuracy caveat (7.4%).
+  160, bf16 autocast, including tokenisation), 50 questions, R=3, warmup 10 on one RTX 3090.
+  Recorded values: 99.96±26.25 ms at K=16 (peak 2.639 GB), 402.05±27.24 ms at K=64 (2.788 GB),
+  1346.02±49.64 ms at K=200 (4.386 GB).
+  **Supersession notice (protocol v1.5):** during the E78/E80 follow-up benchmarks these latency
+  timings failed reproducibility on an idle GPU (clean K=16 is ~26.3 ms with ±0.1 ms std, versus
+  recorded repeats of 73/126/101 ms in E74 — a signature of external GPU pressure and Windows WDDM
+  shared-memory paging). Following this resource's policy of not editing historical result files in
+  place, `e74_trained_qwen_latency.json` is retained byte-identical for the record, but **all paper,
+  README and model-card latency numbers use E80 (§12) instead of E74**. Peak allocated memory in E74
+  was consistent with E80.
 
 ## 8. Portability protocol and checkpoint definitions (v1.1)
 
@@ -219,3 +228,162 @@ reported as mean ± std; peak memory is `torch.cuda.max_memory_allocated()` (all
   training; paired exact McNemar vs. the pool's base top-1; per-question hits in
   `results/e75_<pool>_hits_s<seed>.jsonl`; summary in `results/e75_external_pools.json`. The pools
   are derived inputs over public WebQSP questions/gold sets and keep the dataset's licence.
+
+## 10. Rank1-0.5B pointwise reasoning baseline (v1.4, E76)
+
+* **Model**: `jhu-clsp/rank1-0.5b` (MIT; base Qwen2.5-0.5B; Weller et al., 2025), loaded from
+  HuggingFace and not redistributed. Pointwise: each candidate receives its own reasoning chain.
+* **Prompt** (official Rank1 `return_prompt`): `Determine if the following passage is relevant to
+  the query. Answer only with 'true' or 'false'.\nQuery: {question}\nPassage: {passage}\n<think>`.
+  KG adaptation (path included): `passage = "Candidate answer: {entity}. Relation path: r1 -> r2."`;
+  `--no-path` uses `passage = "Candidate answer: {entity}."`. Raw prompt, no chat template.
+* **Decoding and score**: greedy (`temperature=0`), max 512 new tokens, stop when `</think>` is
+  generated (fallback appends `\n</think>` as in the official code); ranking score is
+  `P(true) / (P(true) + P(false))` from the next-token logits after `</think>` (tokens `" true"` =
+  830, `" false"` = 895), the official scoring rule. Candidates per question: top-200 mined pool
+  (same pool as all other systems); batch 256 (all candidates of a question in one call).
+* **Accuracy**: canonical WebQSP rows in file order; `--nonempty-only --limit 200` evaluates the
+  first 200 non-empty-pool questions (n=200; all other systems restricted to the same 200 IDs from
+  their full-test hit/pred files for paired tests). Hits in `results/e76_rank1_0.5b_hits.jsonl`;
+  summary in `results/e76_rank1_0.5b_eval.json`.
+* **Cost**: same 50 non-empty questions as E71/E74, K in {16, 64, 200}, batch 256, greedy
+  deterministic decoding; one repeat (R=1) because generation is deterministic, with per-question
+  wall time (tokenisation + generation + scoring pass) and peak allocated GPU memory on one
+  RTX 3090 (24 GB); summary in `results/e76_rank1_0.5b_latency.json`.
+
+## 11. 0.5B decoder path-conditioning twin (v1.4, E77)
+
+* **Matched twin on Qwen2.5-0.5B-Instruct**: identical loader/objective/seed to E64's trained
+  Qwen path row (`ext_qwen_path_trained_v2.pt`, H@1 59.62): same 2,218 groups, positive-preserving
+  sampling to 64, 90/10 hash split (1,979/239), set-mass listwise loss, 2 epochs, lr 1e-5,
+  accum 4, max-len 160, gradient checkpointing + chunk 16, seed 42, single run. The plain twin
+  (`ext_qwen_plain_trained_v2.pt`) removes only the relation path from the train and eval prompt
+  (`ext_rerank.py` without `--path`).
+* **Result**: plain 46.10 vs path 59.62 H@1 on the same 1,627-question pool; paired exact McNemar
+  +13.52 points (b/c = 291/71, p = 9.8e-33, 10k-bootstrap CI [+11.31, +15.73]). Per-question
+  predictions in `results/ext_qwen_plain_trained_v2_test.json.preds.jsonl`, summary in
+  `results/e77_qwen_plain_summary.json`.
+* **Scripts**: `run_e64_qwen_plain.sh`, `_e77_qwen_plain_summary.py`.
+
+## 12. Clean idle-GPU cross-encoder latency/memory (v1.5, E80 — supersedes E74 timings)
+
+* **Why re-measured.** E80 re-measures every single-pass cross-encoder under one uniform protocol
+  on a verified-idle RTX 3090 (pre-run `nvidia-smi` memory.used asserted `< 1500 MiB`, checked
+  programmatically before model load). Each arm runs in a fresh Python subprocess.
+* **Fixed settings.** First 50 non-empty questions of `mined_webqsp_test_vghn.jsonl` (identical 50
+  IDs across arms); `max_len=160` truncation/padding; bf16 `torch.autocast`; `torch.no_grad()` on
+  warmup and timing (an omitted `no_grad` in an intermediate test inflated peak allocated memory
+  10x via saved autograd activations and was caught and discarded before producing reported
+  numbers). Each model uses its exact evaluation prompt (`eval_e2e.prompt_verifier_path` for ours;
+  `ext_rerank.build_text` for BERT/T5/Qwen) and its released default attention implementation
+  (BERT `sdpa`, T5 `eager`, Qwen `sdpa`, ours FLA RWKV-7).
+* **Warmup rule (kernel-specific, disclosed).** `warmup=10` queries per configuration for
+  BERT/T5/Qwen (steady-state repeat stds 0.1–0.8 ms); `warmup=50` (one full 50-question pass) for
+  our RWKV-7 arm because FLA Triton kernels autotune on new batch shapes — with a 10-query warmup
+  one `K16_bs16` repeat hit a 333.6 ms autotune spike (mean 127.7±178.3 ms), whereas a 50-question
+  warmup removes it (23.78±0.11 ms). `warmup_queries` is stored in every arm's JSON.
+* **Repetitions and batching.** `R=3` timed repeats over the
+  50 questions; mean ± std of per-query wall ms, peak allocated (`max_memory_allocated`) and
+  reserved (`max_memory_reserved`) memory. Configurations: `bs=K` (all K candidates of a question
+  in one batch, matching `ext_rerank.eval_ce`) and `bs=32` (chunked forward passes, matching
+  `gooserag_adapter.py`'s default batch size) at K in {16, 64, 200}, plus a K=200 batch-size sweep
+  (`bs` in {16, 32, 64, 128, 200} for ours and Qwen).
+* **Checkpoints timed.** Seed-42 checkpoints for latency (`verifier_ft_webqsp_exp_path_s42.pt`,
+  `ext_bert_path_s42.pt`, `ext_bert_plain_s42.pt`, `ext_t5_path_s42.pt`,
+  `ext_qwen_path_trained_v2.pt`). H@1 values in Table 3 / Fig. 1c remain the Table 3 three-seed
+  means for RWKV/BERT/T5, single seed-42 run for Qwen, and the n=200 subset for Rank1 (labelled).
+* **Script and outputs.** `_e80_clean_latency.py --arm {ours,bert_path,bert_plain,t5_path,qwen_path}
+  --warmup {50 for ours, 10 otherwise} --repeats 3` (orchestrated together with E81 by `run_e80_e81_latency.sh`); one JSON per
+  arm directly emitted by its command in `results/e80_clean/*.json`, each recording `command`,
+  `script_sha256`, torch/transformers versions, pre-run GPU memory and attention implementation.
+* **Summary values (bs=32, K=16/64/200 ms; K=200 allocated GB)** — ours 24.14±0.28 / 73.52±0.07 /
+  209.28±0.30 ms (1.84 GB); BERT-path 7.68 / 20.68 / 60.24 ms (0.71 GB); T5-path 10.22 / 32.91 /
+  94.98 ms (0.79 GB); Qwen 27.67 / 86.34 / 246.75 ms (2.82 GB). At `bs=K` and K=200: ours 181.62 ms
+  (6.19 GB), BERT 45.73 ms (1.30 GB), T5 80.71 ms (1.80 GB), Qwen 207.29 ms (4.38 GB). BERT-plain
+  K=200 is 49.93 ms (bs=32) and 33.10 ms (bs=K). Peak allocated GB values above are max over R=3.
+
+## 13. vLLM continuous-batching serving benchmark (v1.5, E81)
+
+* **Motivation.** A common objection to cross-encoder latency comparisons is that a 0.5B model
+  served under vLLM/SGLang continuous batching closes the gap. E81 serves the exact trained
+  Qwen2.5-0.5B path cross-encoder weights under vLLM 0.31.0 rather than relying on argument.
+* **Exact-weight export.** `_e81_export_qwen_cls.py` maps `ext_qwen_path_trained_v2.pt`
+  (`enc.*` -> `model.*`, `head.weight` -> `classifier.weight`, which is the module name of the
+  classification head in vLLM's `TransformersForSequenceClassification` wrapper; config
+  `architectures` is `Qwen2ForSequenceClassification`) into an HF checkpoint directory. `head.bias` is omitted in this export because
+  `nn.Linear(..., bias=False)` is standard here and a constant logit-offset difference cannot
+  change within-question ranking; we verify equivalence empirically by scoring all 1,627 test
+  questions and comparing both H@1 and per-question top-1 entity agreement against the PyTorch
+  CrossEncoder predictions.
+* **vLLM configuration.** Offline `LLM` in WSL Ubuntu (`/root/vllm_venv`), `runner="pooling"`,
+  `convert="classify"`, `model_impl="transformers"` (vLLM's HF sequence-classification wrapper),
+  `pooler_config={"seq_pooling_type": "LAST", "use_activation": False}` (last non-pad token,
+  raw logits — identical pooling to `ext_rerank.CrossEncoder`), `dtype="bfloat16"`,
+  `max_model_len=256`, tokenization `truncation=True, max_length=160`, and **`enforce_eager=True`**
+  (disables torch.compile AOT compilation and CUDA graphs: with `enforce_eager=False` vLLM 0.31's
+  AOT compilation of the HF transformers wrapper aborts in torch dynamo with `Source mismatch
+  for collections.abc` under transformers 5.17; vLLM's continuous-batching scheduler, varlen
+  packing and GPU attention kernels remain active).
+* **Two serving regimes** on the same 50 non-empty questions, K in {16, 64, 200}, warmup 10
+  queries (per-query) / 2 calls (batch-50), R=3 repeats, `use_tqdm=False`:
+  (i) `per_query` submits one question's K candidates per call (continuous
+  batching within an online query);
+  (ii) `cross_query_50` submits all 50 questions' K candidates in one list
+  (continuous batching across 50 concurrent queries, vLLM's recommended high-throughput usage).
+  Calls use `llm.encode(..., pooling_task="classify", pooling_params=PoolingParams(task="classify",
+  use_activation=False))` to read raw logits `o.outputs.data` and score `z[1] - z[0]` (vLLM's
+  `llm.classify` wrapper rejects unactivated 2-D logit tensors by design).
+* **Engine memory settings and reporting.** Two engine configurations are shipped:
+  `gpu_memory_utilization=0.25, max_num_seqs=256` (with `--parity` on all 1,627 questions) and
+  `gpu_memory_utilization=0.50, max_num_seqs=1024`. Because vLLM preallocates pools in a separate
+  `EngineCore` subprocess, parent-process `torch.cuda.max_memory_allocated()` does not capture
+  serving memory; E81 instead samples total GPU `memory.used` via `nvidia-smi` every 50 ms and
+  reports both post-load incremental GB and peak incremental GB (including vLLM's preallocated
+  pools), alongside our PyTorch `max_memory_allocated`. Results:
+  `results/e81_vllm_qwen_mn256.json` and `results/e81_vllm_qwen_mn1024.json`.
+* **Measured results (E81).** With `max_num_seqs=256, gpu_memory_utilization=0.25`: per-query
+  K=16/64/200 = 34.9±0.4 / 70.7±1.2 / 154.3±0.3 ms; cross-query-50 = 12.4±0.1 / 44.1±1.9 /
+  117.2±0.4 ms; post-load incremental GPU memory 6.28 GB, peak incremental 6.57 GB (of which vLLM
+  logs 4.67 GiB KV cache, 1.05 GiB weights/non-torch, 0.28 GiB peak activation). All 1,627 test
+  questions in one list take 205.23 s = 126.14 ms/query including tokenisation. With
+  `max_num_seqs=1024, gpu_memory_utilization=0.50`: per-query 35.9/72.2/156.8 ms, cross-query-50
+  13.1/49.1/124.0 ms, peak incremental memory 12.57 GB (larger pools do not improve speed).
+* **Parity gate and near-tie diagnosis.** `mn256` scores all 1,627 questions (empty pools as
+  misses): H@1 = 58.94% vs. PyTorch 59.62% (−0.68 points), per-question top-1 string agreement
+  91.7% overall (91.6% non-empty). Shipped assertion requires `top1_entity_match_all > 0.90` and
+  `|H@1_vLLM - 59.619| < 1.0` points (script aborts after saving diagnostics otherwise). A
+  separate diagnostic on 200 non-empty questions confirmed: (a) token IDs match HF tokenizer
+  20/20 exactly; (b) omitted `head.bias` only adds a constant per-query offset (mean `z1-z0`
+  offset +0.018, logit scales around −13.9 / +9.35); (c) mismatched questions have mean top-2
+  margin 0.083 logits vs. 1.77 on matching questions; (d) PyTorch itself re-run on WSL torch
+  2.13 vs. stored Windows torch 2.5 predictions agrees only 94.0% on those 200 IDs. Conclusion:
+  identical weights, with bf16 kernel reduction-order tie flips on borderline candidates. Fig. 1c
+  therefore plots vLLM points at vLLM's own measured 58.94 H@1, not PyTorch's 59.62.
+
+## 14. Flat cross-query pooling in PyTorch (v1.5, E82)
+
+* **Purpose.** E81's `cross_query_50` puts all 50*K candidates in one flat list, whereas E80 loops
+  over queries. E82 tests whether giving our PyTorch cross-encoders the same flat cross-query
+  pool closes the gap to vLLM, separating cross-query batching from kernel/packing efficiency.
+* **Protocol.** Same first 50 non-empty mined WebQSP questions (50*200 = up to 10,000 candidate
+  strings per run), max_len=160, bf16 autocast, `no_grad`, idle RTX 3090 asserted `<1500 MiB`
+  before model load, one fresh subprocess per arm, one full 10,000-prompt warmup pass per
+  batch size, R=3 timed passes; PyTorch `max_memory_allocated` and `max_memory_reserved`.
+  Batch sizes {200, 256, 512, 1024}.
+* **Script and outputs.** `_e82_flat_pool.py --arm {ours,qwen}`; directly emitted
+  `results/ours_191m_flat.json` and `results/qwen_0.5b_flat.json` (record `command`,
+  `script_sha256` and memory peaks).
+* **Results (ms/query; alloc GB / reserved GB).**
+  * Ours: bs=200 171.7 (6.19/11.25), bs=256 170.9 (7.64/14.35), bs=512 184.0 (14.28/26.34),
+    bs=1024 444.6 ms (27.57 alloc / 51.88 reserved -> WDDM paging). Flat pooling saves only
+    ~18% latency over bs=32 (170.9 vs. 209.3 ms) at >5x reserved memory (14.35 vs. 2.79 GB),
+    so bs=32 is the memory-efficient default.
+  * Qwen PyTorch: bs=200 212.0 (4.39/5.23), bs=256 212.1 (4.91/6.00), bs=512 243.8, bs=1024 273.0.
+    Flat cross-query batching gives Qwen no speed-up over per-query bs=200 (207.3 ms), whereas
+    vLLM per-query is already 154.3 ms -> vLLM's advantage comes mainly from varlen packing and
+    fused kernels, not cross-query continuous batching.
+* **Matched per-GB accounting (K=200, ours bs=32 vs. vLLM batch-50).** On PyTorch allocated memory
+  ours is 2.60 vs. vLLM 1.30 q/s per GB; on matched reserved/incremental footprint (PyTorch
+  `max_memory_reserved` 2.79 GB vs. vLLM peak incremental total 6.57 GB) ours is 1.71 vs. 1.30
+  q/s per GB (1.32x). Against Qwen PyTorch bs=32 (3.32 GB reserved, 1.22 q/s per GB) ours is
+  1.40x on reserved and 1.81x on allocated memory.

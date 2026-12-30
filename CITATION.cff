@@ -1,14 +1,22 @@
 cff-version: 1.2.0
 message: "If you use GooseRAG or GooseRAG-PathPools, please cite this resource."
 type: software
-title: "GooseRAG: A Reusable Path-Conditioned Reranker and a Controlled Testbed for KGQA Retrieval"
+title: "GooseRAG: A Frozen 191M Path-Conditioned Reranker and a Controlled Testbed for RAG Candidate Ranking"
 version: 1.4.1
 date-released: 2026-12-25
 authors:
   - family-names: Hou
     given-names: Shutong
-    affiliation: "Faculty of Software Technologies, Shanxi Agricultural University, China"
+    affiliation: "Faculty of Software Technologies, Shanxi Agricultural University, China; Dipsyche Lab, China"
     email: praxel.cn@gmail.com
+  - family-names: Ma
+    given-names: Kailei
+    affiliation: "Faculty of Software Technologies, Shanxi Agricultural University, China; Dipsyche Lab, China"
+    email: 20251600906@stu.sxau.edu.cn
+  - family-names: Fan
+    given-names: Zeyu
+    affiliation: "Faculty of Software Technologies, Shanxi Agricultural University, China; Dipsyche Lab, China"
+    email: 20251600907@stu.sxau.edu.cn
 repository-code: "https://github.com/Shutong-Hou/gooserag-path-reranker"
 url: "https://github.com/Shutong-Hou/gooserag-path-reranker"
 doi: 10.5281/zenodo.25621494

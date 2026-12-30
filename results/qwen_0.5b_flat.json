@@ -1,0 +1,76 @@
+{
+ "arm": "qwen",
+ "label": "qwen_0.5b_flat",
+ "ckpt": "E:\\GooseRAG\\data\\rog_qa\\ext_qwen_path_trained_v2.pt",
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "torch": "2.5.1+cu121",
+ "pre_run_gpu_used_mib": 782,
+ "command": "code/rog_qa_1127/_e82_flat_pool.py --arm qwen --outdir E:/GooseRAG/_release/results",
+ "script_sha256": "41948bf7357e5f3a9c45d1b5fbc440ae1ef3c792131c0ccd057c48325d701909",
+ "no_grad": true,
+ "max_len": 160,
+ "repeats": 3,
+ "nq": 50,
+ "configs": {
+  "K200_flat_bs200": {
+   "ms_per_query": 212.0291060000212,
+   "ms_std": 0.5688192203378373,
+   "ms_repeats": [
+    211.5552060000482,
+    211.87220399995567,
+    212.65990800005966
+   ],
+   "peak_gb_alloc_max": 4.385318756103516,
+   "peak_gb_reserved_max": 5.234375,
+   "queries_per_s": 4.716333615064623,
+   "queries_per_s_per_alloc_gb": 1.0754825081986112,
+   "queries_per_s_per_reserved_gb": 0.9010308995944354,
+   "warmup": "one full 10,000-prompt pass per bs"
+  },
+  "K200_flat_bs256": {
+   "ms_per_query": 212.12580533334403,
+   "ms_std": 1.274003103201181,
+   "ms_repeats": [
+    211.19483599992236,
+    211.6048540000338,
+    213.57772600007593
+   ],
+   "peak_gb_alloc_max": 4.90535831451416,
+   "peak_gb_reserved_max": 6.00390625,
+   "queries_per_s": 4.71418363469996,
+   "queries_per_s_per_alloc_gb": 0.9610273770932197,
+   "queries_per_s_per_reserved_gb": 0.7851860835934872,
+   "warmup": "one full 10,000-prompt pass per bs"
+  },
+  "K200_flat_bs512": {
+   "ms_per_query": 243.76104800001485,
+   "ms_std": 0.21671998651428998,
+   "ms_repeats": [
+    243.53586400000495,
+    243.77910600000178,
+    243.96817400003783
+   ],
+   "peak_gb_alloc_max": 7.291314125061035,
+   "peak_gb_reserved_max": 9.09765625,
+   "queries_per_s": 4.102378161747725,
+   "queries_per_s_per_alloc_gb": 0.562639064972857,
+   "queries_per_s_per_reserved_gb": 0.45092692546475643,
+   "warmup": "one full 10,000-prompt pass per bs"
+  },
+  "K200_flat_bs1024": {
+   "ms_per_query": 273.00154600001406,
+   "ms_std": 0.5233620450144915,
+   "ms_repeats": [
+    272.48912200011546,
+    272.9803159998846,
+    273.5352000000421
+   ],
+   "peak_gb_alloc_max": 12.064651489257812,
+   "peak_gb_reserved_max": 16.19921875,
+   "queries_per_s": 3.6629829195177837,
+   "queries_per_s_per_alloc_gb": 0.30361282485277336,
+   "queries_per_s_per_reserved_gb": 0.22612096151351643,
+   "warmup": "one full 10,000-prompt pass per bs"
+  }
+ }
+}

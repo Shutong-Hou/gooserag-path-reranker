@@ -12,8 +12,11 @@ import os
 import statistics as st
 from math import comb
 
-D = r"E:\GooseRAG\data\rog_qa"
-EXT = r"E:\GooseRAG\_e64_tmp\ext"
+# Inputs are the shipped per-question files in <repo>/results (override with GOOSERAG_RESULTS).
+_HERE = os.path.dirname(os.path.abspath(__file__))
+RES = os.environ.get("GOOSERAG_RESULTS", os.path.normpath(os.path.join(_HERE, "..", "results")))
+D = RES
+EXT = RES
 SEEDS = (42, 43, 44)
 
 
@@ -33,9 +36,8 @@ def load_preds(path):
     return out
 
 
-def ours_dump_hits(s):
-    rows = json.load(open(os.path.join(D, f"dump_e60_ours_path_s{s}.json"), encoding="utf-8"))
-    return {r["id"]: int(r.get("gold_rank") is not None and r["gold_rank"] == 0) for r in rows}
+def ours_hits(s):
+    return load_preds(os.path.join(RES, f"e60_ours_path_hits_s{s}.jsonl"))
 
 
 def paired(a, b):
@@ -96,7 +98,7 @@ def main():
     for arm in ("bert_path", "t5_path"):
         for s in SEEDS:
             if (arm, s) in preds:
-                ours = ours_dump_hits(s)
+                ours = ours_hits(s)
                 r = paired(preds[(arm, s)], ours)
                 out["paired_vs_ours"][f"{arm}_s{s}"] = r
                 print(f"  {arm} s{s}: {r['delta_pt']:+.2f} b/c={r['b_only_a']}/{r['c_only_b']} p={r['mcnemar_p']:.3g}")
@@ -105,7 +107,7 @@ def main():
     if os.path.exists(q):
         h = load_preds(q)
         out["qwen_trained_v2"] = {"n": len(h), "hits1": 100 * sum(h.values()) / len(h)}
-        r = paired(h, ours_dump_hits(42))
+        r = paired(h, ours_hits(42))
         out["paired_vs_ours"]["qwen_trained_v2_s42"] = r
         print("\nqwen trained v2:", out["qwen_trained_v2"])
         print(f"  qwen v2 s42 vs ours s42: {r['delta_pt']:+.2f} "

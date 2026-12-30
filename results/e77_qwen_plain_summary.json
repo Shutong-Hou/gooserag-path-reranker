@@ -1,0 +1,59 @@
+{
+ "qwen_path": {
+  "n": 1627,
+  "hits1": 59.618930547019055
+ },
+ "qwen_plain": {
+  "n": 1627,
+  "hits1": 46.097111247695146
+ },
+ "qwen_path_effect": {
+  "A": "qwen_plain",
+  "B": "qwen_path",
+  "n": 1627,
+  "A_h1": 46.097111247695146,
+  "B_h1": 59.618930547019055,
+  "delta_pt": 13.521819299323912,
+  "b_Aonly": 291,
+  "c_Bonly": 71,
+  "mcnemar_p": 9.791473851137782e-33,
+  "boot_ci_pt": [
+   11.309157959434541,
+   15.734480639213274
+  ],
+  "n_boot": 10000
+ },
+ "qwen_plain_vs_ours_s42": {
+  "A": "qwen_plain",
+  "B": "ours_s42",
+  "n": 1627,
+  "A_h1": 46.097111247695146,
+  "B_h1": 57.40626920712969,
+  "delta_pt": 11.309157959434547,
+  "b_Aonly": 295,
+  "c_Bonly": 111,
+  "mcnemar_p": 2.3203934944674676e-20,
+  "boot_ci_pt": [
+   8.912108174554396,
+   13.706207744314689
+  ],
+  "n_boot": 10000
+ },
+ "qwen_path_vs_ours_s42": {
+  "A": "qwen_path",
+  "B": "ours_s42",
+  "n": 1627,
+  "A_h1": 59.618930547019055,
+  "B_h1": 57.40626920712969,
+  "delta_pt": -2.2126613398893658,
+  "b_Aonly": 72,
+  "c_Bonly": 108,
+  "mcnemar_p": 0.008900553941770705,
+  "boot_ci_pt": [
+   -3.810694529809465,
+   -0.5531653349723417
+  ],
+  "n_boot": 10000
+ },
+ "note": "Matched-recipe twin on the 0.5B decoder: same 2,218 WebQSP groups, same positive-preserving sampling to 64, same 90/10 hash split, same set-mass listwise loss, 2 epochs, lr 1e-5, accum 4, max_len 160, gradient checkpointing + chunk 16, seed 42, single run each; only the relation path is removed from the prompt."
+}
